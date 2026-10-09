@@ -290,7 +290,7 @@
   {
     "id": "QR-ACiE09-037",
     "chapter": "ACiE09",
-    "fact": "The basic capacity of road can be calculated with formula is 1000V L + S.",
+    "fact": "The basic capacity of a road is calculated as 1000V/(L + S), where V is the speed, L the vehicle length and S the spacing.",
     "verification": {
       "status": "verified"
     }
@@ -330,7 +330,7 @@
   {
     "id": "QR-ACiE09-042",
     "chapter": "ACiE09",
-    "fact": "If the penetration grade is 62, the penetration value is = 62 10 mm = 6.2 mm.",
+    "fact": "If the penetration grade is 62, the penetration value is 62/10 mm = 6.2 mm.",
     "verification": {
       "status": "verified"
     }
@@ -546,7 +546,7 @@
   {
     "id": "QR-ACiE09-069",
     "chapter": "ACiE09",
-    "fact": "if total lost time is 10 for sum of proportion 0.6, then optimal cycle length = 1.5L + 5 1 – y = 1.5 × 10 + 5 1 – 0. 6 = 50.",
+    "fact": "If the total lost time is 10 s and the sum of the critical flow ratios is 0.6, the optimal cycle length is (1.5L + 5)/(1 − Y) = (1.5 × 10 + 5)/(1 − 0.6) = 50 s.",
     "verification": {
       "status": "verified"
     }
@@ -866,7 +866,7 @@
   {
     "id": "QR-ACiE09-109",
     "chapter": "ACiE09",
-    "fact": "The accident book isa legal document that records the details of an accident in the workplace.",
+    "fact": "The accident book is a legal document that records the details of an accident in the workplace.",
     "verification": {
       "status": "verified"
     }

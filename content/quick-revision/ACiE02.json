@@ -74,7 +74,7 @@
   {
     "id": "QR-ACiE02-010",
     "chapter": "ACiE02",
-    "fact": "Coefficient of uniformity is D 60 D 10.",
+    "fact": "Coefficient of uniformity is Cu = D₆₀/D₁₀.",
     "verification": {
       "status": "verified"
     }
@@ -178,7 +178,7 @@
   {
     "id": "QR-ACiE02-023",
     "chapter": "ACiE02",
-    "fact": "The formula for seepage discharge in flow net isq = khN f N d.",
+    "fact": "The formula for seepage discharge in a flow net is q = kH·Nf/Nd, where Nf is the number of flow channels and Nd the number of equipotential drops.",
     "verification": {
       "status": "verified"
     }
@@ -274,7 +274,7 @@
   {
     "id": "QR-ACiE02-035",
     "chapter": "ACiE02",
-    "fact": "Compaction isa process in which change in volume due to removal of air.",
+    "fact": "Compaction is a process in which the volume changes due to removal of air.",
     "verification": {
       "status": "verified"
     }
@@ -378,7 +378,7 @@
   {
     "id": "QR-ACiE02-048",
     "chapter": "ACiE02",
-    "fact": "Mohr's circle isa graphical representation of plane stress problems showing maximum shear stress.",
+    "fact": "Mohr's circle is a graphical representation of plane stress problems showing the maximum shear stress.",
     "verification": {
       "status": "verified"
     }
@@ -466,7 +466,7 @@
   {
     "id": "QR-ACiE02-059",
     "chapter": "ACiE02",
-    "fact": "In plate load test, the ultimate bearing capacity for foundation in cohesion less soil isq u(f) = q u(p) × B f B p.",
+    "fact": "In the plate load test, the ultimate bearing capacity for a foundation on cohesionless soil is qu(f) = qu(p) × Bf/Bp.",
     "verification": {
       "status": "verified"
     }
@@ -730,7 +730,7 @@
   {
     "id": "QR-ACiE02-092",
     "chapter": "ACiE02",
-    "fact": "Mat foundation isa type of shallow foundation.",
+    "fact": "A mat foundation is a type of shallow foundation.",
     "verification": {
       "status": "verified"
     }
@@ -890,7 +890,7 @@
   {
     "id": "QR-ACiE02-112",
     "chapter": "ACiE02",
-    "fact": "Bearing capacity formula for cohesionless soil from the plate load test is B f B p × Q u(p).",
+    "fact": "The bearing capacity for cohesionless soil from the plate load test is (Bf/Bp) × Qu(p).",
     "verification": {
       "status": "verified"
     }
@@ -1178,7 +1178,7 @@
   {
     "id": "QR-ACiE02-148",
     "chapter": "ACiE02",
-    "fact": "The formula for hydraulic gradient (i) = h f L.",
+    "fact": "The formula for hydraulic gradient is i = hf/L.",
     "verification": {
       "status": "verified"
     }

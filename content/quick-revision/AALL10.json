@@ -106,7 +106,7 @@
   {
     "id": "QR-AALL10-014",
     "chapter": "AALL10",
-    "fact": "The object is Frustum of cone isa third angle orthogonal projection.",
+    "fact": "The object, a frustum of a cone, is drawn in third angle orthographic projection.",
     "verification": {
       "status": "verified"
     }
@@ -210,7 +210,7 @@
   {
     "id": "QR-AALL10-027",
     "chapter": "AALL10",
-    "fact": "Sinking fund is define as fund for rebuilding a structure when its economic life is over and formula isi (1 + i) n – 1.",
+    "fact": "A sinking fund is a fund built up to rebuild a structure once its economic life is over, and the sinking fund factor is i/[(1 + i)ⁿ − 1].",
     "verification": {
       "status": "verified"
     }
@@ -218,7 +218,7 @@
   {
     "id": "QR-AALL10-028",
     "chapter": "AALL10",
-    "fact": "The criteria for the acceptance of project is B C > 1.",
+    "fact": "The criterion for acceptance of a project is B/C > 1.",
     "verification": {
       "status": "verified"
     }
@@ -226,7 +226,7 @@
   {
     "id": "QR-AALL10-029",
     "chapter": "AALL10",
-    "fact": "If 'a' is the base amount expenditure, 'b' is the increase in the operation cost each year over a period of' 'n' years, the total cost of maintenance isa + (n – 1) b.",
+    "fact": "If 'a' is the base amount of expenditure and 'b' is the increase in operating cost each year over a period of 'n' years, the total cost of maintenance is a + (n − 1)b.",
     "verification": {
       "status": "verified"
     }
@@ -250,7 +250,7 @@
   {
     "id": "QR-AALL10-032",
     "chapter": "AALL10",
-    "fact": "SPI (schedule performance index) is the ratio of WS.",
+    "fact": "SPI (schedule performance index) is the ratio BCWP/BCWS.",
     "verification": {
       "status": "verified"
     }
@@ -450,7 +450,7 @@
   {
     "id": "QR-AALL10-057",
     "chapter": "AALL10",
-    "fact": "A contract isa legal document between two parties is to door not to do something.",
+    "fact": "A contract is a legal document between two parties to do or not to do something.",
     "verification": {
       "status": "verified"
     }
@@ -762,7 +762,7 @@
   {
     "id": "QR-AALL10-096",
     "chapter": "AALL10",
-    "fact": "The definition of copyright isa legal framework that protects original works of authorship.",
+    "fact": "Copyright is a legal framework that protects original works of authorship.",
     "verification": {
       "status": "verified"
     }
@@ -842,7 +842,7 @@
   {
     "id": "QR-AALL10-106",
     "chapter": "AALL10",
-    "fact": "Compass isa drawing instrument used for drawing circles or arcs.",
+    "fact": "A compass is a drawing instrument used for drawing circles or arcs.",
     "verification": {
       "status": "verified"
     }
@@ -850,7 +850,7 @@
   {
     "id": "QR-AALL10-107",
     "chapter": "AALL10",
-    "fact": "Standard deviation is (variance) 1/2.",
+    "fact": "Standard deviation is (variance)^(1/2), that is the square root of the variance.",
     "verification": {
       "status": "verified"
     }
@@ -930,7 +930,7 @@
   {
     "id": "QR-AALL10-117",
     "chapter": "AALL10",
-    "fact": "The locus traced by a point moving along a pendulum from one end to another, when the pendulum oscillates, isa spiral.",
+    "fact": "The locus traced by a point moving along a pendulum from one end to the other, while the pendulum oscillates, is a spiral.",
     "verification": {
       "status": "verified"
     }

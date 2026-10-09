@@ -2189,8 +2189,8 @@
         "v²/gR",
         "v²/25R"
       ],
-      "answerIndex": 1,
-      "solution": "**e = V²/(225 R)**, with V in km/h and R in metres.\n\n**Where the 225 comes from.** The full equilibrium relation is:\n\n> **e + f = V²/(127 R)**\n\n> But superelevation is designed for **75% of the design speed**, so that slow-moving vehicles are not made to slide inward on a steeply banked curve. Substituting **0.75V** and neglecting friction:\n\n> **e = (0.75V)²/(127R) = 0.5625 V²/(127R) = V²/(225.8 R) ≈ V²/(225R)** ✓\n\n> **The 225 is simply 127 ÷ 0.75².** Knowing that derivation means the formula never has to be memorised, and it explains **why** the design is not done at full speed.\n\n**The design procedure (IRC), in order:**\n\n| Step | Action |\n|---|---|\n| **1** | Calculate **e = V²/(225R)** ignoring friction |\n| **2** | If **e ≤ e_max**, adopt it |\n| **3** | If e exceeds e_max, **set e = e_max** and check that **f ≤ 0.15** at full design speed |\n| **4** | If f still exceeds 0.15, **restrict the speed** or increase the radius |\n\n**Maximum superelevation:**\n\n| Terrain | e_max |\n|---|---|\n| **Plain and rolling** | **7%** |\n| **Hilly, not snow bound** | **10%** |\n| **Snow bound** | **7%** |\n| Urban roads | 4% |\n\n> **Snow-bound roads are limited to 7% even in the hills**, because a steeply banked icy road makes a **stationary or slow vehicle slide inward and off the carriageway**. The steeper bank that helps a fast vehicle endangers a slow one.\n\n**The maximum radius beyond which superelevation is unnecessary**: where the camber alone provides the required tilt.\n\n**The related design values:**\n\n| Quantity | Formula |\n|---|---|\n| **Minimum radius** | **R = V²/(127(e + f))** |\n| **Lateral friction coefficient** | **f = 0.15** for design |\n| **Extra widening** | **B_e = nl²/(2R) + V/(9.5√R)** |\n| **Transition curve length** | The **greatest** of three criteria |\n\n**The transition curve** deserves its own note, since it is where superelevation is introduced:\n\n> A **SPIRAL (clothoid)** is used, because its **radius decreases uniformly with length** — exactly matching how a driver turns the steering wheel at a steady rate. The **superelevation is attained gradually over its length**.\n\n> The length is the **greatest** of: the **rate of change of radial acceleration** criterion (**L = 0.0215V³/CR**), the **rate of superelevation application** (1 in 150 for hills), and the **IRC empirical** value.\n\n> **A curve without a transition forces an instantaneous change in radial acceleration** — the driver must jerk the wheel, and the superelevation must appear abruptly. Both are unsafe and uncomfortable.",
+      "answerIndex": 0,
+      "solution": "**e = V²/(127 R)**, with V in km/h and R in metres.\n\n**Why the full speed, and not 75% of it.** On a rural road in plain or rolling terrain superelevation is designed for **75% of the design speed**, so that slow vehicles are not made to slide inward on a steeply banked curve:\n\n> **e = (0.75V)²/(127R) = V²/(225R)**\n\n> **On a hill road that reduction is not applied.** Speeds there are already low and governed by the geometry rather than by the driver, the radii are small, and the spread between the fastest and slowest vehicle is narrow. So the full design speed is used and the relation stays **e = V²/(127R)**.\n\n**Maximum superelevation by terrain:**\n\n| Terrain | e_max |\n|---|---|\n| **Plain and rolling** | **7%** |\n| **Hilly, not snow bound** | **10%** |\n| **Snow bound** | **7%** |\n| Urban roads | 4% |\n\n> **A snow-bound hill road is held to 7% even though it is hilly**, because a steeply banked icy road makes a stationary or slow vehicle slide inward off the carriageway. The steeper bank that helps a fast vehicle endangers a stopped one.\n\n**The design procedure, in order:**\n\n| Step | Action |\n|---|---|\n| **1** | Calculate **e** from the relation for the terrain |\n| **2** | If **e ≤ e_max**, adopt it |\n| **3** | If it exceeds e_max, set **e = e_max** and check **f ≤ 0.15** at full design speed |\n| **4** | If f still exceeds 0.15, restrict the speed or increase the radius |",
       "difficulty": "medium",
       "tags": [
         "superelevation",
@@ -2200,13 +2200,14 @@
         "IRC"
       ],
       "verification": {
-        "status": "verified",
-        "checkedOn": "2026-08-29"
+        "status": "key-corrected",
+        "checkedOn": "2026-10-09",
+        "notes": "Re-keyed from \"v²/225R\" to \"v²/127R\"."
       },
       "examTip": {
-        "trick": "**225 = 127 ÷ 0.75²** — superelevation is designed for **75% of the design speed** so that slow vehicles are not made to slide inward. Knowing the derivation means never memorising the number.",
-        "trap": "**v²/127R** is the full equilibrium relation for **e + f together**, not for e alone. It is the most-picked wrong answer here.",
-        "mnemonic": "**e_max: 7% plain, 10% hilly, but back to 7% if SNOW BOUND** — a steeply banked icy road slides a stationary vehicle off the inside. And the **transition curve** is a spiral because its radius falls uniformly with length, matching how a driver turns the wheel."
+        "trick": "**Plain and rolling: V²/225R. Hilly: V²/127R.** The 225 exists only because of the 75%-of-design-speed reduction, and that reduction is not applied on hill roads.",
+        "trap": "**v²/225R is the plain and rolling terrain formula** and is the most-picked wrong answer, because it is the one most often memorised as 'the' superelevation formula.",
+        "mnemonic": "**225 = 127 ÷ 0.75².** Drop the 75% rule and you are back to 127."
       }
     },
     {
@@ -2477,8 +2478,8 @@
         "70%",
         "80%"
       ],
-      "answerIndex": 2,
-      "solution": "**70%.**\n\nAn engineering institution seeking **recognition (affiliation) from the Nepal Engineering Council** must achieve a **minimum average of 70%** in the Council's assessment of its facilities, faculty and academic arrangements.\n\n**What the Council assesses:**\n\n| Area | Examples |\n|---|---|\n| **Faculty** | Numbers, qualifications, student–teacher ratio, permanence of appointment |\n| **Physical infrastructure** | Classrooms, drawing halls, land and buildings |\n| **Laboratories** | Equipment, capacity, adequacy for the programme |\n| **Library** | Titles, volumes, journals, reading space |\n| **Curriculum and academic arrangements** | Conformity to the prescribed minimum standards |\n| **Student admission** | Compliance with the prescribed conditions |\n\n> The 70% threshold applies to the **average across these areas**, which is why an institution strong in one respect and weak in another can still fall short.\n\n**Why the Council does this at all:**\n\n> **Recognition of the institution is what makes its graduates eligible for registration.** A degree from an unrecognised programme does not lead to a license to practise — so the affiliation standard is, in effect, the entry gate to the profession.\n\n> That is the Council's leverage: it cannot run colleges or award degrees, but by controlling **whose graduates may register** it sets the floor for engineering education in the country.\n\n**And the boundary of its role:**\n\n| The Council DOES | The Council does NOT |\n|---|---|\n| **Recognise** institutions and programmes | **Open or run** colleges |\n| **Prescribe** minimum standards and admission conditions | **Award** degrees |\n| **Register** engineers; issue the **license** | Fix fees or salaries |\n| **Regulate conduct**; take disciplinary action | **Represent** engineers' interests |\n\n> The last row is the standing distinction: **the COUNCIL regulates; the ASSOCIATION (NEA) represents.** Registration with the NEC is a **legal requirement** to practise; NEA membership is voluntary.\n\n**The Council facts most often examined**, worth holding as a single block:\n\n| Fact | Value |\n|---|---|\n| **NEC Act** | **2055 BS (1998 AD)** |\n| **NEC Regulations** | **2057 BS** |\n| **Total members** | **21** |\n| **Chairman** | Bachelor's + **15 years**, nominated by GoN |\n| **Vice-Chairman** | Bachelor's + **10 years**, nominated by GoN |\n| **Registrar (Member Secretary)** | Bachelor's + **10 years** |\n| **Members nominated by the Council itself** | **2** |\n| **Members elected from the NEA** | **5** |\n| **Minimum for institutional affiliation** | **70%** |\n\n> These recall questions are the **cheapest marks on the paper** for anyone who has read the Council's material once — and they appear in every sitting.",
+      "answerIndex": 1,
+      "solution": "**60%.** A college seeking affiliation from the Nepal Engineering Council must score an average of at least **60%** in the Council's assessment of its programme, staff and facilities.\n\n> Affiliation is also not granted once and left alone: for **temporary affiliation the Council inspects the college once a year**, and the affiliation is reviewed against the same standard.",
       "difficulty": "medium",
       "tags": [
         "NEC",
@@ -2487,13 +2488,14 @@
         "NEC Act 2055"
       ],
       "verification": {
-        "status": "verified",
-        "checkedOn": "2026-08-29"
+        "status": "key-corrected",
+        "checkedOn": "2026-10-09",
+        "notes": "Re-keyed from \"70%\" to \"60%\"."
       },
       "examTip": {
-        "trick": "This is **pure recall**, so learn the Council block as a unit rather than as isolated facts — the same block answers four or five questions across a typical paper.",
-        "trap": "The Council **recognises** institutions; it does not **open** them. Questions in this area frequently test that boundary rather than the number itself.",
-        "mnemonic": "**Act 2055, Regulations 2057, 21 members, chairman 15 years, VP and Registrar 10 years, 2 nominated by the Council, 5 elected from the NEA, 70% for affiliation.** Recognition is the Council's real leverage — an unrecognised degree leads to no license."
+        "trick": "Sixty per cent to be affiliated, inspected once a year while the affiliation is temporary.",
+        "trap": "**70% and 80% both read as plausibly strict**, which is exactly why the figure has to be recalled rather than reasoned out.",
+        "mnemonic": "**Sixty to affiliate.**"
       }
     },
     {

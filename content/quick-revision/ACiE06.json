@@ -146,7 +146,7 @@
   {
     "id": "QR-ACiE06-019",
     "chapter": "ACiE06",
-    "fact": "Membrane filter technique isa better test to identify coliforms.",
+    "fact": "The membrane filter technique is a better test for identifying coliforms.",
     "verification": {
       "status": "verified"
     }
@@ -570,7 +570,7 @@
   {
     "id": "QR-ACiE06-072",
     "chapter": "ACiE06",
-    "fact": "Grit isa inert matter of specific gravity 2.65.",
+    "fact": "Grit is inert matter of specific gravity about 2.65.",
     "verification": {
       "status": "verified"
     }
@@ -578,7 +578,7 @@
   {
     "id": "QR-ACiE06-073",
     "chapter": "ACiE06",
-    "fact": "Sullage isa wastewater that come from kitchen, washing places and wash basin.",
+    "fact": "Sullage is wastewater that comes from kitchens, washing places and wash basins.",
     "verification": {
       "status": "verified"
     }
@@ -642,7 +642,7 @@
   {
     "id": "QR-ACiE06-081",
     "chapter": "ACiE06",
-    "fact": "EIA isa systematic process used to evaluate the environmental consequences of a proposed project or development, aiming to identify and mitigate potential adverse effects on the environment.",
+    "fact": "EIA is a systematic process used to evaluate the environmental consequences of a proposed project or development, aiming to identify and mitigate potential adverse effects on the environment.",
     "verification": {
       "status": "verified"
     }
@@ -666,7 +666,7 @@
   {
     "id": "QR-ACiE06-084",
     "chapter": "ACiE06",
-    "fact": "\"Risk management\" isa process that includes evaluation of policy alternatives.",
+    "fact": "\"Risk management\" is a process that includes evaluation of policy alternatives.",
     "verification": {
       "status": "verified"
     }

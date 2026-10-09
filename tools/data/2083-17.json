@@ -969,16 +969,16 @@
       "sub": "ACiE0905",
       "q": "As recommended by the Department of Roads, the CBR value for a design traffic above 20 million ESAL is taken at the:",
       "o": [
-        "98th percentile",
-        "85th percentile",
         "90th percentile",
+        "85th percentile",
+        "98th percentile",
         "50th percentile"
       ],
       "a": 0,
-      "s": "Heavier traffic demands a more conservative subgrade value, so the 98th percentile is used above 20 msa.",
-      "trap": "The 90th percentile applies to intermediate traffic and the 85th to light traffic, so all three appear credible.",
-      "trick": "The heavier the traffic, the higher the percentile.",
-      "mn": "More traffic, more caution."
+      "s": "The Department of Roads follows the IRC practice of designing on the 90th percentile subgrade CBR once the traffic exceeds the light-traffic threshold, so 90% of the measured values are at or above the design value.",
+      "trap": "The 85th percentile is the figure used for speed regulation, not for pavement design, and it sits right beside the answer.",
+      "trick": "Ninety per cent of the subgrade is at least as strong as the design value.",
+      "mn": "Design CBR at the 90th percentile."
     },
     {
       "ch": "ACiE09",

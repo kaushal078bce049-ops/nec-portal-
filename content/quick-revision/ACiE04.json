@@ -322,7 +322,7 @@
   {
     "id": "QR-ACiE04-041",
     "chapter": "ACiE04",
-    "fact": "Stiffness of the end A if the far end Bis vertical guided roller is EI L.",
+    "fact": "The stiffness of end A when the far end B is a vertically guided roller is EI/L.",
     "verification": {
       "status": "verified"
     }
@@ -394,7 +394,7 @@
   {
     "id": "QR-ACiE04-050",
     "chapter": "ACiE04",
-    "fact": "The ILD of a three hinged arch of span 'L' and rise 'h' due to horizontal thrust 'H' is triangle with its maximum ordinate at center equals to L 4h.",
+    "fact": "The ILD of a three hinged arch of span 'L' and rise 'h' for horizontal thrust 'H' is a triangle whose maximum ordinate at the centre equals L/4h.",
     "verification": {
       "status": "verified"
     }
@@ -426,7 +426,7 @@
   {
     "id": "QR-ACiE04-054",
     "chapter": "ACiE04",
-    "fact": "The stiffness of a member if the farther end hinged is 3EI L.",
+    "fact": "The stiffness of a member when the far end is hinged is 3EI/L.",
     "verification": {
       "status": "verified"
     }
@@ -522,7 +522,7 @@
   {
     "id": "QR-ACiE04-066",
     "chapter": "ACiE04",
-    "fact": "A parabolic two hinged arch is loaded with a concentrated load 'W' at the crown. The horizontal thrust is equal to 25WL 128h. [where, 'L' is the span and 'h' is the rise]",
+    "fact": "A parabolic two hinged arch carries a concentrated load 'W' at the crown. The horizontal thrust is 25WL/128h, where 'L' is the span and 'h' is the rise.",
     "verification": {
       "status": "verified"
     }
@@ -658,7 +658,7 @@
   {
     "id": "QR-ACiE04-083",
     "chapter": "ACiE04",
-    "fact": "The relationship between flexural strength and characteristic strength isf cr = 0.7 f ck.",
+    "fact": "The relationship between flexural strength and characteristic compressive strength is fcr = 0.7√fck.",
     "verification": {
       "status": "verified"
     }
@@ -858,7 +858,7 @@
   {
     "id": "QR-ACiE04-108",
     "chapter": "ACiE04",
-    "fact": "A simply supported beam carries a varying load from zero at one end andw at the other end. If the length of the beam is a, the shear force will be zero at a distancex from least loaded point wherex isa 3.",
+    "fact": "A simply supported beam of length a carries a load varying from zero at one end to w at the other. The shear force is zero at a distance x = a/√3 from the least loaded end.",
     "verification": {
       "status": "verified"
     }
@@ -954,7 +954,7 @@
   {
     "id": "QR-ACiE04-120",
     "chapter": "ACiE04",
-    "fact": "A simply supported beam carries a varying load from zero to one end andw at the other end. If the length of the beam is a, the shear force will be zero at a x from least loaded point wherex isa 3.",
+    "fact": "A simply supported beam of span a carries a load varying from zero at one end to w at the other. The shear force vanishes at x = a/√3 measured from the lightly loaded end.",
     "verification": {
       "status": "verified"
     }

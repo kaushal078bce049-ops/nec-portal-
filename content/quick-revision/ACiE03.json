@@ -42,7 +42,7 @@
   {
     "id": "QR-ACiE03-006",
     "chapter": "ACiE03",
-    "fact": "Match the following: A. Capillarity a. Cavitation B. Vapor pressure b. Density of water C. Viscosity c. Shear forces D. Specific gravity d. Surface tension Ans: A - d, B - a, c - c, D - b",
+    "fact": "Match the following: A. Capillarity a. Cavitation B. Vapour pressure b. Density of water C. Viscosity c. Shear forces D. Specific gravity d. Surface tension. Ans: A - d, B - a, C - c, D - b",
     "verification": {
       "status": "verified"
     }
@@ -162,7 +162,7 @@
   {
     "id": "QR-ACiE03-021",
     "chapter": "ACiE03",
-    "fact": "The value of pressure inside a soap bubble having radius R is 4T R.",
+    "fact": "The pressure inside a soap bubble of radius R is 4T/R.",
     "verification": {
       "status": "verified"
     }
@@ -218,7 +218,7 @@
   {
     "id": "QR-ACiE03-028",
     "chapter": "ACiE03",
-    "fact": "The correct expression is GM = I V – BG.",
+    "fact": "The correct expression is GM = I/V − BG.",
     "verification": {
       "status": "verified"
     }
@@ -314,7 +314,7 @@
   {
     "id": "QR-ACiE03-040",
     "chapter": "ACiE03",
-    "fact": "Coefficient of friction for laminar flow is 16 R e.",
+    "fact": "Coefficient of friction for laminar flow is f = 16/Re.",
     "verification": {
       "status": "verified"
     }
@@ -578,7 +578,7 @@
   {
     "id": "QR-ACiE03-073",
     "chapter": "ACiE03",
-    "fact": "The weighted perimeter calculation for trapezoidal section if z, y, and B are given by B + 2y 1 + z 2.",
+    "fact": "The wetted perimeter of a trapezoidal section of bed width B, depth y and side slope 1:z is B + 2y√(1 + z²).",
     "verification": {
       "status": "verified"
     }
@@ -778,7 +778,7 @@
   {
     "id": "QR-ACiE03-098",
     "chapter": "ACiE03",
-    "fact": "The equation of rational formula for flood discharge (inm 3 /s) is given by CIA 36, [where, A = area in hectare, C = Runoff coefficient, I = Rainfall intensity in cm/hr.]",
+    "fact": "The rational formula for flood discharge (in m³/s) is Q = CIA/36, where A is the area in hectares, C the runoff coefficient and I the rainfall intensity in cm/hr.",
     "verification": {
       "status": "verified"
     }
@@ -946,7 +946,7 @@
   {
     "id": "QR-ACiE03-119",
     "chapter": "ACiE03",
-    "fact": "In a M1 profile type of gradually varied flow, y > y 0 > y c.",
+    "fact": "In an M1 profile type of gradually varied flow, y > y₀ > yc.",
     "verification": {
       "status": "verified"
     }
@@ -1098,7 +1098,7 @@
   {
     "id": "QR-ACiE03-138",
     "chapter": "ACiE03",
-    "fact": "The mathematical expression for the incompressibility condition of a fluid flow is ∇ ·u = 0",
+    "fact": "The mathematical expression for the incompressibility condition of a fluid flow is ∇·u = 0.",
     "verification": {
       "status": "verified"
     }
@@ -1106,7 +1106,7 @@
   {
     "id": "QR-ACiE03-139",
     "chapter": "ACiE03",
-    "fact": "In a 3D Cartesian coordinate system, the condition written in terms of velocity components (u, v, w) is ∂u ∂x + ∂v ∂y + ∂w ∂z = 0.",
+    "fact": "In a 3D Cartesian coordinate system, the incompressibility condition in terms of the velocity components (u, v, w) is ∂u/∂x + ∂v/∂y + ∂w/∂z = 0.",
     "verification": {
       "status": "verified"
     }
@@ -1146,7 +1146,7 @@
   {
     "id": "QR-ACiE03-144",
     "chapter": "ACiE03",
-    "fact": "Coefficient of friction in laminar flow is 16 R e.",
+    "fact": "Coefficient of friction in laminar flow is f = 16/Re.",
     "verification": {
       "status": "verified"
     }

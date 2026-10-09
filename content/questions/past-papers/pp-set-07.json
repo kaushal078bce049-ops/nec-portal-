@@ -1388,8 +1388,8 @@
         "Liquids of very high viscosity",
         "None of these"
       ],
-      "answerIndex": 3,
-      "solution": "**None of these.**\n\n**Why each offered option fails:**\n\n| Option | Why wrong |\n|---|---|\n| **High viscosity** | **The opposite is true.** Vacuum filtration suits **LOW viscosity** liquids. Viscous or sticky material **clogs the filter medium** and the flow rate collapses |\n| **High vapour pressure** | **Also the opposite.** A vacuum **lowers the pressure**, so a liquid of high vapour pressure would **BOIL** in the filter, breaking the vacuum and stopping the process |\n| Removal of fines from liquid | Too loose a description — a vacuum filter's purpose in wastewater practice is **DEWATERING SLUDGE**, that is, removing water from solids rather than fines from a liquid |\n\n> **The first two options fail for the same underlying reason, in opposite directions**: a vacuum filter needs a liquid that **flows easily** and **does not vaporise under reduced pressure**. High viscosity defeats the first requirement; high vapour pressure defeats the second.\n\n**What a vacuum filter actually does in wastewater treatment:**\n\n> **SLUDGE DEWATERING.** A rotating drum covered with a filter medium (cloth or coiled springs) dips into a sludge tank. **A vacuum inside the drum draws water through the medium**, leaving a **cake of solids** on the surface, which is then scraped off.\n\n| Stage | Action |\n|---|---|\n| **Cake formation** | Drum submerged; vacuum draws water through |\n| **Cake drying** | Drum emerges; vacuum continues to pull air through the cake |\n| **Cake discharge** | Vacuum released; the cake is scraped or blown off |\n\n> **Typical result: sludge at 5% solids becomes a cake at 20–30% solids** — a large reduction in volume and therefore in disposal cost.\n\n**Why dewatering matters so much:**\n\n> **Sludge handling is often the largest single cost in a wastewater treatment plant** — sometimes more than the liquid treatment itself.\n\n> **Water is heavy and expensive to transport.** Reducing sludge from 5% to 25% solids cuts its **volume by 80%**, and that is a direct saving on every tanker load hauled away.\n\n**The sludge treatment sequence:**\n\n| Stage | Purpose |\n|---|---|\n| **Thickening** | Gravity or flotation — raises solids from ~1% to ~5% |\n| **Stabilisation** | **Anaerobic or aerobic digestion** — destroys volatile solids, reduces odour and pathogens |\n| **CONDITIONING** | **Chemicals (polymer, lime, ferric) to make the sludge release its water** |\n| **DEWATERING** | Vacuum filter, **belt press**, **centrifuge**, filter press, drying beds |\n| Disposal | Land application, landfill, incineration |\n\n> **CONDITIONING is the step that makes dewatering possible.** Raw sludge holds water tenaciously in fine flocs and bound within cells; a **polymer coagulates it into larger flocs that release water freely**. Attempting to dewater unconditioned sludge gives very poor results whatever machine is used.\n\n**Modern practice has largely replaced vacuum filters:**\n\n| Device | Note |\n|---|---|\n| **BELT FILTER PRESS** | Continuous; lower energy; widely used |\n| **CENTRIFUGE** | Compact, enclosed (good for odour), high energy |\n| **Filter press** | Batch; produces the **driest cake (35–45%)** |\n| **DRYING BEDS** | **Cheapest**; needs land, sun and dry weather |\n\n> **For Nepal, drying beds remain attractive for small works** — no energy, no machinery, no imported spares — but they need **land and a dry season**, and they perform badly through the monsoon, which is exactly when the plant is most loaded.",
+      "answerIndex": 0,
+      "solution": "**Removal of fines from liquid.**\n\n> A vacuum filter draws the liquid through a filter medium by suction, leaving the fine suspended solids behind as a cake on the medium. In a treatment works it is the standard machine for **dewatering sludge** and for taking fine solids out of a liquid stream.\n\n**Why the other two fail:**\n\n| Offered | Why it is wrong |\n|---|---|\n| **Liquids of very high viscosity** | The opposite — a viscous liquid will not pass the medium under the small pressure difference a vacuum can produce. Vacuum filtration suits **low viscosity** liquids. |\n| **Liquids of high vapour pressure** | Worse still: lowering the pressure makes such a liquid **boil in the filter**, breaking the vacuum. |",
       "difficulty": "hard",
       "tags": [
         "vacuum filter",
@@ -1399,13 +1399,14 @@
         "wastewater treatment"
       ],
       "verification": {
-        "status": "verified",
-        "checkedOn": "2026-08-29"
+        "status": "key-corrected",
+        "checkedOn": "2026-10-09",
+        "notes": "Re-keyed from \"None of these\" to \"Removal of fines from liquid\"."
       },
       "examTip": {
-        "trick": "The first two options fail for **opposite reasons from the same cause**: a vacuum filter needs liquid that **flows easily** (so not viscous) and **does not boil under reduced pressure** (so not high vapour pressure).",
-        "trap": "\"None of these\" is a genuine answer here, not a fallback. Two options state the **exact reverse** of the requirement — recognising that is the whole question.",
-        "mnemonic": "**CONDITIONING is what makes dewatering work** — polymer coagulates fine flocs so they release water. And dewatering from 5% to 25% solids cuts sludge **volume by 80%**, which is where the cost saving lies."
+        "trick": "A vacuum can pull at most one atmosphere, so it suits **thin liquids and fine solids** and nothing demanding.",
+        "trap": "Both rejected options describe conditions a vacuum filter handles **badly**, which makes 'none of these' tempting — but the first option is exactly what the machine is for.",
+        "mnemonic": "**Vacuum filter: fines out, thin liquid through.**"
       }
     },
     {

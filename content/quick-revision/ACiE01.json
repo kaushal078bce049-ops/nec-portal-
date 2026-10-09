@@ -610,7 +610,7 @@
   {
     "id": "QR-ACiE01-077",
     "chapter": "ACiE01",
-    "fact": "The formula of radius of gyration isk 2 = I A.",
+    "fact": "The formula for radius of gyration is k² = I/A.",
     "verification": {
       "status": "verified"
     }
@@ -1058,7 +1058,7 @@
   {
     "id": "QR-ACiE01-133",
     "chapter": "ACiE01",
-    "fact": "The best place to store cement isa dry, moisture proof warehouse.",
+    "fact": "The best place to store cement is a dry, moisture-proof warehouse.",
     "verification": {
       "status": "verified"
     }
@@ -1098,7 +1098,7 @@
   {
     "id": "QR-ACiE01-138",
     "chapter": "ACiE01",
-    "fact": "The quartzite isa metamorphic type of rock.",
+    "fact": "Quartzite is a metamorphic type of rock.",
     "verification": {
       "status": "verified"
     }
@@ -1154,7 +1154,7 @@
   {
     "id": "QR-ACiE01-145",
     "chapter": "ACiE01",
-    "fact": "Clinograph isa type of compass.",
+    "fact": "A clinograph is a type of compass.",
     "verification": {
       "status": "verified"
     }
@@ -1234,7 +1234,7 @@
   {
     "id": "QR-ACiE01-155",
     "chapter": "ACiE01",
-    "fact": "Rising moisture from ground via capillary action isa major cause of dampness in buildings.",
+    "fact": "Rising moisture from the ground by capillary action is a major cause of dampness in buildings.",
     "verification": {
       "status": "verified"
     }

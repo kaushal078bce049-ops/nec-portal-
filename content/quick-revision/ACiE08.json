@@ -530,7 +530,7 @@
   {
     "id": "QR-ACiE08-067",
     "chapter": "ACiE08",
-    "fact": "The formula used to calculate velocity of jet for Pelton turbine is Cv (2gH) 0.5.",
+    "fact": "The velocity of the jet for a Pelton turbine is V = Cv√(2gH).",
     "verification": {
       "status": "verified"
     }
@@ -666,7 +666,7 @@
   {
     "id": "QR-ACiE08-084",
     "chapter": "ACiE08",
-    "fact": "Penstock in a hydroelectric power plant isa conduit connecting forebay to scroll case of turbine.",
+    "fact": "A penstock in a hydroelectric power plant is a conduit connecting the forebay to the scroll case of the turbine.",
     "verification": {
       "status": "verified"
     }

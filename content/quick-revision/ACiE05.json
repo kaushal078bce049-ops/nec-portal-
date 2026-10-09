@@ -106,7 +106,7 @@
   {
     "id": "QR-ACiE05-014",
     "chapter": "ACiE05",
-    "fact": "Grout isa mixture of water, cement and sand.",
+    "fact": "Grout is a mixture of water, cement and sand.",
     "verification": {
       "status": "verified"
     }
@@ -178,7 +178,7 @@
   {
     "id": "QR-ACiE05-023",
     "chapter": "ACiE05",
-    "fact": "Slump test of concrete isa measure of its consistency.",
+    "fact": "The slump test of concrete is a measure of its consistency.",
     "verification": {
       "status": "verified"
     }
@@ -898,7 +898,7 @@
   {
     "id": "QR-ACiE05-113",
     "chapter": "ACiE05",
-    "fact": "The effective throat thickness of a fillet weld isk times the size of the weld. For a 70° angle between fusion faces, what is the value ofk is 0.7.",
+    "fact": "The effective throat thickness of a fillet weld is k times the size of the weld, and for a 70° angle between the fusion faces k is 0.7.",
     "verification": {
       "status": "verified"
     }
@@ -1130,9 +1130,10 @@
   {
     "id": "QR-ACiE05-142",
     "chapter": "ACiE05",
-    "fact": "The correct formula for Poisson's ratio based on Young's Modulus (E) and bulk modulus (k) is E 2K + 1.",
+    "fact": "Poisson's ratio in terms of Young's modulus E and the bulk modulus K is μ = (3K − E)/(6K). In terms of the modulus of rigidity G it is μ = E/(2G) − 1.",
     "verification": {
-      "status": "verified"
+      "status": "key-corrected",
+      "notes": "The capsule prints E/(2K) + 1 and names K the bulk modulus. That expression is the rigidity-modulus relation with its sign reversed: E = 2G(1 + μ) gives μ = E/(2G) − 1, and the bulk modulus form is μ = (3K − E)/(6K). Both standard relations are given here rather than the printed one."
     }
   },
   {
