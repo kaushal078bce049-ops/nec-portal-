@@ -574,7 +574,8 @@
       },
       "examTip": {
         "trick": "A Bingham plastic will not move at all until the stress exceeds **τ_y** — which is why concrete holds its shape after the slump cone lifts and can be placed on a slope.",
-        "mnemonic": "**Vibration temporarily destroys the yield stress** — that is exactly how a poker works. And it is why **over-vibration segregates**: remove τ_y and the heavy aggregate sinks through the paste."
+        "mnemonic": "**Vibration temporarily destroys the yield stress** — that is exactly how a poker works. And it is why **over-vibration segregates**: remove τ_y and the heavy aggregate sinks through the paste.",
+        "trap": "**A dilatant fluid also departs from Newton's law**, which makes it the strongest distractor. The distinguishing feature here is the yield stress: toothpaste stays in the tube until squeezed."
       }
     },
     {
@@ -728,7 +729,8 @@
       },
       "examTip": {
         "trick": "A bubble is a **film with two surfaces**, inner and outer, so the surface tension force is doubled: **8σ/d** against the droplet's 4σ/d.",
-        "mnemonic": "**Two surfaces, twice the pressure.** Consequence: connect a small bubble to a large one and the **small one empties into the large**, because its pressure is higher. That is why foam coarsens over time."
+        "mnemonic": "**Two surfaces, twice the pressure.** Consequence: connect a small bubble to a large one and the **small one empties into the large**, because its pressure is higher. That is why foam coarsens over time.",
+        "trap": "**4σ/d is the excess pressure in a DROPLET**, which has only one surface. A bubble has an inner and an outer film, so the figure doubles."
       }
     },
     {
@@ -908,7 +910,8 @@
       },
       "examTip": {
         "trick": "Get it from the **area of the shear diagram**: ½ × (L/2) × (wL/2) = wL²/8. Same answer, and it is a check on the formula.",
-        "mnemonic": "**UDL wL²/8, central point load WL/4** — the point load gives **twice** the moment for the same total load. Note **M ∝ L²**: doubling the span quadruples the moment, which is why long spans need a different structural system rather than a deeper beam."
+        "mnemonic": "**UDL wL²/8, central point load WL/4** — the point load gives **twice** the moment for the same total load. Note **M ∝ L²**: doubling the span quadruples the moment, which is why long spans need a different structural system rather than a deeper beam.",
+        "trap": "**wL²/12 is the fixed beam SUPPORT moment** and wL²/2 the cantilever moment — both are offered and both belong to different support conditions."
       }
     },
     {
@@ -1035,7 +1038,8 @@
       },
       "examTip": {
         "trick": "**dV/dx = −w**, and w is constant for a UDL, so the shear must vary **linearly** — from +wL/2 through zero at midspan to −wL/2.",
-        "mnemonic": "**Shear peaks at the SUPPORTS, moment at MIDSPAN.** Different sections, which is the whole basis of efficient detailing — stirrups close together near the supports, main bars fully provided at midspan. IS 456 also lets you take the critical shear section at **d from the support face**."
+        "mnemonic": "**Shear peaks at the SUPPORTS, moment at MIDSPAN.** Different sections, which is the whole basis of efficient detailing — stirrups close together near the supports, main bars fully provided at midspan. IS 456 also lets you take the critical shear section at **d from the support face**.",
+        "trap": "**The BENDING MOMENT diagram is the parabola**, and it is offered as option C. Shear is the derivative of moment, so it falls linearly."
       }
     },
     {
@@ -1099,7 +1103,8 @@
       },
       "examTip": {
         "trick": "A hinge transmits shear and axial force but **not moment**, so it supplies one **equation of condition** and reduces the indeterminacy by one.",
-        "mnemonic": "**Determinate structures are FREE OF SELF-STRESS** — settlement, temperature and shrinkage produce movement but no force. That is the real reason for a Gerber beam, not the easier arithmetic. The price is **no redundancy**: one failure is collapse."
+        "mnemonic": "**Determinate structures are FREE OF SELF-STRESS** — settlement, temperature and shrinkage produce movement but no force. That is the real reason for a Gerber beam, not the easier arithmetic. The price is **no redundancy**: one failure is collapse.",
+        "trap": "**Zero shear is the condition at a point of maximum moment**, which is quite different, and it is offered first. A hinge cannot carry moment, which is what releases the extra equation."
       }
     },
     {
@@ -1130,7 +1135,8 @@
       },
       "examTip": {
         "trick": "The overhang produces a **hogging** moment at the support that partly cancels the sagging moment in the span. With overhangs of **0.207L** the maximum moment is **halved**, from wL²/8 to wL²/16.",
-        "mnemonic": "**Move the supports inboard and halve the design moment** — for nothing but a change of position. The check that catches people is **UPLIFT**: load the overhang and leave the span light, and the far support can go into tension."
+        "mnemonic": "**Move the supports inboard and halve the design moment** — for nothing but a change of position. The check that catches people is **UPLIFT**: load the overhang and leave the span light, and the far support can go into tension.",
+        "trap": "**'Supported at the centre only' describes a different beam** that happens also to project at both ends. What defines an overhanging beam is the span continuing past a support."
       }
     },
     {

@@ -239,7 +239,8 @@
       },
       "examTip": {
         "trick": "Remember the ladder for brick classes: **first class 10.5, second class 7.0, third class 3.5 N/mm²** — each roughly two-thirds of the one above.",
-        "mnemonic": "**10.5 / 7 / 3.5** for first, second, third class."
+        "mnemonic": "**10.5 / 7 / 3.5** for first, second, third class.",
+        "trap": "**3.5 N/mm² is the LOWEST usable class**, and it is offered first. The class number is the strength, so a first class brick is 10.5."
       }
     },
     {
@@ -299,7 +300,8 @@
       },
       "examTip": {
         "trick": "The frog is filled so the load bears on a flat plane instead of a rim. A rich 1:1 mortar is used because it must reach strength in three days and must not be the weak link.",
-        "mnemonic": "**Fill the frog 1:1** — the mortar must never be weaker than the brick under test."
+        "mnemonic": "**Fill the frog 1:1** — the mortar must never be weaker than the brick under test.",
+        "trap": "**The richer the mortar, the sooner the frog is ready for testing.** The leaner mixes offered are real mortars but would not gain strength quickly enough."
       }
     },
     {
@@ -449,7 +451,8 @@
       },
       "examTip": {
         "trick": "Classify by the dominant chemistry: **siliceous** (quartz-rich — granite, quartzite, sandstone), **calcareous** (carbonate — limestone, marble), **argillaceous** (clay-rich — slate, laterite).",
-        "mnemonic": "**Quartzite is quartz** — the name gives the answer away."
+        "mnemonic": "**Quartzite is quartz** — the name gives the answer away.",
+        "trap": "**Argillaceous means clay-based and calcareous lime-based** — both are real classifications of other rocks. Quartzite is almost pure silica, as its name says."
       }
     },
     {
@@ -477,7 +480,8 @@
       },
       "examTip": {
         "trick": "Rank the methods by speed against damage: **air seasoning** is slowest and gentlest; **kiln** is controlled and fastest in practice; **electrical and chemical** are quick but harsh and expensive.",
-        "mnemonic": "**Fast seasoning splits.** Any method that drives moisture out quickly sets up a gradient, and the gradient cracks the timber."
+        "mnemonic": "**Fast seasoning splits.** Any method that drives moisture out quickly sets up a gradient, and the gradient cracks the timber.",
+        "trap": "**'Takes several years' describes NATURAL seasoning**, which is the method electrical seasoning was devised to replace. Its own drawback is the damage the current does."
       }
     },
     {
@@ -564,7 +568,8 @@
       },
       "examTip": {
         "trick": "Varnishes are named for their solvent: **oil** varnish (durable, slow), **spirit** varnish (fast, less durable — this is lacquer and French polish), **turpentine** varnish, **water** varnish.",
-        "mnemonic": "**Lacquer dries fast because spirit evaporates fast.**"
+        "mnemonic": "**Lacquer dries fast because spirit evaporates fast.**",
+        "trap": "**Oil varnish and turpentine varnish are both real classes** named by their solvent. Lacquer dissolves its resin in a volatile spirit."
       }
     },
     {
@@ -592,7 +597,8 @@
       },
       "examTip": {
         "trick": "Match the bitumen to the job: **plastic bitumen** fills cracks, **cutback** is bitumen thinned with solvent for cold work, **emulsion** is bitumen dispersed in water, **blown** bitumen is stiff and used for roofing.",
-        "mnemonic": "**Plastic bitumen plugs cracks.**"
+        "mnemonic": "**Plastic bitumen plugs cracks.**",
+        "trap": "**Tack and prime coats are both sprayed as thin films**, so both need a fluid bitumen. Plastic bitumen is stiff and filled, which suits packing a crack."
       }
     },
     {
@@ -651,7 +657,8 @@
       },
       "examTip": {
         "trick": "The carbon ladder decides the material: **wrought iron** under 0.05%, **steel** 0.15–1.5%, **cast iron** above about 2%.",
-        "mnemonic": "**Under 2 it is steel, over 2 it is cast iron.** More carbon means harder and more brittle, less ductile and less weldable."
+        "mnemonic": "**Under 2 it is steel, over 2 it is cast iron.** More carbon means harder and more brittle, less ductile and less weldable.",
+        "trap": "**2 to 4 per cent carbon is CAST IRON**, not steel, and that is the distinction being tested. Above about 2 per cent the metal stops being forgeable."
       }
     },
     {
@@ -710,7 +717,8 @@
       },
       "examTip": {
         "trick": "Choose formwork by number of uses: **timber** about 10–12 uses, **plywood** 20–25, **steel** **100+**. For repeated reuse the higher first cost is recovered easily.",
-        "mnemonic": "**Steel formwork costs more once and pays back a hundred times.** It also gives a smoother finish and truer dimensions."
+        "mnemonic": "**Steel formwork costs more once and pays back a hundred times.** It also gives a smoother finish and truer dimensions.",
+        "trap": "**Timber and plywood are the common formwork materials**, which makes them tempting. The question asks about repeated reuse, where steel pays for its higher first cost."
       }
     },
     {
@@ -769,7 +777,8 @@
       },
       "examTip": {
         "trick": "The purpose is mechanical key. On concrete the same job is done by hacking; on smooth brickwork the joints are raked out instead.",
-        "mnemonic": "**Hack it so the plaster has something to hold.**"
+        "mnemonic": "**Hack it so the plaster has something to hold.**",
+        "trap": "**Rendering is the plastering itself and dubbing out is filling hollows** — both are real plastering operations. Hacking is the roughening of the background."
       }
     },
     {
@@ -827,7 +836,8 @@
       },
       "examTip": {
         "trick": "Freshly quarried stone contains **quarry sap** — natural moisture that makes it markedly softer and easier to work. Once it dries out it hardens and dressing becomes slow and costly.",
-        "mnemonic": "**Dress it wet, before the sap dries.**"
+        "mnemonic": "**Dress it wet, before the sap dries.**",
+        "trap": "**'After seasoning for one year' confuses stone with TIMBER.** Freshly quarried stone carries quarry sap, which makes it softer and easier to work."
       }
     },
     {
@@ -886,7 +896,8 @@
       },
       "examTip": {
         "trick": "Hollow sections simply subtract: **I = π(D⁴ − d⁴)/64 = π(20⁴ − 10⁴)/64 = π(160000 − 10000)/64 = 7363 cm⁴.**",
-        "mnemonic": "**Fourth power.** Halving the inner diameter removes only one sixteenth of the material's contribution — which is why hollow sections are so efficient."
+        "mnemonic": "**Fourth power.** Halving the inner diameter removes only one sixteenth of the material's contribution — which is why hollow sections are so efficient.",
+        "trap": "**The fourth powers must be subtracted before dividing by 64**, not after. Taking the difference of the squares, or forgetting the hollow, gives the neighbouring options."
       }
     },
     {
@@ -915,7 +926,8 @@
       },
       "examTip": {
         "trick": "Three values for a triangle, all with bh³: **/36 about the centroid, /12 about the base, /4 about the vertex.** The ratio asked for is (1/4)/(1/36) = 9.",
-        "mnemonic": "**36, 12, 4** — centroid, base, vertex. Each step up is a factor of 3."
+        "mnemonic": "**36, 12, 4** — centroid, base, vertex. Each step up is a factor of 3.",
+        "trap": "**The parallel axis shift is (2h/3)², not (h/3)²**, because the vertex is twice as far from the centroid as the base is. Using the wrong distance gives 3 or 6 times."
       }
     },
     {
@@ -974,7 +986,8 @@
       },
       "examTip": {
         "trick": "Check the units: I is in m⁴ and A in m², so √(I/A) has units of **metres** — a length, which a radius must be. Every other option fails dimensionally.",
-        "mnemonic": "**k = √(I/A)**, and slenderness ratio is L/k. It is the distance at which all the area could be concentrated without changing I."
+        "mnemonic": "**k = √(I/A)**, and slenderness ratio is L/k. It is the distance at which all the area could be concentrated without changing I.",
+        "trap": "**Option C forgets the square root**, which would give the units of length squared rather than length. Option D inverts the ratio."
       }
     },
     {
@@ -1033,7 +1046,8 @@
       },
       "examTip": {
         "trick": "Rank the estimate types by precision: **plinth area** (roughest, per m² of plinth), **cubic content** (per m³), **approximate quantity**, then **detailed estimate** (most precise, item by item).",
-        "mnemonic": "**Plinth area is the back-of-envelope figure** — used at the feasibility stage, never for tendering."
+        "mnemonic": "**Plinth area is the back-of-envelope figure** — used at the feasibility stage, never for tendering.",
+        "trap": "**Carpet area and cubical contents are both real measures** used for other purposes. A plinth area estimate is named for the area it uses."
       }
     },
     {
@@ -1062,7 +1076,8 @@
       },
       "examTip": {
         "trick": "Rate analysis builds the unit rate from its parts: **materials + labour + plant + overheads + profit** (contractor's profit usually 10–15%).",
-        "mnemonic": "**Rate analysis answers \"what does one cubic metre actually cost me?\"** — as distinct from measuring how many cubic metres there are."
+        "mnemonic": "**Rate analysis answers \"what does one cubic metre actually cost me?\"** — as distinct from measuring how many cubic metres there are.",
+        "trap": "**A detailed estimate uses rates that rate analysis has already produced**, so the two are easily confused. Rate analysis builds the rate; the estimate applies it to quantities."
       }
     },
     {
@@ -1154,7 +1169,8 @@
       },
       "examTip": {
         "trick": "Specific surface is a measure of **fineness**. Finer cement hydrates faster, gains early strength faster, and also generates more heat and shrinks more.",
-        "mnemonic": "**225 m²/kg minimum for OPC** — rapid hardening cement is finer still, at 325."
+        "mnemonic": "**225 m²/kg minimum for OPC** — rapid hardening cement is finer still, at 325.",
+        "trap": "**The higher figures belong to RAPID HARDENING and other finer cements.** Ordinary Portland cement is the coarsest of the common types."
       }
     },
     {
@@ -1184,7 +1200,8 @@
       },
       "examTip": {
         "trick": "Four zones, from **Zone I (coarsest) to Zone IV (finest)**. Zone II is the general-purpose sand for structural concrete.",
-        "mnemonic": "**Four zones, and the number rises as the sand gets finer.** Zone IV needs care — it demands more water and more cement."
+        "mnemonic": "**Four zones, and the number rises as the sand gets finer.** Zone IV needs care — it demands more water and more cement.",
+        "trap": "**The options are all plausible small counts**, so the figure has to be recalled. Zone I is the coarsest sand and Zone IV the finest."
       }
     },
     {
@@ -1215,7 +1232,8 @@
       },
       "examTip": {
         "trick": "The grade number **is** the characteristic yield strength in N/mm². Fe250, Fe415, Fe500, Fe550 — no conversion needed.",
-        "mnemonic": "**The number is the strength.** Design strength is then 0.87 × f_y, so Fe500 designs at 435 N/mm²."
+        "mnemonic": "**The number is the strength.** Design strength is then 0.87 × f_y, so Fe500 designs at 435 N/mm².",
+        "trap": "**The grade number IS the characteristic yield strength**, which makes this question self-answering once noticed. 250 and 415 are the other grades."
       }
     },
     {
@@ -1247,7 +1265,8 @@
       },
       "examTip": {
         "trick": "This is the jar test any site can run: sand and water in a measuring cylinder, left to settle, and the silt layer read off as a percentage of the sand column.",
-        "mnemonic": "**8% by the field jar test, 3% by the laboratory sieve.** Excess silt coats the grains and destroys the cement–aggregate bond."
+        "mnemonic": "**8% by the field jar test, 3% by the laboratory sieve.** Excess silt coats the grains and destroys the cement–aggregate bond.",
+        "trap": "**3 per cent is the limit for silt by WEIGHT**, and it is offered first. The field sedimentation test measures volume, where the loose silt occupies more space."
       }
     },
     {
@@ -1277,7 +1296,8 @@
       },
       "examTip": {
         "trick": "Keep the certification marks separate: **NS** is Nepal Standard, **ISI** is the Indian equivalent, and **CE** is European conformity.",
-        "mnemonic": "**NS for Nepal**, administered by the Nepal Bureau of Standards and Metrology."
+        "mnemonic": "**NS for Nepal**, administered by the Nepal Bureau of Standards and Metrology.",
+        "trap": "**ISI and BIS marks are Indian** and CE is European — all three are real certification marks. The Nepal Standard mark is NS."
       }
     },
     {
@@ -1307,7 +1327,8 @@
       },
       "examTip": {
         "trick": "Two limits, and the tougher one applies where the surface is trafficked: **30% for wearing surfaces, 45% for other concrete.** The same 30/45 split applies to the aggregate crushing value.",
-        "mnemonic": "**30 for wearing, 45 for the rest** — impact and crushing values both."
+        "mnemonic": "**30 for wearing, 45 for the rest** — impact and crushing values both.",
+        "trap": "**45 per cent is the limit for ordinary concrete**, and it is offered last. A wearing surface takes the traffic directly, so its aggregate must be tougher."
       }
     },
     {
@@ -1400,7 +1421,8 @@
       },
       "examTip": {
         "trick": "A DPC has one job: **break the capillary path**. Anything continuous and impervious works — bitumen felt, mastic asphalt, dense cement concrete, or a course of engineering brick.",
-        "mnemonic": "**DPC goes 150 mm above finished ground level**, and must be continuous — one gap and the damp simply walks around it."
+        "mnemonic": "**DPC goes 150 mm above finished ground level**, and must be continuous — one gap and the damp simply walks around it.",
+        "trap": "**Cement mortar, lime concrete and stone slab have all been used as damp courses**, which makes every option arguable. Bitumen is the one that is genuinely impervious and slightly flexible."
       }
     },
     {
@@ -1493,7 +1515,8 @@
       },
       "examTip": {
         "trick": "The economic threshold: a raft pays when individual footings would cover **more than about half the plan area**.",
-        "mnemonic": "**A raft SPREADS the load; piles TRANSFER it downward.** Different problems — a raft does nothing to reach a deeper stratum. Its second benefit is that it ties the structure together, cutting *differential* settlement."
+        "mnemonic": "**A raft SPREADS the load; piles TRANSFER it downward.** Different problems — a raft does nothing to reach a deeper stratum. Its second benefit is that it ties the structure together, cutting *differential* settlement.",
+        "trap": "**Option C describes a PILE foundation**, which carries load down rather than spreading it. A raft works by spreading the load over the whole footprint."
       }
     },
     {
@@ -1555,7 +1578,8 @@
       },
       "examTip": {
         "trick": "Single scaffolding needs holes in the wall for the putlogs, so it suits **brickwork**, where holes can be left and filled later. Stone masonry cannot be holed, so it needs **double (mason's)** scaffolding with two rows of standards.",
-        "mnemonic": "**Single = bricklayer's (holes allowed). Double = mason's (no holes in stone).**"
+        "mnemonic": "**Single = bricklayer's (holes allowed). Double = mason's (no holes in stone).**",
+        "trap": "**Steel and suspended scaffolding are classified by MATERIAL and by support**, not by the number of standards. Bricklayer's scaffolding is the other name for single scaffolding."
       }
     },
     {
@@ -1585,7 +1609,8 @@
       },
       "examTip": {
         "trick": "Two independent rules of thumb, and a good stair satisfies both: **R × T = 400–450 cm²** and **2R + T = 550–600 mm**.",
-        "mnemonic": "**Product 400–450, sum 2R+T about 600.** A typical result is a 150 mm rise with a 300 mm tread."
+        "mnemonic": "**Product 400–450, sum 2R+T about 600.** A typical result is a 150 mm rise with a 300 mm tread.",
+        "trap": "**The options are a smooth run of 200s**, so the figure has to be recalled. The companion rule, rise plus tread about 40 to 45 cm, is a useful cross-check."
       }
     },
     {
@@ -1615,7 +1640,8 @@
       },
       "examTip": {
         "trick": "Learn the span ladder for timber trusses: **king post up to 8 m, queen post 8–12 m, mansard and truncated for more.**",
-        "mnemonic": "**One king to 8, two queens to 12.** The king post has a single central vertical; the queen post has two, which is what lets it span further."
+        "mnemonic": "**One king to 8, two queens to 12.** The king post has a single central vertical; the queen post has two, which is what lets it span further.",
+        "trap": "**A queen post truss takes over above this span**, which is what the limit marks. A single central post cannot usefully support a longer tie beam."
       }
     },
     {
@@ -1709,7 +1735,8 @@
       },
       "examTip": {
         "trick": "Modular brick is **190 × 90 × 90 mm**, and with a 10 mm joint the module becomes a clean **200 × 100 × 100**. That is the point of the modular system: the arithmetic is all in round numbers.",
-        "mnemonic": "**Brick 190, module 200.** Traditional (non-modular) brick is 230 × 110 × 70, giving a 240 mm wall instead."
+        "mnemonic": "**Brick 190, module 200.** Traditional (non-modular) brick is 230 × 110 × 70, giving a 240 mm wall instead.",
+        "trap": "**100 mm is a HALF-brick wall and 300 mm a one-and-a-half-brick wall.** The modular brick is 190 mm long plus a 10 mm joint, which gives the 200."
       }
     },
     {
@@ -1769,7 +1796,8 @@
       },
       "examTip": {
         "trick": "The added term **Ah² is always positive**, so the moment of inertia about any parallel axis is always **greater** than about the centroidal one. That fact alone rejects any option with a minus sign.",
-        "mnemonic": "**Move away from the centroid and I only ever grows.** Which is why the centroidal axis gives the minimum."
+        "mnemonic": "**Move away from the centroid and I only ever grows.** Which is why the centroidal axis gives the minimum.",
+        "trap": "**Option C omits the square**, which would make the units inconsistent. The shifted moment of inertia is always LARGER than the centroidal one, which rules out the subtracting options."
       }
     },
     {
@@ -1799,7 +1827,8 @@
       },
       "examTip": {
         "trick": "Z ties bending moment to stress: **σ = M/Z**. Units check it — I is m⁴ and y is m, so I/y is m³ ✓, which is what a section modulus must be.",
-        "mnemonic": "**Z = I/y**, and for an unsymmetrical section there are two values — use **y to the extreme fibre in tension** for the critical check."
+        "mnemonic": "**Z = I/y**, and for an unsymmetrical section there are two values — use **y to the extreme fibre in tension** for the critical check.",
+        "trap": "**I/A is the square of the radius of gyration**, a different property entirely, and it is offered. Section modulus divides by the extreme fibre distance, so its units are length cubed."
       }
     },
     {
@@ -1829,7 +1858,8 @@
       },
       "examTip": {
         "trick": "By the perpendicular axis theorem, **J = I_xx + I_yy = πd⁴/64 + πd⁴/64 = πd⁴/32.** The polar value is exactly **twice** the diametral one.",
-        "mnemonic": "**64 for a diameter, 32 for polar.** Halve the denominator, double the value."
+        "mnemonic": "**64 for a diameter, 32 for polar.** Halve the denominator, double the value.",
+        "trap": "**πd⁴/64 is the value about a DIAMETER**, and the polar value is twice it by the perpendicular axis theorem. Option D is dimensionally wrong."
       }
     },
     {
@@ -1859,7 +1889,8 @@
       },
       "examTip": {
         "trick": "This is the base value from which the others follow: polar is twice it, and the section modulus is this divided by d/2.",
-        "mnemonic": "**πd⁴/64 about a diameter.** Note the **fourth power** — doubling a shaft's diameter multiplies its stiffness by sixteen."
+        "mnemonic": "**πd⁴/64 about a diameter.** Note the **fourth power** — doubling a shaft's diameter multiplies its stiffness by sixteen.",
+        "trap": "**πd⁴/32 is the POLAR moment**, which is twice this, and the two are routinely swapped. Diametral is the smaller of the pair."
       }
     },
     {
@@ -1889,7 +1920,8 @@
       },
       "examTip": {
         "trick": "Work it rather than recall it: **k = √(I/A) = √[(bd³/12)/(bd)] = √(d²/12) = d/√12 ≈ 0.289d.** Note that **b cancels** — the width is irrelevant.",
-        "mnemonic": "**k ≈ 0.289 d.** The radius of gyration depends only on the dimension in the plane of bending."
+        "mnemonic": "**k ≈ 0.289 d.** The radius of gyration depends only on the dimension in the plane of bending.",
+        "trap": "**d/2 and d/3 look like plausible fractions of the depth** but neither comes from √(I/A). Taking bd³/12 over bd leaves d²/12, whose root is d/√12."
       }
     },
     {
@@ -1950,7 +1982,8 @@
       },
       "examTip": {
         "trick": "The product of inertia **I_xy = ∫xy dA** cancels to zero when the area is mirrored about either axis, because every element at +x is matched by one at −x.",
-        "mnemonic": "**Symmetry kills the product of inertia** — and when it is zero, those axes are the **principal axes**, about which I is maximum and minimum."
+        "mnemonic": "**Symmetry kills the product of inertia** — and when it is zero, those axes are the **principal axes**, about which I is maximum and minimum.",
+        "trap": "**'Both axes through the centroid' is not enough** — an angle section has centroidal axes with a non-zero product of inertia. Symmetry is what forces the cancellation."
       }
     },
     {
@@ -1980,7 +2013,8 @@
       },
       "examTip": {
         "trick": "Derive it in one line: **Z = I/y = (πd⁴/64)/(d/2) = πd³/32.**",
-        "mnemonic": "**Third power for section modulus, fourth power for I.** Z governs strength; I governs stiffness."
+        "mnemonic": "**Third power for section modulus, fourth power for I.** Z governs strength; I governs stiffness.",
+        "trap": "**Two options carry d to the fourth power**, which is a moment of inertia, not a section modulus. Dividing πd⁴/64 by the radius d/2 gives πd³/32."
       }
     },
     {
@@ -2010,7 +2044,8 @@
       },
       "examTip": {
         "trick": "Straight from the parallel axis theorem: **I = I_G + Ah²**, and Ah² can never be negative. So I is smallest when h = 0 — at the centroid.",
-        "mnemonic": "**The centroidal axis always gives the minimum I.** Any parallel shift, in either direction, increases it."
+        "mnemonic": "**The centroidal axis always gives the minimum I.** Any parallel shift, in either direction, increases it.",
+        "trap": "**'An axis of symmetry only' is too narrow** — a section may have no axis of symmetry and still have a centroidal axis. The parallel axis theorem only ever adds, so the centroidal value is the floor."
       }
     },
     {
@@ -2040,7 +2075,8 @@
       },
       "examTip": {
         "trick": "It exists to stop errors accumulating: establish a few points to **high accuracy** first (the framework), then fill in detail within them. Working part-to-whole lets a small early error propagate across the entire survey.",
-        "mnemonic": "**Whole to part, and always check.** The companion principle is to fix a point by at least two independent measurements."
+        "mnemonic": "**Whole to part, and always check.** The companion principle is to fix a point by at least two independent measurements.",
+        "trap": "**'Working from part to whole' is the exact inversion** and is the most-picked wrong answer. Starting small lets every small error accumulate across the survey."
       }
     },
     {
@@ -2101,7 +2137,8 @@
       },
       "examTip": {
         "trick": "Learn the quadrant table and this question takes five seconds: **0–90° → N θ E; 90–180° → S (180−θ) E; 180–270° → S (θ−180) W; 270–360° → N (360−θ) W.** Here 200° sits in the third quadrant, so 200 − 180 = 20, giving **S 20° W**.",
-        "mnemonic": "**Quadrants run N-E, S-E, S-W, N-W clockwise from north.** 200° is just past south, heading west — so the letters must be S and W before you compute anything."
+        "mnemonic": "**Quadrants run N-E, S-E, S-W, N-W clockwise from north.** 200° is just past south, heading west — so the letters must be S and W before you compute anything.",
+        "trap": "**200° lies in the third quadrant, so both letters are the 'far' ones.** Subtracting from 180 instead of 180 being subtracted from it flips the answer into the wrong quadrant."
       }
     },
     {
@@ -2131,7 +2168,8 @@
       },
       "examTip": {
         "trick": "The test is arithmetic and needs no equipment: for any line, **FB − BB should be exactly 180°**. A discrepancy means the needle was deflected at one or both ends.",
-        "mnemonic": "**Find the pair of stations whose difference IS 180° — those two are free of attraction**, and every other bearing is corrected from them."
+        "mnemonic": "**Find the pair of stations whose difference IS 180° — those two are free of attraction**, and every other bearing is corrected from them.",
+        "trap": "**Option A compares magnetic with TRUE bearing**, which differs by declination everywhere, local attraction or not. Local attraction shows up as fore and back bearings that fail to differ by 180°."
       }
     },
     {
@@ -2161,7 +2199,8 @@
       },
       "examTip": {
         "trick": "Three quantities must agree, and all three come from different columns of the field book — which is what makes it a genuine check rather than a repeat of the same arithmetic.",
-        "mnemonic": "**Rise and fall: three-part check. Height of instrument: two-part check** (ΣBS − ΣFS = last RL − first RL only). That extra leg is why the rise-and-fall method is preferred where accuracy matters."
+        "mnemonic": "**Rise and fall: three-part check. Height of instrument: two-part check** (ΣBS − ΣFS = last RL − first RL only). That extra leg is why the rise-and-fall method is preferred where accuracy matters.",
+        "trap": "**Option A is the check for the HEIGHT OF INSTRUMENT method**, which has only two terms. The rise and fall method gives a third, which is what makes its check complete."
       }
     },
     {
@@ -2191,7 +2230,8 @@
       },
       "examTip": {
         "trick": "Rank benchmarks by permanence: **GTS** (national, precise, tied to mean sea level), **permanent** (established by other agencies), **arbitrary** (assumed value for a local job), **temporary** (a mark for one day's work).",
-        "mnemonic": "**GTS is the national datum**, from the Great Trigonometrical Survey."
+        "mnemonic": "**GTS is the national datum**, from the Great Trigonometrical Survey.",
+        "trap": "**A permanent benchmark is also fixed and durable**, which makes option C the strongest distractor. The GTS benchmark is the one tied to mean sea level by the national survey."
       }
     },
     {
@@ -2253,7 +2293,8 @@
       },
       "examTip": {
         "trick": "Two-face observation reverses the instrument's geometry, so any error fixed in the instrument appears with **opposite sign** on the second face and averages out.",
-        "mnemonic": "**Face left and face right cancel the instrument's own faults, but never the operator's.** It does not remove eccentricity of centring, nor a badly levelled plate bubble — those need a different remedy."
+        "mnemonic": "**Face left and face right cancel the instrument's own faults, but never the operator's.** It does not remove eccentricity of centring, nor a badly levelled plate bubble — those need a different remedy.",
+        "trap": "**Circle graduation and eccentricity errors are removed by changing the ZERO**, not the face. Changing face reverses the instrument, which cancels collimation and trunnion axis errors."
       }
     },
     {
@@ -2283,7 +2324,8 @@
       },
       "examTip": {
         "trick": "Two rules, two assumptions: **Bowditch** assumes linear and angular precision are **comparable** (correction shared in proportion to leg length); **Transit** assumes the **angles are more precise** than the distances.",
-        "mnemonic": "**Bowditch = Both equally good. Transit = Trust the angles.**"
+        "mnemonic": "**Bowditch = Both equally good. Transit = Trust the angles.**",
+        "trap": "**Transit rule is the one that assumes ANGULAR measurement is the more accurate.** Bowditch applies when the chain and the theodolite are of comparable precision."
       }
     },
     {
@@ -2313,7 +2355,8 @@
       },
       "examTip": {
         "trick": "**K** is the multiplying constant, usually **100**, and **C** the additive constant, usually **0** for a modern internal-focusing telescope. So in practice the distance is simply **100 × staff intercept**.",
-        "mnemonic": "**Multiply the intercept by 100.** A 0.5 m intercept means 50 m away."
+        "mnemonic": "**Multiply the intercept by 100.** A 0.5 m intercept means 50 m away.",
+        "trap": "**f/i is the multiplying constant K alone**, not the distance, and the cos² term belongs to an inclined sight. With a horizontal sight the formula is simply Ks + C."
       }
     },
     {
@@ -2374,7 +2417,8 @@
       },
       "examTip": {
         "trick": "Two definitions exist and give different constants: **1719/D for the 30 m chord** definition, and **1746/D for the 30 m arc**. Nepali and Indian practice uses the chord definition.",
-        "mnemonic": "**1719 over D.** A 1° curve therefore has a radius of about 1719 m — and the radius halves as the degree doubles."
+        "mnemonic": "**1719 over D.** A 1° curve therefore has a radius of about 1719 m — and the radius halves as the degree doubles.",
+        "trap": "**1719 is for a 30 m chord and 1146 for a 20 m one** — both are real constants for different chord definitions. 5730 belongs to the arc definition."
       }
     },
     {
@@ -2435,7 +2479,8 @@
       },
       "examTip": {
         "trick": "Take a reading from each bank with the instrument close to each end in turn. The errors are **equal and of opposite sign** in the two sets, so averaging removes them exactly.",
-        "mnemonic": "**Level from both banks and average.** Used across rivers and ravines, where you cannot set the instrument midway — which is the normal way of cancelling collimation error."
+        "mnemonic": "**Level from both banks and average.** Used across rivers and ravines, where you cannot set the instrument midway — which is the normal way of cancelling collimation error.",
+        "trap": "**Curvature and refraction both vary with sight length**, so taking the mean of two opposite setups cancels them. Option D confuses the method with its usual occasion, a river crossing."
       }
     },
     {
@@ -2497,7 +2542,8 @@
       },
       "examTip": {
         "trick": "Three satellites would fix x, y and z — but the receiver's clock is a **fourth unknown**, and correcting it needs a fourth observation. A cheap quartz clock is the reason.",
-        "mnemonic": "**Three for position, one for time.** Three satellites give a 2-D fix only, if the altitude is assumed."
+        "mnemonic": "**Three for position, one for time.** Three satellites give a 2-D fix only, if the altitude is assumed.",
+        "trap": "**Three satellites would be enough if the receiver clock were perfect.** The fourth is needed to solve for the clock error along with the three coordinates."
       }
     },
     {
@@ -2527,7 +2573,8 @@
       },
       "examTip": {
         "trick": "The centre line method's advantage is speed — one length serves every item in a wall. Its trap is **junctions**: at every cross wall or T-junction the centre line must be **shortened by half the breadth** of the item, for each junction.",
-        "mnemonic": "**One length, many items — but deduct at every junction.** Forgetting the deduction over-measures the work."
+        "mnemonic": "**One length, many items — but deduct at every junction.** Forgetting the deduction over-measures the work.",
+        "trap": "**The centre line length is a LENGTH**, so multiplying it by an area would give a volume four dimensions deep. Only the cross-section of the item is wanted."
       }
     },
     {
@@ -2557,7 +2604,8 @@
       },
       "examTip": {
         "trick": "Convert by unit weight: **w = d²/162 kg per metre** with d in mm. So a 12 mm bar is 0.89 kg/m and a 20 mm bar is 2.47 kg/m.",
-        "mnemonic": "**d²/162 kg per metre.** Steel is bought and measured by weight even though it is drawn and cut by length."
+        "mnemonic": "**d²/162 kg per metre.** Steel is bought and measured by weight even though it is drawn and cut by length.",
+        "trap": "**Running metres is how the bar is CUT and scheduled**, which makes option C tempting. Steel is bought and billed by weight."
       }
     },
     {
@@ -2587,7 +2635,8 @@
       },
       "examTip": {
         "trick": "The standard allowances in a detailed estimate: **contingencies 3–5%**, **work-charged establishment about 1.5–2%**, and **contractor's profit 10–15%** built into the rate analysis.",
-        "mnemonic": "**3–5% for what you did not foresee.** It covers minor unforeseen items, not design changes — those need a revised estimate."
+        "mnemonic": "**3–5% for what you did not foresee.** It covers minor unforeseen items, not design changes — those need a revised estimate.",
+        "trap": "**10 to 15 per cent is nearer the allowance for WORK CHARGED establishment and other heads.** Contingencies alone are a few per cent."
       }
     },
     {
@@ -2648,7 +2697,8 @@
       },
       "examTip": {
         "trick": "Three areas in descending order: **plinth area** (everything at plinth level, measured externally), **carpet area** (only the usable floor), and between them the difference — walls, circulation and services.",
-        "mnemonic": "**Carpet area is where you could actually lay a carpet.** It is typically 50–65% of the plinth area."
+        "mnemonic": "**Carpet area is where you could actually lay a carpet.** It is typically 50–65% of the plinth area.",
+        "trap": "**Option A subtracts the land outside the building**, which is not part of the plinth area in the first place. The carpet area is what is left to walk on inside."
       }
     },
     {
@@ -2678,7 +2728,8 @@
       },
       "examTip": {
         "trick": "**Lead is horizontal; lift is vertical.** Both are paid for separately from the excavation itself, because both add cost without adding volume.",
-        "mnemonic": "**Lead along, lift up.** The first 30 m of lead is usually included in the basic rate, with extra paid beyond it."
+        "mnemonic": "**Lead along, lift up.** The first 30 m of lead is usually included in the basic rate, with extra paid beyond it.",
+        "trap": "**The vertical term is called LIFT**, and it is offered as option B — the two are measured and paid separately. Lead is purely horizontal."
       }
     },
     {
@@ -2709,7 +2760,8 @@
       },
       "examTip": {
         "trick": "The schedule is what the bar bender actually works from, and what the steel is ordered against. It also feeds the **cutting length**, which is the straight length plus hooks and bends less the bend allowances.",
-        "mnemonic": "**Shape, size, number, length, bending.** A 90° bend allowance is 2d and a 135° hook is 3d for mild steel."
+        "mnemonic": "**Shape, size, number, length, bending.** A 90° bend allowance is 2d and a 135° hook is 3d for mild steel.",
+        "trap": "**Three options describe cost or sequence documents.** A bar bending schedule is a fabrication drawing in tabular form."
       }
     },
     {
@@ -2740,7 +2792,8 @@
       },
       "examTip": {
         "trick": "Straight line depreciation writes off an **equal amount every year**, so the book value falls linearly to the salvage value at year n.",
-        "mnemonic": "**(Cost − Scrap) ÷ Life.** Compare with the **declining balance** method, which writes off a fixed *percentage* and so depreciates faster early on — closer to how plant actually loses value."
+        "mnemonic": "**(Cost − Scrap) ÷ Life.** Compare with the **declining balance** method, which writes off a fixed *percentage* and so depreciates faster early on — closer to how plant actually loses value.",
+        "trap": "**Option B ADDS the salvage value**, which would increase the depreciation for an asset worth more at the end. Only the value actually lost is written off."
       }
     },
     {
@@ -2802,7 +2855,8 @@
       },
       "examTip": {
         "trick": "The rule exists because measuring and deducting every tiny opening costs more in surveyor's time than the plaster is worth. The same 0.5 m² threshold appears in several IS 1200 rules.",
-        "mnemonic": "**Under half a square metre, ignore it.** Between 0.5 and 3 m², deduct one face only; above 3 m², deduct both faces."
+        "mnemonic": "**Under half a square metre, ignore it.** Between 0.5 and 3 m², deduct one face only; above 3 m², deduct both faces.",
+        "trap": "**The brickwork exemption is 0.1 m², an order smaller**, and the two limits are easily transposed. Plastering tolerates a larger unmeasured opening."
       }
     },
     {
@@ -2832,7 +2886,8 @@
       },
       "examTip": {
         "trick": "Match the estimate to the trigger: **revised** (cost exceeded by over 5%), **supplementary** (extra work added), **complete** (the original plus all supplementaries together).",
-        "mnemonic": "**Supplementary = something extra turned up.** It is submitted with the original estimate so the sanctioning authority sees the total."
+        "mnemonic": "**Supplementary = something extra turned up.** It is submitted with the original estimate so the sanctioning authority sees the total.",
+        "trap": "**A REVISED estimate covers the same work at changed rates**, and it is offered first. A supplementary estimate covers work that was not in the original scope at all."
       }
     },
     {
@@ -2863,7 +2918,8 @@
       },
       "examTip": {
         "trick": "**Year's purchase = 100 / rate of interest.** So at 8% the YP is 12.5, and capitalised value = net annual income × 12.5.",
-        "mnemonic": "**YP is how many years' income the property is worth.** A lower interest rate means a higher YP and a higher valuation — which is why property values rise when interest rates fall."
+        "mnemonic": "**YP is how many years' income the property is worth.** A lower interest rate means a higher YP and a higher valuation — which is why property values rise when interest rates fall.",
+        "trap": "**Year's purchase is the reciprocal of the rate of interest**, so option A is the inverse of the answer. Multiplying income by the rate would give a far smaller figure than the property is worth."
       }
     },
     {
@@ -2894,7 +2950,8 @@
       },
       "examTip": {
         "trick": "At the conception stage there are no detailed drawings, so nothing can be measured. The only available basis is the cost of a **similar completed building** per square metre of plinth.",
-        "mnemonic": "**Approximate estimate for administrative approval; detailed estimate for technical sanction and tendering.**"
+        "mnemonic": "**Approximate estimate for administrative approval; detailed estimate for technical sanction and tendering.**",
+        "trap": "**Detailed measurement and actual invoiced rates belong to the DETAILED estimate**, prepared much later. At conception nothing has been measured, so a rate per square metre is all that is available."
       }
     },
     {

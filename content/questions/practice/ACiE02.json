@@ -60,7 +60,8 @@
       },
       "examTip": {
         "trick": "This one relation solves most phase problems. Check it at saturation: with **S = 1** it reduces to **e = wG**, which is the standard saturated-soil shortcut.",
-        "mnemonic": "**\"See Sw-GEE\" — eS = wG.** Learn this and the whole phase diagram opens up; almost every other relation can be derived from it plus the definitions."
+        "mnemonic": "**\"See Sw-GEE\" — eS = wG.** Learn this and the whole phase diagram opens up; almost every other relation can be derived from it plus the definitions.",
+        "trap": "**All four options rearrange the same four symbols.** Test with a saturated soil: S = 1 must give e = wG, which only one option does."
       }
     },
     {
@@ -121,7 +122,8 @@
       },
       "examTip": {
         "trick": "The full specification matters: a **13 mm groove closure at 25 blows**, with the cup falling **10 mm** each time. Since hitting exactly 25 is luck, the test is run at several water contents and the value read off the **flow curve** at 25.",
-        "mnemonic": "**25 blows, 13 mm closure.** The plastic limit is the quite different 3 mm thread test."
+        "mnemonic": "**25 blows, 13 mm closure.** The plastic limit is the quite different 3 mm thread test.",
+        "trap": "**The test is run across a RANGE of blow counts and plotted**, which is why several look plausible. The liquid limit is read off at exactly 25."
       }
     },
     {
@@ -151,7 +153,8 @@
       },
       "examTip": {
         "trick": "PI measures the **range of water content over which the soil behaves plastically**. A high PI means a fat clay that stays workable over a wide moisture range; a PI near zero means a silt that goes from stiff to slurry almost at once.",
-        "mnemonic": "**PI = LL − PL.** Also worth holding: **liquidity index LI = (w − PL)/PI**, which says where the *natural* water content sits in that range — above 1 and the soil is effectively a liquid."
+        "mnemonic": "**PI = LL − PL.** Also worth holding: **liquidity index LI = (w − PL)/PI**, which says where the *natural* water content sits in that range — above 1 and the soil is effectively a liquid.",
+        "trap": "**Every option is a combination of real Atterberg limits**, so each looks like a definition. The plasticity index is the width of the plastic range."
       }
     },
     {
@@ -181,7 +184,8 @@
       },
       "examTip": {
         "trick": "Two criteria must be met **together**, and forgetting the second is the usual error: **C_c between 1 and 3**, AND **C_u > 4 for gravel** or **> 6 for sand**.",
-        "mnemonic": "**Cc between 1 and 3; Cu above 4 (gravel) or 6 (sand).** Well graded means a good spread of sizes, so the small grains fill the voids between the large — which is why it compacts densely and drains predictably."
+        "mnemonic": "**Cc between 1 and 3; Cu above 4 (gravel) or 6 (sand).** Well graded means a good spread of sizes, so the small grains fill the voids between the large — which is why it compacts densely and drains predictably.",
+        "trap": "**C_c is the coefficient of CURVATURE, not uniformity**, and the uniformity thresholds of 4 and 6 are offered to blur the two. Curvature must sit between 1 and 3 for a smooth grading."
       }
     },
     {

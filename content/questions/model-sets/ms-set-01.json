@@ -2796,7 +2796,8 @@
       },
       "examTip": {
         "trick": "A **prime coat** is a low-viscosity binder applied to an **absorbent granular base** — it penetrates, plugs the surface voids and provides a bond for the bituminous layer above.",
-        "mnemonic": "**PRIME on a granular base (penetrates); TACK on an existing bituminous or concrete surface (bonds, does not penetrate); SEAL coat on top of the finished surface (waterproofs and provides skid resistance).** Three coats, three different jobs — and applying the wrong one gives a layer that delaminates."
+        "mnemonic": "**PRIME on a granular base (penetrates); TACK on an existing bituminous or concrete surface (bonds, does not penetrate); SEAL coat on top of the finished surface (waterproofs and provides skid resistance).** Three coats, three different jobs — and applying the wrong one gives a layer that delaminates.",
+        "trap": "**A TACK coat is the one applied between two bituminous layers**, and it is offered second. The prime coat goes onto an unbound granular base, which it has to penetrate and seal."
       }
     },
     {
