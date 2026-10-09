@@ -2799,7 +2799,8 @@
       },
       "examTip": {
         "trick": "The **grid iron (reticular)** layout provides **multiple paths** to every point, so a burst main can be isolated without cutting off supply, and dead ends are eliminated.",
-        "mnemonic": "**Grid iron: best reliability and no stagnation, but the most pipe and the hardest to analyse (needs Hardy Cross). Dead end (tree): cheapest and simplest, but one break cuts off everything beyond it, and dead ends stagnate.** Ring and radial systems sit between."
+        "mnemonic": "**Grid iron: best reliability and no stagnation, but the most pipe and the hardest to analyse (needs Hardy Cross). Dead end (tree): cheapest and simplest, but one break cuts off everything beyond it, and dead ends stagnate.** Ring and radial systems sit between.",
+        "trap": "**The dead end system is the cheapest and simplest**, which is what recommends it and also what condemns it here. A grid has a second path to every point when one main is shut."
       }
     },
     {
@@ -2829,7 +2830,8 @@
       },
       "examTip": {
         "trick": "Head bands: **low below about 30 m, medium 30–250 m, high above 250 m** — and the band chooses the turbine.",
-        "mnemonic": "**High head → PELTON (impulse). Medium → Francis. Low → Kaplan.** Nepal's Himalayan streams are the classic high-head, low-flow case, which is why Pelton machines dominate. At 300 m the jet velocity is **√(2 × 9.81 × 300) ≈ 76 m/s**, and the runner runs at half that."
+        "mnemonic": "**High head → PELTON (impulse). Medium → Francis. Low → Kaplan.** Nepal's Himalayan streams are the classic high-head, low-flow case, which is why Pelton machines dominate. At 300 m the jet velocity is **√(2 × 9.81 × 300) ≈ 76 m/s**, and the runner runs at half that.",
+        "trap": "**The class boundaries are a matter of convention**, so the figures have to be recalled rather than reasoned. Micro hydro is classified by CAPACITY, not head, which makes it the odd option."
       }
     },
     {
@@ -2922,7 +2924,8 @@
       },
       "examTip": {
         "trick": "The phreatic line is the **top streamline**, and the **pore pressure on it is atmospheric** — so the pressure head is zero and the total head equals the elevation. That boundary condition is what makes the flow net solvable.",
-        "mnemonic": "**Keep the phreatic line INSIDE the dam.** If it emerges on the downstream face, the face saturates and sloughs — which is exactly why a **downstream filter drain or rock toe** is provided, to draw the line safely back down inside the section."
+        "mnemonic": "**Keep the phreatic line INSIDE the dam.** If it emerges on the downstream face, the face saturates and sloughs — which is exactly why a **downstream filter drain or rock toe** is provided, to draw the line safely back down inside the section.",
+        "trap": "**The hydraulic grade line and the energy line are pipe-flow terms**, and an equipotential line runs across the flow. The phreatic line is the top of the saturated zone."
       }
     },
     {
@@ -2952,7 +2955,8 @@
       },
       "examTip": {
         "trick": "Cavitation strikes where the **pressure is lowest**, and in a reaction turbine that is at the **runner exit / draft tube inlet**, downstream of all the energy extraction.",
-        "mnemonic": "**Thoma's cavitation parameter σ = (H_atm − H_vapour − H_suction)/H compares the plant against a critical value.** The practical control is the **setting level** — placing the runner low enough (sometimes below tailwater) that the pressure never reaches vapour pressure. **At altitude H_atm is lower, so the permitted setting is lower** — a real constraint in Nepal."
+        "mnemonic": "**Thoma's cavitation parameter σ = (H_atm − H_vapour − H_suction)/H compares the plant against a critical value.** The practical control is the **setting level** — placing the runner low enough (sometimes below tailwater) that the pressure never reaches vapour pressure. **At altitude H_atm is lower, so the permitted setting is lower** — a real constraint in Nepal.",
+        "trap": "**The nozzle belongs to an IMPULSE turbine**, so it cannot be the answer for a reaction machine. Cavitation needs low pressure, which is at the runner exit."
       }
     },
     {
@@ -2982,7 +2986,8 @@
       },
       "examTip": {
         "trick": "Generator frequency is tied to rotational speed, so the speed must be held constant as the electrical load varies. The governor senses speed and adjusts the **flow** — moving the guide vanes or the spear valve.",
-        "mnemonic": "**Governor = speed control = frequency control.** It is also the origin of the **water hammer** problem: a sudden load rejection makes the governor close the gates fast, and the decelerating water column generates the surge. That is why the **surge tank and the governor timing are designed together**."
+        "mnemonic": "**Governor = speed control = frequency control.** It is also the origin of the **water hammer** problem: a sudden load rejection makes the governor close the gates fast, and the decelerating water column generates the surge. That is why the **surge tank and the governor timing are designed together**.",
+        "trap": "**Each wrong option names a real need in a hydro plant** — head, sediment, cavitation — and each is met by something else. The governor exists to hold the speed, and therefore the frequency."
       }
     },
     {
@@ -3012,7 +3017,8 @@
       },
       "examTip": {
         "trick": "**CBR = (test load ÷ standard load) × 100**, and the standard load is the value for a **standard crushed stone** at the same penetration (1370 kg at 2.5 mm, 2055 kg at 5 mm).",
-        "mnemonic": "**CBR is a RATIO against crushed stone, expressed as a percentage — so crushed stone itself is 100%.** Take the value at **2.5 mm** normally; if the 5 mm value is higher, repeat the test, and if it repeats, use the 5 mm value. CBR is soaked for 4 days to model the worst monsoon condition."
+        "mnemonic": "**CBR is a RATIO against crushed stone, expressed as a percentage — so crushed stone itself is 100%.** Take the value at **2.5 mm** normally; if the 5 mm value is higher, repeat the test, and if it repeats, use the 5 mm value. CBR is soaked for 4 days to model the worst monsoon condition.",
+        "trap": "**The test is a RATIO against a standard material**, which is why it is a percentage with no units. The standard is crushed stone, not any of the softer materials offered."
       }
     },
     {
@@ -3042,7 +3048,8 @@
       },
       "examTip": {
         "trick": "**Obligatory points** are of two kinds, and they pull in opposite directions: points the alignment **must pass through** (a bridge site, a mountain pass, an intermediate town) and points it **must avoid** (a lake, a religious site, unstable ground).",
-        "mnemonic": "**Obligatory points fix the alignment before any curve is drawn.** In Nepal the two that dominate are the **bridge crossing site** (chosen for a straight, stable reach) and the **pass or saddle** — and the road is then designed backwards from those fixed points."
+        "mnemonic": "**Obligatory points fix the alignment before any curve is drawn.** In Nepal the two that dominate are the **bridge crossing site** (chosen for a straight, stable reach) and the **pass or saddle** — and the road is then designed backwards from those fixed points.",
+        "trap": "**'Control points' and 'intersection points' are both real surveying terms** and both sound more technical. Obligatory points are the ones the alignment is obliged to pass."
       }
     },
     {
@@ -3102,7 +3109,8 @@
       },
       "examTip": {
         "trick": "Bid security is forfeited if a bidder **withdraws during the validity period** or **refuses to sign** the contract after award — so it makes a bid a serious commitment rather than a free option.",
-        "mnemonic": "**Bid security (1–3% of the estimate) commits the BID; PERFORMANCE security (5–10% of the contract) commits the WORK; retention money (5–10% of each payment) covers DEFECTS.** Three securities, three stages, three different risks."
+        "mnemonic": "**Bid security (1–3% of the estimate) commits the BID; PERFORMANCE security (5–10% of the contract) commits the WORK; retention money (5–10% of each payment) covers DEFECTS.** Three securities, three stages, three different risks.",
+        "trap": "**Performance security guarantees the work** and mobilisation advance is the payment, so options B and C are other securities under other names. Bid security binds the bidder to the bid."
       }
     }
   ],
