@@ -711,12 +711,12 @@
       "marks": 1,
       "stem": "The Bernoulli equation states that:",
       "options": [
-        "Discharge is constant throughout the section",
-        "Energy is constant for one streamline and is different from another streamline",
-        "Energy is constant throughout the flow",
-        "None of the above"
+        "Energy is constant everywhere in the flow, on every streamline alike",
+        "Discharge is constant across every section of the flow",
+        "Momentum is conserved along a streamline but energy is not",
+        "Energy is constant along one streamline and may differ between streamlines"
       ],
-      "answerIndex": 1,
+      "answerIndex": 3,
       "solution": "**Energy is constant along one streamline, and may differ from streamline to streamline.**\n\nBernoulli's equation,\n\n> p/γ + v²/2g + z = constant\n\nis obtained by integrating Euler's equation **along a streamline**. The constant of integration therefore belongs to *that* streamline. Two different streamlines in the same flow can perfectly well carry different total heads — for example in a boundary layer, or in flow with vorticity.\n\nThe constant becomes the same for **all** streamlines only in the special case of **irrotational** flow, which is an extra assumption, not part of the statement.\n\nWhy the others are wrong:\n- **(a)** is the continuity equation (Q = A₁v₁ = A₂v₂), a statement of mass conservation, not energy.\n- **(c)** overclaims — it holds only for irrotational flow.\n\nAlso recall the assumptions: steady, incompressible, non-viscous flow, along a streamline. Real flows need a loss term: p₁/γ + v₁²/2g + z₁ = p₂/γ + v₂²/2g + z₂ + h_{L}.",
       "difficulty": "medium",
       "tags": [
@@ -946,12 +946,12 @@
       "marks": 1,
       "stem": "A Newtonian fluid is one which:",
       "options": [
-        "Does not follow Newton's law of viscosity",
-        "Is a mathematical concept",
-        "Follows that shear stress is directly proportional to velocity gradient",
-        "Has properties of real fluid"
+        "Has a shear stress that does not depend on the velocity gradient",
+        "Is a mathematical idealisation with neither viscosity nor compressibility",
+        "Has the properties of a real fluid at every rate of shear",
+        "Has its shear stress directly proportional to the velocity gradient"
       ],
-      "answerIndex": 2,
+      "answerIndex": 3,
       "solution": "**Shear stress is directly proportional to the velocity gradient.**\n\nNewton's law of viscosity:\n\n> τ = μ (du/dy)\n\nA fluid is **Newtonian** when this holds with **μ constant** — so a plot of shear stress against rate of shear strain is a **straight line through the origin**, whose slope is the dynamic viscosity. Water, air, kerosene, thin oils and glycerine all behave this way.\n\nNon-Newtonian behaviour, for contrast:\n\n| Type | Behaviour | Example |\n|---|---|---|\n| Dilatant (shear-thickening) | μ rises with shear rate | Sugar solution, quicksand slurry |\n| Pseudoplastic (shear-thinning) | μ falls with shear rate | Paint, blood, polymer melt |\n| Bingham plastic | Needs a yield stress before flowing | Toothpaste, drilling mud, fresh concrete |\n| Ideal / inviscid | μ = 0, no shear stress | A theoretical fluid only |\n\nOption (d) is a distractor worth noting: every **real** fluid has viscosity, but not every real fluid is Newtonian — paint and toothpaste are real and non-Newtonian.",
       "difficulty": "easy",
       "tags": [

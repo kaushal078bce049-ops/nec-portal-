@@ -1640,12 +1640,12 @@
       "marks": 1,
       "stem": "In a rapid sand filter, backwashing is carried out to:",
       "options": [
-        "Disinfect the filter bed",
-        "Remove the accumulated impurities and restore the filter's capacity",
-        "Grade the sand by size",
-        "Increase the effective size of the sand"
+        "Carry away the accumulated impurities and restore the filter's capacity",
+        "Disinfect the bed by flushing it with chlorinated water",
+        "Grade the sand by size, the finest rising to the surface",
+        "Increase the effective size of the sand in the bed"
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "solution": "**To remove the accumulated impurities and restore the filter's capacity.**\n\nAs filtration proceeds, floc and suspended matter accumulate in the pores of the bed. Two things then happen: the **head loss rises** (the filter \"clogs\"), and eventually **breakthrough** occurs, with turbidity appearing in the effluent. Backwashing reverses the flow to lift and scour the bed clean.\n\n**How it works.** Clean water is forced **upward** at a high rate — about **0.6 m³/m²/min** — which **fluidises** the bed, expanding it by 25 to 50%. The grains are set in motion, rub against one another, and the dislodged floc is carried away in the wash water to waste. Air scour or surface wash jets are often used first to break up the surface mat.\n\n| Parameter | Value |\n|---|---|\n| **Backwash rate** | ≈ 0.6 m³/m²/min |\n| **Bed expansion** | 25 – 50% |\n| **Duration** | 5 – 15 minutes |\n| **Frequency** | Every **1 to 3 days** |\n| Wash water used | 2 – 5% of the filtered output |\n\n**Why option (c) is subtly wrong but instructive.** Backwashing *does* re-grade the bed — fluidisation sorts the grains **hydraulically**, leaving the finest at the top and the coarsest at the bottom. But that is a **side-effect**, not the purpose, and it is in fact a mild disadvantage: the fine layer at the surface does most of the straining and clogs fastest. **Dual-media filters** (anthracite over sand) are used to reverse the gradation deliberately, giving depth filtration and longer runs.\n\nOption (d) is impossible — backwashing cannot change the size of the sand grains, only their arrangement.\n\n**The contrast with a slow sand filter** is the clearest way to fix the distinction:\n\n| | **Rapid sand filter** | **Slow sand filter** |\n|---|---|---|\n| **Cleaning** | **Backwashing**, every 1–3 days | **Scraping** the top 2–3 cm, every 1–3 months |\n| Rate of filtration | 3000 – 6000 L/m²/h | 100 – 200 L/m²/h |\n| Bed depth | 60 – 75 cm | 90 – 110 cm |\n| Effective size | 0.35 – 0.55 mm | 0.2 – 0.3 mm |\n| Pre-treatment | **Coagulation essential** | Plain sedimentation |\n| Bacterial removal | 80 – 90% | **98 – 99%** |\n| Mechanism | Largely **physical straining and adsorption** | Largely **biological** — the schmutzdecke |\n\nThe rapid filter is a physical device that must be washed; the slow filter is a biological one whose active layer must be **scraped off and allowed to re-form**. Backwashing a slow sand filter would destroy the very layer that does the work.\n\nEither way, filtration is followed by **disinfection** — it reduces bacteria greatly but does not sterilise.",
       "difficulty": "easy",
       "tags": [
@@ -1941,12 +1941,12 @@
       "marks": 1,
       "stem": "The principal difference between a weir and a barrage is that a barrage:",
       "options": [
-        "Carries gates over most of its length, the level being held by working them",
         "Is built in masonry, whereas a weir is always built in mass concrete",
         "Stores enough water to serve the command through the whole irrigation season",
-        "Is built only on rivers with rock beds, never on alluvial ones"
+        "Is built only on rivers with rock beds, never on alluvial ones",
+        "Carries gates over most of its length, the level being held by working them"
       ],
-      "answerIndex": 0,
+      "answerIndex": 3,
       "solution": "**A barrage has gates over most of its length, so the level is controlled by gate operation.**\n\nBoth are **diversion** works — they raise the upstream water level to feed a canal, and neither provides seasonal storage. The distinction is how that level is achieved:\n\n| | **Weir** | **Barrage** |\n|---|---|---|\n| Level raised by | A **raised crest**, with small shutters | **Gates**, on a low crest |\n| Control | Little or none | **Full control** by raising and lowering gates |\n| Crest height | High | **Low** |\n| **Afflux** in flood | **Large** — level rises with discharge | **Small** — gates opened to pass the flood |\n| Submergence of land upstream | More | **Less** |\n| Cost | **Lower** | Higher |\n| Roadway | Rarely | **Usually carried across** |\n| Silting upstream | More | Less; gates can be flushed |\n\n**Why the gates matter so much.** Being able to pass a flood by opening the gates keeps the **afflux** small, so much less land is submerged upstream — which in a densely settled flood plain is often the decisive consideration, and one that outweighs the higher construction cost. Gate operation also allows silt to be **flushed** through rather than accumulating in the pond.\n\nOption (c) is the key confusion to avoid: **neither** a weir nor a barrage stores water for the season. That is a **storage dam**, an entirely different structure with a reservoir behind it. A diversion work merely lifts the level enough to command the canal.\n\n**The components of a barrage headworks**, examined as a set:\n\n| Component | Function |\n|---|---|\n| **Barrage with gates** | Raises and controls the level |\n| **Under-sluices** | Low bays near the canal head; **flush accumulated silt** |\n| **Divide wall** | Separates the under-sluice pocket from the main weir |\n| **Head regulator** | Controls discharge into the canal |\n| **Silt excluder** | Skims the silt-laden bottom layer away from the canal |\n| **Fish ladder** | Lets fish migrate upstream |\n| Guide banks, aprons, cut-offs | Train the flow; resist scour and seepage |\n\nThe floor is designed against seepage by **Khosla's theory**, with the **exit gradient** checked against piping at a factor of safety of 4 to 5 — the quantity that Bligh's and Lane's earlier creep theories could not supply.",
       "difficulty": "easy",
       "tags": [
@@ -2094,10 +2094,10 @@
       "marks": 1,
       "stem": "The drainage coefficient of an agricultural drainage system is expressed as the:",
       "options": [
-        "Ratio of drained area to total area",
-        "Ratio of drain length to area served",
-        "Number of drains per hectare",
-        "Depth of water to be removed from the drained area in 24 hours"
+        "Ratio of the area actually drained to the total area of the holding",
+        "Ratio of the total length of drain to the area that it serves",
+        "Number of field drains provided for each hectare of the area",
+        "Depth of water to be taken off the drained area in twenty-four hours"
       ],
       "answerIndex": 3,
       "solution": "**The depth of water to be removed from the drained area in 24 hours.**\n\nIt is expressed in **mm/day** or as a rate per unit area, and it is the design parameter for a drainage system — the analogue of the irrigation requirement, but for taking water **away** rather than supplying it.\n\nTypical values: **6 to 12 mm/day** for surface drainage, and lower for sub-surface systems.\n\n**What it must accommodate:**\n\n| Source | Contribution |\n|---|---|\n| **Excess rainfall** not lost to evapotranspiration or deep percolation | The largest term |\n| **Excess irrigation** water applied beyond the crop need | Significant where efficiency is poor |\n| **Seepage** from canals and adjacent land | Often the dominant cause of a rising water table |\n| Artesian or groundwater inflow | Site-specific |\n\nNote the second and third rows: much of what a drainage system removes is water the **irrigation system itself** delivered. That is why drainage and irrigation must be designed **together** — a command area given canals without drains will waterlog within a decade or two.\n\n**How the coefficient sizes the works.** It converts to a discharge:\n\n> Q = (drainage coefficient × area) / (24 × 3600)\n\nand that Q then fixes the drain sections by Manning's equation, and the spacing of sub-surface drains through the **Hooghoudt equation**, which relates drain spacing to permeability, the depth to the impermeable layer and the permitted height of the water table between drains.\n\n**The two families of drainage:**\n\n| Type | Removes | Methods |\n|---|---|---|\n| **Surface** | **Ponded water from the surface** | Open ditches, **bedding** with dead furrows, land grading, surface inlets |\n| **Sub-surface** | **Lowers the water table** | **Tile drains**, perforated pipe, mole drains, French drains, **vertical drainage by tube wells** |\n\n**Why it matters.** Waterlogging saturates the root zone and displaces soil air, so the crop suffocates; and a shallow water table brings salts to the surface by **capillary rise**, where evaporation concentrates them. Left long enough that produces a **sodic soil** with pH above 10 — structureless and practically infertile, requiring **gypsum** before it can even be leached.\n\nSo the drainage coefficient is ultimately a measure of how much water must be removed to keep the land productive at all.",
@@ -2698,10 +2698,10 @@
       "marks": 1,
       "stem": "A prime coat in bituminous road construction is applied:",
       "options": [
-        "On a granular base, to plug voids and provide a bond for the layer above",
-        "Between two bituminous layers",
-        "As the final wearing surface",
-        "To fill cracks in an existing pavement"
+        "On a granular base, to seal its voids and bond the bituminous layer above",
+        "Between two bituminous layers, to bond the new course to the old",
+        "As the final wearing surface, sealed with a cover of chippings",
+        "Into cracks in an existing pavement, to keep water out of the base"
       ],
       "answerIndex": 0,
       "solution": "**On a granular base, to plug the surface voids and provide a bond for the bituminous layer above.**\n\nA prime coat is a **low-viscosity** bituminous material — a cutback or emulsion — sprayed on a porous, non-bituminous surface. It penetrates a few millimetres, seals the voids, binds the loose surface fines, and gives the overlying bituminous layer something to adhere to.\n\nThe three coats are constantly confused, and the distinction is simply **what lies below**:\n\n| Coat | Applied on | Purpose | Rate |\n|---|---|---|---|\n| **Prime coat** | **Granular (non-bituminous)** base | **Penetrate and seal**; provide bond | 7 – 10 kg/10 m² |\n| **Tack coat** | **Existing bituminous** or primed surface | **Bond** two bituminous layers | 2 – 3 kg/10 m² |\n| **Seal coat** | **The finished surface** | **Waterproof** and provide texture | Varies with type |\n\nSo the prime coat goes **onto granular material**, the tack coat **between bituminous layers**, and the seal coat **on top of everything**. Options (b) and (c) name the tack and seal coats respectively, and (d) describes **crack sealing** with plastic bitumen — a maintenance operation, not a construction coat.\n\n**Why a prime coat is needed at all.** A granular base is porous and dusty. Without priming:\n\n- the bituminous layer above **does not bond** and can slip or delaminate;\n- **water** enters the base through the voids;\n- **dust** on the surface prevents adhesion entirely.\n\n**Why a tack coat cannot substitute for it.** A tack coat is more viscous and is designed to remain **on** the surface as a sticky film, not to penetrate. On a porous granular base it would sit on top of the dust and fail to seal the voids — so each coat is formulated for its own job.\n\n**Where they sit in the pavement**, to fix the sequence:\n\n> subgrade → sub-base → base course → **PRIME COAT** → binder course → **TACK COAT** → wearing course → **SEAL COAT**\n\n**Practical requirements:** the surface must be **clean, dry and swept** before priming; the primed surface is left to **cure** until it is tacky but not runny before the next layer is laid; and traffic is kept off in the meantime. Applying a bituminous layer onto an uncured or dusty prime coat is a common cause of early **delamination**.",

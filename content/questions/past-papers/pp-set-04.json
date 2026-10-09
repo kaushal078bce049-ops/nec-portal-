@@ -802,12 +802,12 @@
       "marks": 1,
       "stem": "Which of the following conditions is NOT applicable to a true regime?",
       "options": [
-        "Channel can be scoured more easily than it can be deposited",
-        "Silt grade is constant",
-        "Silt charge is constant",
-        "Discharge is constant"
+        "The grade of the silt carried stays constant",
+        "The silt charge carried by the flow stays constant",
+        "The discharge passing down the channel stays constant",
+        "The channel scours more readily than it silts"
       ],
-      "answerIndex": 0,
+      "answerIndex": 3,
       "solution": "**\"Channel can be scoured more easily than it can be deposited\" is the statement that does not apply.**\n\nLacey's condition is that the channel flows through **incoherent alluvium which can be scoured as easily as it can be deposited** — that is, the two processes are in **balance**. Saying that scouring happens *more easily* than deposition destroys that balance: the channel would progressively erode and could never reach equilibrium.\n\nLacey's four conditions for a **true regime**:\n\n| Condition | Meaning |\n|---|---|\n| **Discharge is constant** | No variation in Q |\n| **Incoherent alluvium**, scoured **as easily as** deposited, of the same grade as the material transported | Erosion and deposition in balance |\n| **Silt grade is constant** | Particle size of the sediment does not change |\n| **Silt charge is constant** | The transported load does not change |\n\nA channel satisfying all four is in **true regime**: it neither silts nor scours, and its section, slope and depth are stable.\n\n**The practical difficulty**, which Lacey himself recognised: no real canal ever satisfies all four — discharge and sediment load both vary through the season. So he defined two attainable conditions:\n\n| Regime | Meaning | Theory applies? |\n|---|---|---|\n| **True** | All four conditions satisfied | Ideal only — not achievable in practice |\n| **Initial** | Only the **bed slope** adjusts; sides remain unaffected (non-incoherent banks) | **No** |\n| **Final** | **All** parameters — sides, bed slope, depth — adjust to the flow and silt grade | **Yes — regime theory is valid here** |\n\nSo Lacey's equations are strictly valid only for the **final regime** condition, and he specified the **semi-ellipse** as the ideal shape of a regime channel — the section flattening as the silt becomes coarser.\n\nThe regime relations that follow, and which appear throughout this series:\n\n> **Silt factor** f = 1.76√d (d in mm)\n> **Waterway** P = 4.75√Q — used in Set 2 Q74 and Set 4 Q71\n> **Scour depth** R = 0.47(Q/f)^{1/3}, or **1.35(q²/f)^{1/3}** per unit width — Set 4 Q75\n> **Slope** S = f^{5/3}/(3340 Q^{1/6}) — Set 3 Q62\n\nNote the contrast with **Kennedy's** earlier theory, which gave only a critical velocity relation V₀ = 0.55 m y^{0.64} and required the slope to be assumed; Lacey's advance was to supply enough equations to fix the section completely.",
       "difficulty": "hard",
       "tags": [
@@ -2584,12 +2584,12 @@
       "marks": 1,
       "stem": "In seismic design, the response reduction factor R accounts for:",
       "options": [
-        "The mass of the structure",
-        "The ductility and energy absorption capacity of the structure",
-        "The soil type at the site",
-        "The importance of the structure"
+        "The mass of the structure and the weight it carries",
+        "The type of soil underlying the site of the structure",
+        "The importance of the structure and its post-earthquake function",
+        "The ductility of the structure and its capacity to absorb energy"
       ],
-      "answerIndex": 1,
+      "answerIndex": 3,
       "solution": "**The ductility and energy absorption capacity of the structure.**\n\nThe design horizontal seismic coefficient is\n\n> **A_h = (Z/2) · (I/R) · (S_a/g)**\n\nand each factor accounts for a distinct thing — which is exactly what this question tests:\n\n| Factor | Accounts for |\n|---|---|\n| **Z** — zone factor | **Seismic hazard** of the region |\n| **I** — importance factor | **Consequence of failure** — hospitals, schools, lifeline structures |\n| **S_a/g** — spectral acceleration | **Structural period** and the **soil type** at the site |\n| **R** — response reduction factor | **Ductility and energy absorption** — the structure's ability to deform inelastically without collapsing |\n\nSo options (c) and (d) belong to S_a/g and I respectively, and mass enters separately through the seismic weight W in V_B = A_h W.\n\n**What R actually represents.** A structure is *not* designed to remain elastic in the design earthquake — that would be prohibitively expensive. It is designed to be **damaged but not collapse**, dissipating energy through controlled inelastic deformation at chosen locations. R is the factor by which the elastic force demand may be divided in recognition of that capacity.\n\n> **A more ductile system earns a higher R, and therefore a lower design force.**\n\nTypical values from IS 1893:\n\n| Structural system | R |\n|---|---|\n| Ordinary RC moment resisting frame (OMRF) | **3.0** |\n| **Special RC moment resisting frame (SMRF)** | **5.0** |\n| Steel frame with concentric bracing | 4.0 |\n| **Unreinforced masonry** | **1.5** |\n\nThe contrast between the last two rows is the practical lesson: an SMRF may be designed for a force **more than three times smaller** than unreinforced masonry — but only because it is **detailed** to deliver that ductility.\n\n**The obligation R imposes.** Claiming a high R is a promise about detailing, and the promise must be kept through the provisions of IS 13920 / NBC 105:\n- **Closely spaced closed stirrups** with 135° hooks in the confining zones at member ends;\n- **Strong column–weak beam** proportioning, so hinges form in beams (repairable, and non-collapsing) rather than in columns;\n- **Capacity design for shear** — shear capacity exceeding the shear corresponding to flexural hinging, so the brittle mode never governs;\n- Adequate **development length and continuity** of reinforcement through joints.\n\nUse SMRF values without SMRF detailing and the structure is under-designed by a factor of nearly two — a failure mode observed repeatedly in the **2015 Gorkha earthquake**, alongside the **soft storey** problem created by open ground floors.\n\nThe companion combination rule from Set 2 Q61: directional effects are combined as **100% in one direction with 30% in the orthogonal direction**.",
       "difficulty": "hard",
       "tags": [
