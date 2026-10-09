@@ -7,114 +7,162 @@
     {
       "ch": "ACiE08",
       "sub": "ACiE0804",
-      "q": "A Bheri-type settling basin in a run-of-river scheme is used to:",
+      "q": "Regarding a Bheri-type settling basin, which of the following statements is incorrect?",
       "o": [
-        "Settle out suspended sediment before the water enters the penstock",
-        "Store water to meet the evening peak",
-        "Dissipate the energy of the diverted flow",
-        "Measure the discharge entering the headrace"
+        "Water can keep flowing through the basin while it is in operation",
+        "It has been used at the Middle Marsyangdi hydropower project",
+        "Continuous power generation is not possible while the basin is in use",
+        "Coarse sediment settles under gravity and is flushed out continuously"
       ],
-      "a": 0,
-      "s": "The flow is slowed in a widened basin so that sand above the design particle size falls out before it can abrade the turbine runner.",
-      "trap": "A forebay is also a widened pond on the waterway, but it balances supply and demand rather than removing sediment.",
-      "trick": "Slow the water down and the sand drops out.",
-      "mn": "Settling basin settles sand."
+      "a": 2,
+      "s": "A continuous-flushing basin scours one hopper at a time while the rest of the basin keeps passing water, so the plant never has to be shut down. The statement that continuous generation is impossible is therefore the false one.",
+      "trap": "Three of the four statements are true and the question asks for the one that is not — the eye settles on the first plausible-sounding line instead.",
+      "trick": "Continuous flushing was developed precisely so that generation need not stop.",
+      "mn": "Bheri flushes without stopping."
     },
     {
       "ch": "ACiE08",
       "sub": "ACiE0805",
-      "q": "The minimum velocity kept in a high-head penstock is governed by the need to:",
+      "q": "The minimum design velocity recommended in a high-head penstock is about:",
       "o": [
-        "Keep sediment in suspension and avoid deposition",
-        "Prevent water hammer",
-        "Reduce the friction loss",
-        "Limit the thickness of the steel shell"
+        "2 m/s",
+        "3 m/s",
+        "7 m/s",
+        "10 m/s"
       ],
-      "a": 0,
-      "s": "Too low a velocity lets silt settle inside the pipe. The upper limit is set by friction loss and surge, which is the opposite consideration.",
-      "trap": "Friction loss and water hammer both argue for a *lower* velocity, so they set the maximum, not the minimum.",
-      "trick": "Minimum velocity is always about keeping solids moving.",
-      "mn": "Too slow, it silts."
+      "a": 1,
+      "s": "About 3 m/s is needed to keep silt moving so that it cannot settle on the invert. The upper limit, around 6 to 8 m/s, is set by head loss and water hammer instead.",
+      "trap": "7 and 10 m/s sit at the top of the design range; the question asks for the floor, not the ceiling.",
+      "trick": "The minimum stops deposition, the maximum stops head loss.",
+      "mn": "Floor 3, ceiling 7."
     },
     {
       "ch": "ACiE08",
       "sub": "ACiE0805",
-      "q": "The function of a forebay in a hydropower scheme is to:",
+      "q": "The primary function of a forebay in a hydroelectric project is:",
       "o": [
-        "Balance short-term fluctuations between the headrace supply and the turbine demand",
-        "Dissipate the energy of the water leaving the draft tube into the tailrace",
-        "Remove the dissolved mineral load from the water before it reaches the runner",
-        "Increase the gross head of the scheme by raising the level of the headrace"
+        "To regulate the discharge supplied to the turbines",
+        "To absorb sudden pressure surges in the penstock",
+        "To convert kinetic energy into mechanical torque",
+        "To settle out the suspended sediment"
       ],
       "a": 0,
-      "s": "It holds a small volume so that a sudden increase in turbine demand is met at once while the headrace catches up.",
-      "trap": "A surge tank also absorbs transients, but on a pressure tunnel rather than at the end of an open channel.",
-      "trick": "Forebay for an open headrace, surge tank for a pressure tunnel.",
-      "mn": "Forebay buffers the flow."
+      "s": "A forebay is a small pond at the head of the penstock that balances the headrace supply against the turbine demand. Surges belong to the surge tank and sediment to the settling basin.",
+      "trap": "Surge absorption and sediment removal are both genuine functions of other structures on the very same waterway.",
+      "trick": "The forebay is the buffer between the canal and the penstock.",
+      "mn": "Forebay feeds, surge tank absorbs, basin settles."
     },
     {
       "ch": "ACiE08",
       "sub": "ACiE0806",
-      "q": "In which turbine is all the available pressure energy converted into kinetic energy before the water strikes the runner?",
+      "q": "In which type of turbine is the pressure energy of the fluid converted completely into kinetic energy before the water reaches the runner?",
       "o": [
-        "Pelton (impulse) turbine",
-        "Francis turbine",
-        "Kaplan turbine",
-        "Propeller turbine"
+        "Impulse turbine",
+        "Reaction turbine",
+        "Both impulse and reaction turbines",
+        "Kaplan turbine"
       ],
       "a": 0,
-      "s": "The nozzle converts the whole head into a free jet at atmospheric pressure; the runner then changes only the momentum of that jet.",
-      "trap": "Francis and Kaplan are reaction turbines in which pressure continues to drop *through* the runner.",
-      "trick": "Impulse converts first, reaction converts throughout.",
-      "mn": "Pelton: all kinetic at the nozzle."
+      "s": "In an impulse turbine the nozzle turns the whole pressure head into a high-velocity jet, so the runner works at atmospheric pressure throughout.",
+      "trap": "The Kaplan turbine is offered as if it were a third category; it is simply a reaction turbine.",
+      "trick": "Impulse means all the energy is kinetic by the time it reaches the runner.",
+      "mn": "Pelton jets, Francis presses."
+    },
+    {
+      "ch": "ACiE03",
+      "sub": "ACiE0303",
+      "q": "Hydro-kinematics is concerned with:",
+      "o": [
+        "The forces acting on fluid elements and the motion they produce",
+        "The motion of the fluid alone, without the forces causing it",
+        "The pressure distribution on submerged surfaces",
+        "The shear stress that dissipates energy in turbulent flow"
+      ],
+      "a": 1,
+      "s": "Kinematics describes velocity, acceleration and flow paths without asking what caused them. Bring the forces into the account and it becomes hydrodynamics.",
+      "trap": "The first option is hydrodynamics and the third is hydrostatics — all three sit on the same syllabus line.",
+      "trick": "Kinematics watches the motion; dynamics explains it.",
+      "mn": "No forces, no dynamics."
     },
     {
       "ch": "ACiE02",
       "sub": "ACiE0205",
-      "q": "A spread foundation distributes the structural load by:",
+      "q": "The contact pressure under a rigid spread footing resting on cohesionless soil is:",
       "o": [
-        "Increasing the bearing area so the pressure on the soil is reduced",
-        "Transferring the load to a deeper stratum",
-        "Developing skin friction along its sides",
-        "Anchoring the structure against uplift"
+        "Uniform across the whole base",
+        "Maximum at the centre and falling towards the edges",
+        "Maximum at the edges and zero at the centre",
+        "Triangular, increasing linearly from one edge to the other"
       ],
-      "a": 0,
-      "s": "Pressure is load divided by area, so a wider base brings the bearing pressure within the safe value of the soil immediately beneath it.",
-      "trap": "Transferring load to a deeper stratum is what a *pile* does, and both are foundations for weak ground.",
-      "trick": "Spread means spread out sideways, not down.",
-      "mn": "Spread the load, drop the pressure."
+      "a": 1,
+      "s": "Sand at the edge of a rigid footing has no confinement, so it yields and sheds its load inwards. The contact pressure therefore peaks under the centre.",
+      "trap": "The edge-peak distribution is the right answer for a rigid footing on clay — the soil type is the whole question.",
+      "trick": "Sand escapes at the edges; clay holds on.",
+      "mn": "Sand peaks at the centre, clay at the edges."
     },
     {
       "ch": "AALL10",
       "sub": "AALL1002",
-      "q": "Corporate income tax in Nepal is levied on a company's:",
+      "q": "The corporate income tax rate applicable to an ordinary commercial company in Nepal is:",
       "o": [
-        "Net taxable profit",
-        "Gross turnover",
-        "Paid-up capital",
-        "Total assets"
+        "15%",
+        "20%",
+        "25%",
+        "35%"
       ],
-      "a": 0,
-      "s": "Tax is charged on income after allowable expenses and depreciation have been deducted, not on the money that passes through the business.",
-      "trap": "Value added tax is charged on turnover, which makes gross revenue the natural but wrong basis here.",
-      "trick": "Income tax taxes income, and income is what is left after costs.",
-      "mn": "Profit, not turnover."
+      "a": 2,
+      "s": "The Income Tax Act sets 25% for an ordinary company. Banks and financial institutions pay 30% and certain special industries 20%.",
+      "trap": "20% is the concessional rate for special manufacturing industries, not the general rate.",
+      "trick": "General 25, bank 30, special 20.",
+      "mn": "Twenty-five for the ordinary company."
     },
     {
       "ch": "ACiE07",
       "sub": "ACiE0703",
-      "q": "The most likely mode of failure of a weir founded on a pervious foundation is:",
+      "q": "Failure of a pervious foundation beneath a weir or barrage is caused primarily by:",
       "o": [
-        "Piping caused by undermining of the subsoil",
-        "Crushing of the masonry crest",
-        "Overturning about the downstream toe",
-        "Sliding on the upstream face"
+        "Piping and scouring",
+        "Overturning and scouring",
+        "Sliding and overturning",
+        "Piping and uplift pressure"
+      ],
+      "a": 3,
+      "s": "Seepage through a pervious foundation erodes the subsoil from below, which is piping, and lifts the floor, which is uplift. Both are seepage effects and both are resisted by lengthening the creep path.",
+      "trap": "Sliding and overturning are the failure modes of the structure standing on a sound foundation, not of the foundation itself.",
+      "trick": "Pervious means seepage, and seepage means piping plus uplift.",
+      "mn": "Seepage undermines and lifts."
+    },
+    {
+      "ch": "ACiE02",
+      "sub": "ACiE0203",
+      "q": "Mobilised cohesion in soil mechanics is also known as:",
+      "o": [
+        "Developed or applied cohesion",
+        "Ultimate compressive strength",
+        "Critical state friction angle",
+        "Effective cohesion at failure"
       ],
       "a": 0,
-      "s": "Seepage emerging at the downstream end carries soil particles away; as the channel works backwards the floor loses support and the structure settles.",
-      "trap": "Overturning and sliding govern gravity dams on rock, where seepage through the foundation is not the issue.",
-      "trick": "Pervious foundation means seepage, and seepage means piping.",
-      "mn": "Pervious → piping."
+      "s": "Mobilised cohesion is the part of the available cohesion actually called on at the working load, that is c divided by the factor of safety. It is also called the developed or applied cohesion.",
+      "trap": "Cohesion at failure is the full available value; the mobilised value is always the smaller of the two.",
+      "trick": "Mobilised is in use, available is in reserve.",
+      "mn": "Mobilised is c over F."
+    },
+    {
+      "ch": "ACiE02",
+      "sub": "ACiE0203",
+      "q": "The shear strength of a saturated clay loaded rapidly under undrained conditions is governed by:",
+      "o": [
+        "The angle of internal friction",
+        "Cohesion",
+        "The coefficient of volume compressibility",
+        "The modulus of subgrade reaction"
+      ],
+      "a": 1,
+      "s": "In a total stress analysis with φu = 0, the whole shear strength of the clay is its undrained cohesion cu.",
+      "trap": "The friction angle is not truly zero; it is taken as zero because the pore water, not the grain contacts, carries the stress increment.",
+      "trick": "No drainage, no friction term.",
+      "mn": "φu = 0, strength = cu."
     },
     {
       "ch": "ACiE02",
@@ -134,40 +182,24 @@
     },
     {
       "ch": "ACiE02",
-      "sub": "ACiE0203",
-      "q": "The shear strength of a saturated clay under undrained conditions is governed by:",
-      "o": [
-        "Cohesion alone, with φ = 0",
-        "The angle of internal friction alone",
-        "Both cohesion and friction equally",
-        "The effective overburden pressure"
-      ],
-      "a": 0,
-      "s": "Under rapid loading no drainage occurs, so the pore pressure takes the whole stress increase and the strength envelope is horizontal: s = cu.",
-      "trap": "The long-term (drained) strength of the same clay does have a friction angle, which makes \"both\" look safe.",
-      "trick": "No drainage, no change in effective stress, no friction mobilised.",
-      "mn": "Undrained clay: φ = 0."
-    },
-    {
-      "ch": "ACiE02",
       "sub": "ACiE0206",
-      "q": "The allowable bearing capacity of a soil is also known as the:",
+      "q": "The allowable bearing capacity of a soil is:",
       "o": [
-        "Safe bearing capacity considering settlement",
-        "Ultimate bearing capacity",
-        "Net ultimate bearing capacity",
-        "Gross bearing pressure"
+        "The ultimate bearing capacity multiplied by the factor of safety",
+        "The ultimate bearing capacity divided by the factor of safety",
+        "The safe bearing capacity plus the overburden pressure",
+        "The net ultimate bearing capacity at zero settlement"
       ],
-      "a": 0,
-      "s": "It is the lesser of the safe bearing capacity (strength, with a factor of safety) and the pressure that keeps settlement within tolerable limits.",
-      "trap": "Safe bearing capacity accounts only for shear failure; allowable adds the settlement check, which often governs.",
-      "trick": "Allowable must satisfy both strength and settlement.",
-      "mn": "Allowable = safe AND settlement-safe."
+      "a": 1,
+      "s": "The allowable value is the ultimate capacity reduced by the factor of safety, and it must also keep the settlement within the permissible limit.",
+      "trap": "Multiplying instead of dividing gives a pressure larger than the one that causes failure — read the operator, not the words.",
+      "trick": "Dividing is what a factor of safety does.",
+      "mn": "Allowable = ultimate ÷ FOS."
     },
     {
       "ch": "ACiE03",
       "sub": "ACiE0302",
-      "q": "The metacentric height of a floating body is given by:",
+      "q": "The metacentric height GM of a floating body is given by:",
       "o": [
         "GM = I/V − BG",
         "GM = I/V + BG",
@@ -175,554 +207,602 @@
         "GM = BG − I/V"
       ],
       "a": 0,
-      "s": "BM = I/V is the distance from the centre of buoyancy to the metacentre; subtracting BG gives the metacentric height measured from the centre of gravity.",
-      "trap": "Adding BG instead of subtracting it would make every body more stable the higher its centre of gravity.",
-      "trick": "Raising G must reduce GM, so BG has to be subtracted.",
-      "mn": "GM = BM − BG, with BM = I/V. Positive means stable."
+      "s": "BM = I/V, where I is the second moment of the waterplane area and V the displaced volume, and GM = BM − BG.",
+      "trap": "The sign becomes a plus only when G lies below B, which is not the general expression the question asks for.",
+      "trick": "Subtract BG from BM.",
+      "mn": "Metacentric height is I over V, less BG."
     },
     {
       "ch": "ACiE03",
       "sub": "ACiE0305",
-      "q": "The condition Q²T/(gA³) = 1 in an open channel describes:",
+      "q": "The condition for critical flow in an open channel is:",
       "o": [
-        "Critical flow",
-        "Uniform flow",
-        "Laminar flow",
-        "Steady flow"
+        "Q²T/(gA³) = 1",
+        "Q²A/(gT³) = 1",
+        "QT²/(gA²) = 1",
+        "Q³T/(gA²) = 1"
       ],
       "a": 0,
-      "s": "That expression is the Froude number squared written in terms of discharge; equal to one means critical flow and minimum specific energy.",
-      "trap": "Uniform flow is defined by the slope relation, not by this one, and is the commoner term.",
-      "trick": "Fr = 1 is critical, by definition.",
-      "mn": "Q²T/gA³ = 1 ⇒ critical."
+      "s": "A Froude number of one reduces to Q²T/(gA³) = 1, with T the top width and A the flow area.",
+      "trap": "A and T are swapped in the next option; the area carries the cube because it appears twice in the velocity term.",
+      "trick": "Area cubed underneath, top width on top.",
+      "mn": "Q squared T over g A cubed."
     },
     {
       "ch": "ACiE04",
       "sub": "ACiE0402",
-      "q": "On a Mohr's circle, the minimum normal stress is:",
+      "q": "For a plane element carrying a normal stress σx and a shear stress τxy with σy = 0, the minimum normal stress is:",
       "o": [
-        "The minor principal stress σ₃",
-        "The maximum shear stress",
-        "Zero",
-        "The average of σ₁ and σ₃"
+        "σmin = σx/2 − √[(σx/2)² + τxy²]",
+        "σmin = σx/2 + √[(σx/2)² + τxy²]",
+        "σmin = σx − τxy",
+        "σmin = √(σx² + τxy²)"
       ],
       "a": 0,
-      "s": "The circle runs between σ₃ and σ₁ on the normal-stress axis, so its leftmost point is the minimum normal stress — the minor principal stress.",
-      "trap": "The average of the two principal stresses is the *centre* of the circle, not its minimum.",
-      "trick": "Principal stresses are the extremes of normal stress, by definition.",
-      "mn": "Left of the circle = σ₃."
+      "s": "Putting σy = 0 into σ1,2 = (σx + σy)/2 ± √[((σx − σy)/2)² + τxy²] leaves σx/2 ± √[(σx/2)² + τxy²]. The minus root is the minor principal stress.",
+      "trap": "The plus root is σmax and is printed directly beneath the answer.",
+      "trick": "The minimum takes the minus sign.",
+      "mn": "Average minus the radius."
     },
     {
       "ch": "AALL10",
       "sub": "AALL1005",
-      "q": "Whistle-blowing by an engineer is done to:",
+      "q": "Whistleblowing in professional engineering practice is undertaken to:",
       "o": [
-        "Disclose a danger to the public that the employer will not address",
-        "Strengthen the engineer’s position when negotiating a better contract",
-        "Protect the employer’s reputation by keeping a problem out of the press",
-        "Delay a project lawfully while a commercial dispute is being settled"
+        "Expose unethical, illegal or unsafe practice within an organisation",
+        "Increase the profitability and market share of the firm",
+        "Delay the execution schedule of a project",
+        "Report employee lateness to the personnel department"
       ],
       "a": 0,
-      "s": "It is justified when there is serious, probable harm, when internal channels have failed, and when the engineer has good evidence.",
-      "trap": "Protecting the employer is the usual professional duty; whistle-blowing is the case where a higher duty overrides it.",
-      "trick": "The test is harm to the public, not advantage to anyone.",
-      "mn": "Public safety outranks the employer."
+      "s": "Whistleblowing is the disclosure of illegal, unethical or unsafe practice inside an organisation, made in order to protect the public.",
+      "trap": "It is an act of professional conscience, not a commercial or personnel tool, which is what the other three options describe.",
+      "trick": "The public interest is the test.",
+      "mn": "Blow the whistle for the public."
     },
     {
       "ch": "ACiE04",
       "sub": "ACiE0405",
-      "q": "The influence line diagram for the reaction at a support of a simply supported beam is:",
+      "q": "The influence line diagram for any response quantity in a statically determinate beam or frame consists of:",
       "o": [
-        "A triangle with unit ordinate at that support",
-        "A parabola",
-        "A rectangle of unit height",
-        "A circle"
+        "Straight-line segments",
+        "Parabolic curves",
+        "Triangular curves only",
+        "Circular arcs"
       ],
       "a": 0,
-      "s": "When the unit load stands over the support, that support carries all of it; when it stands at the far end, it carries none — so the diagram falls linearly from 1 to 0.",
-      "trap": "Bending moment influence lines are also triangular, but with the peak under the section rather than at a support.",
-      "trick": "Place the unit load at each end and join the two values.",
-      "mn": "Reaction ILD: 1 at its own support, 0 at the other."
+      "s": "By Müller-Breslau's principle the influence line is the deflected shape of the released structure, and releasing a determinate structure produces a rigid-body movement — straight lines.",
+      "trap": "Indeterminate structures give curved influence lines, which is where the parabola belongs.",
+      "trick": "A determinate release moves as a rigid body.",
+      "mn": "Determinate straight, indeterminate curved."
     },
     {
       "ch": "AALL10",
       "sub": "AALL1003",
-      "q": "The float of an activity is:",
+      "q": "The difference between the time available for an activity and the time the activity actually needs is called:",
       "o": [
-        "The time it can be delayed without delaying the project",
-        "The duration of the activity",
-        "The time between its early and late start of the project",
-        "The time saved by crashing it"
+        "Duration",
+        "Float",
+        "Lag",
+        "Lead"
       ],
-      "a": 0,
-      "s": "Total float is the latest finish minus the earliest finish; using it does not move the project completion date.",
-      "trap": "Free float is the delay that does not disturb the *following activity* — a stricter and smaller quantity.",
-      "trick": "Float is spare time, measured against the project end.",
-      "mn": "Float = spare time."
+      "a": 1,
+      "s": "Float is the time an activity can slip without delaying the project: the time available less the time required.",
+      "trap": "Lag is an imposed delay between two activities, not spare time belonging to one of them.",
+      "trick": "Available minus required.",
+      "mn": "Float is the slack."
     },
     {
       "ch": "AALL10",
       "sub": "AALL1003",
-      "q": "The total float of an activity on the critical path is:",
+      "q": "The total float of an activity lying on the critical path of a project network is always:",
       "o": [
-        "Zero",
-        "Equal to the project duration",
-        "Equal to the activity duration",
-        "Always greater than zero"
+        "0",
+        "1",
+        "Greater than the free float",
+        "Less than the free float"
       ],
       "a": 0,
-      "s": "The critical path has no spare time anywhere along it; that is what makes it critical and what makes it the longest path.",
-      "trap": "Free float is also zero on the critical path, so both statements are true — but total float is what is asked.",
-      "trick": "Any float at all and the activity cannot be critical.",
-      "mn": "Critical = zero float."
+      "s": "The critical path is the longest path through the network, so none of its activities has spare time and the total float is zero.",
+      "trap": "The free float is also zero on the critical path, so any comparison with it settles nothing.",
+      "trick": "Longest path, no slack anywhere on it.",
+      "mn": "Critical means zero float."
     },
     {
       "ch": "ACiE09",
       "sub": "ACiE0905",
-      "q": "The California bearing ratio test is carried out to assess:",
+      "q": "The California Bearing Ratio test is carried out to determine:",
       "o": [
-        "The strength of a subgrade for pavement thickness design",
-        "The compressive strength of concrete",
-        "The bitumen content of a mix",
-        "The gradation of an aggregate"
+        "The undrained shear strength of the subgrade",
+        "The relative strength of subgrade and base materials",
+        "The compressive strength of a concrete slab",
+        "The elastic modulus of the subgrade"
       ],
-      "a": 0,
-      "s": "CBR compares the load to penetrate a soil sample with that for standard crushed stone and is the basis of empirical pavement thickness design.",
-      "trap": "The plate load test also measures subgrade support, but gives the modulus of subgrade reaction used for *rigid* pavements.",
-      "trick": "CBR for flexible pavements, k-value for rigid.",
-      "mn": "CBR sizes the layers."
-    },
-    {
-      "ch": "ACiE05",
-      "sub": "ACiE0502",
-      "q": "The maximum compressive strain in concrete at the limit state of collapse in bending is taken as:",
-      "o": [
-        "0.0035",
-        "0.002",
-        "0.0020",
-        "0.0050"
-      ],
-      "a": 0,
-      "s": "IS 456 fixes the extreme fibre compressive strain at 0.0035 in flexure; the strain at the onset of the constant-stress part of the curve is 0.002.",
-      "trap": "0.002 is the strain at which the design stress block reaches its maximum, so it appears in the same diagram.",
-      "trick": "0.002 is where the curve flattens, 0.0035 is where it ends.",
-      "mn": "Flexure: 0.0035."
-    },
-    {
-      "ch": "ACiE09",
-      "sub": "ACiE0903",
-      "q": "The maximum permissible aggregate impact value for a bituminous wearing course is:",
-      "o": [
-        "30%",
-        "45%",
-        "50%",
-        "10%"
-      ],
-      "a": 0,
-      "s": "A wearing course takes the direct wheel impact, so the limit is the strictest at 30%; base courses are allowed 45% or more.",
-      "trap": "45% is the limit for the lower layers and is the figure most often quoted.",
-      "trick": "The nearer the surface, the stronger the aggregate must be.",
-      "mn": "Wearing course 30, base 45."
-    },
-    {
-      "ch": "ACiE07",
-      "sub": "ACiE0702",
-      "q": "The critical shear stress required to move a particle on a canal bed is expressed through the dimensionless Shields parameter, whose value for coarse sediment is about:",
-      "o": [
-        "0.056",
-        "0.56",
-        "5.6",
-        "0.0056"
-      ],
-      "a": 0,
-      "s": "Shields' curve flattens to roughly 0.056 for fully rough turbulent flow, and that constant is used in tractive force design.",
-      "trap": "The decimal point is the entire question — all four options carry the same digits.",
-      "trick": "The Shields parameter is a small fraction, a little above one twentieth.",
-      "mn": "Shields ≈ 0.056."
-    },
-    {
-      "ch": "ACiE09",
-      "sub": "ACiE0905",
-      "q": "Failure of a flexible pavement that originates in the subgrade appears at the surface as:",
-      "o": [
-        "Rutting along the wheel path",
-        "Longitudinal cracking at the edge",
-        "Loss of surface texture",
-        "Bleeding of bitumen"
-      ],
-      "a": 0,
-      "s": "Excessive vertical strain at the top of the subgrade accumulates with repeated loading and shows as a depression in the wheel track.",
-      "trap": "Fatigue cracking is the other subgrade-related criterion, but it is caused by tensile strain at the bottom of the bituminous layer.",
-      "trick": "Subgrade criterion = vertical strain = rutting.",
-      "mn": "Weak subgrade, deep ruts."
-    },
-    {
-      "ch": "ACiE05",
-      "sub": "ACiE0505",
-      "q": "Slenderness ratio is considered in the design of a steel compression member because it governs:",
-      "o": [
-        "The buckling strength of the member",
-        "The tensile capacity of the member",
-        "The bearing strength of the bolts",
-        "The weld size required"
-      ],
-      "a": 0,
-      "s": "A slender column fails by buckling long before the material yields, so the permissible stress falls as the slenderness ratio rises.",
-      "trap": "Slenderness has no effect on tensile capacity, because a tension member cannot buckle.",
-      "trick": "Slenderness only matters when the force pushes.",
-      "mn": "Slender in compression, buckles."
-    },
-    {
-      "ch": "ACiE01",
-      "sub": "ACiE0101",
-      "q": "Portland pozzolana cement is particularly resistant to attack by:",
-      "o": [
-        "Sulphates",
-        "Chlorides",
-        "Alkalis in the aggregate",
-        "Carbon dioxide"
-      ],
-      "a": 0,
-      "s": "The pozzolana consumes free lime and reduces C3A, which is what sulphates attack; PPC is therefore preferred for marine and sewage works.",
-      "trap": "PPC also helps with the alkali-aggregate reaction, which makes that option partly right — its defining advantage is sulphate resistance.",
-      "trick": "Less free lime and less C3A means less for sulphate to attack.",
-      "mn": "PPC resists sulphate."
-    },
-    {
-      "ch": "ACiE01",
-      "sub": "ACiE0102",
-      "q": "The minimum compressive strength of a first-class brick is:",
-      "o": [
-        "10.5 N/mm²",
-        "3.5 N/mm²",
-        "7.5 N/mm²",
-        "17.5 N/mm²"
-      ],
-      "a": 0,
-      "s": "A first-class brick must reach at least 10.5 N/mm²; a second-class brick 7.5 N/mm², and the common building brick 3.5 N/mm².",
-      "trap": "3.5 N/mm² is the minimum for *any* burnt clay brick and is widely quoted, which makes it the usual wrong answer.",
-      "trick": "The class numbers run down as the strength does: 10.5, 7.5, 3.5.",
-      "mn": "First class, 10.5."
-    },
-    {
-      "ch": "ACiE03",
-      "sub": "ACiE0306",
-      "q": "An aquifer that is bounded above and below by impervious layers and is under pressure is called:",
-      "o": [
-        "A confined aquifer",
-        "An unconfined aquifer",
-        "A perched aquifer",
-        "A leaky aquifer"
-      ],
-      "a": 0,
-      "s": "Water in a confined aquifer stands above the top of the formation when a well is sunk, because it is under pressure greater than atmospheric.",
-      "trap": "A leaky (semi-confined) aquifer has a partly permeable boundary, so it is confined only in part.",
-      "trick": "Confined above and below, and therefore pressurised.",
-      "mn": "Confined = under pressure."
-    },
-    {
-      "ch": "ACiE05",
-      "sub": "ACiE0501",
-      "q": "In seismic design, the importance factor for a hospital or other lifeline structure is:",
-      "o": [
-        "Greater than that for an ordinary building",
-        "Equal to that for an ordinary building",
-        "Less than that for an ordinary building",
-        "Taken as zero"
-      ],
-      "a": 0,
-      "s": "Lifeline buildings must remain serviceable after an earthquake, so the design force is raised by an importance factor of 1.5 against 1.0 for ordinary buildings.",
-      "trap": "A larger factor feels like a penalty on the designer; it is a deliberate increase in required performance.",
-      "trick": "The more important the building, the larger the design force.",
-      "mn": "Hospital 1.5, house 1.0."
+      "a": 1,
+      "s": "The CBR is an empirical penetration test: the load carried is compared with that on a standard crushed stone, and the ratio sets the thickness of a flexible pavement.",
+      "trap": "It yields a relative index, not a measured property — the other three options all name genuine properties.",
+      "trick": "A ratio against standard crushed stone.",
+      "mn": "CBR ranks, it does not measure."
     },
     {
       "ch": "ACiE05",
       "sub": "ACiE0503",
-      "q": "A concentrated load applied to the flange of a steel beam is assumed to disperse into the web at:",
+      "q": "As per IS 456, the maximum compressive strain in concrete in flexure at the limit state of collapse is:",
       "o": [
-        "45°",
-        "30°",
-        "60°",
-        "90°"
+        "0.0035%",
+        "0.035%",
+        "0.35%",
+        "3.5%"
+      ],
+      "a": 2,
+      "s": "The code limits the extreme fibre compressive strain in bending to 0.0035, which expressed as a percentage is 0.35%.",
+      "trap": "The decimal value 0.0035 is itself offered as a percentage; moving the point two places is the entire question.",
+      "trick": "0.0035 × 100 = 0.35%.",
+      "mn": "Strain 0.0035 is 0.35 per cent."
+    },
+    {
+      "ch": "ACiE05",
+      "sub": "ACiE0502",
+      "q": "In a reinforced concrete member, steel and concrete act together mainly because:",
+      "o": [
+        "Their coefficients of thermal expansion are nearly equal and bond develops between them",
+        "They have equal strength, so neither fails before the other under load",
+        "They have the same modulus of elasticity and therefore share stress equally",
+        "They have the same density, so the composite member has a uniform weight"
       ],
       "a": 0,
-      "s": "The dispersion of a concentrated load through the flange into the web is taken at 1:1, which is 45° — the basis of the web crippling check.",
-      "trap": "Load dispersion through a concrete slab is often taken at 30° or 1:2, which is the number carried across from the other material.",
-      "trick": "Steel disperses at 45°; concrete at 1:2.",
-      "mn": "Through steel, one to one."
+      "s": "Nearly equal thermal expansion (about 12 × 10⁻⁶ /°C) means temperature changes do not break the bond, and the bond makes them strain together.",
+      "trap": "Their moduli differ by a factor of about eight, which is precisely why the modular ratio exists.",
+      "trick": "If the expansions differed, the first hot day would destroy the bond.",
+      "mn": "Same expansion, good bond."
+    },
+    {
+      "ch": "ACiE09",
+      "sub": "ACiE0903",
+      "q": "The aggregate impact value permitted for coarse aggregate used in a pavement wearing course is:",
+      "o": [
+        "Not more than 30%",
+        "Not more than 45%",
+        "Not less than 30%",
+        "Not less than 45%"
+      ],
+      "a": 0,
+      "s": "A wearing course takes the traffic directly, so the aggregate must be tough and the impact value is limited to 30%. Base courses are allowed up to 45%.",
+      "trap": "45% is the genuine limit for a base course, offered here against a wearing course.",
+      "trick": "Top layer 30, lower layer 45.",
+      "mn": "Wearing 30, base 45."
+    },
+    {
+      "ch": "ACiE07",
+      "sub": "ACiE0702",
+      "q": "The ratio of the critical shear stress to the product of the unit weight of water and the bed gradient, for coarse bed material, is taken as about:",
+      "o": [
+        "0.06",
+        "0.006",
+        "0.6",
+        "0.0006"
+      ],
+      "a": 0,
+      "s": "The dimensionless critical shear stress for coarse non-cohesive material in fully turbulent flow is about 0.056, taken as 0.06 in design.",
+      "trap": "The three distractors differ from the answer only by a factor of ten — the decimal place is the whole question.",
+      "trick": "Shields gives six in a hundred.",
+      "mn": "0.06 for coarse bed material."
+    },
+    {
+      "ch": "ACiE09",
+      "sub": "ACiE0905",
+      "q": "In a flexible pavement, subgrade failure occurs principally because of:",
+      "o": [
+        "Shear deformation of the subgrade soil under repeated loading",
+        "Loss of lateral confinement at the pavement edge",
+        "Oxidation and hardening of the bituminous binder",
+        "Thermal contraction cracking of the surface course"
+      ],
+      "a": 0,
+      "s": "The subgrade fails when the repeated wheel stress reaching it exceeds its shear strength, and the pavement settles into ruts above the yielded soil.",
+      "trap": "Binder oxidation and thermal cracking are surface-course distresses; neither begins at the subgrade.",
+      "trick": "Subgrade failure shows itself as rutting.",
+      "mn": "Shear below, ruts above."
+    },
+    {
+      "ch": "ACiE05",
+      "sub": "ACiE0505",
+      "q": "The slenderness ratio governs the design of a compression member because a slender member fails by:",
+      "o": [
+        "Buckling",
+        "Tension rupture",
+        "Shear sliding",
+        "Bearing crushing"
+      ],
+      "a": 0,
+      "s": "A slender compression member buckles before the material reaches its crushing stress, so the slenderness ratio λ = Le/r sets the design capacity.",
+      "trap": "Crushing is what a stocky column does, and telling the two apart is exactly what the slenderness ratio is for.",
+      "trick": "Slender buckles, stocky crushes.",
+      "mn": "High λ means buckling."
+    },
+    {
+      "ch": "ACiE01",
+      "sub": "ACiE0101",
+      "q": "Compared with OPC, concrete made with Portland Pozzolana Cement and loaded at an early age is most likely to fail in:",
+      "o": [
+        "Tension",
+        "Compression",
+        "Bearing",
+        "Torsion"
+      ],
+      "a": 0,
+      "s": "PPC gains strength more slowly because the pozzolanic reaction needs the lime released by the first hydration, and the tensile capacity is the last to arrive.",
+      "trap": "PPC catches OPC up and passes it by ninety days — it is late, not weak.",
+      "trick": "Slow pozzolanic reaction, late tensile strength.",
+      "mn": "PPC is late, not weak."
+    },
+    {
+      "ch": "ACiE01",
+      "sub": "ACiE0102",
+      "q": "The minimum compressive strength of a common burnt clay building brick as per NS and IS specifications is:",
+      "o": [
+        "3.5 N/mm²",
+        "7.0 N/mm²",
+        "10.5 N/mm²",
+        "15.0 N/mm²"
+      ],
+      "a": 0,
+      "s": "The lowest usable class is class 3.5, with a minimum compressive strength of 3.5 N/mm². First-class brick is specified at 10.5 N/mm².",
+      "trap": "10.5 N/mm² is the first-class figure, and it is the one most often memorised.",
+      "trick": "The class number is the strength in N/mm².",
+      "mn": "Class 3.5 means 3.5 N/mm²."
+    },
+    {
+      "ch": "ACiE01",
+      "sub": "ACiE0101",
+      "q": "Lacquer is classified as a:",
+      "o": [
+        "Spirit varnish",
+        "Oil paint",
+        "Water-based emulsion",
+        "Cementitious wash"
+      ],
+      "a": 0,
+      "s": "Lacquer is resin or nitrocellulose dissolved in a volatile spirit, which evaporates to leave the film. That places it among the spirit varnishes.",
+      "trap": "An oil paint also dries to a hard film, but by oxidation of the oil rather than evaporation of a spirit.",
+      "trick": "Spirit evaporates, oil oxidises.",
+      "mn": "Lacquer is a spirit varnish."
+    },
+    {
+      "ch": "ACiE05",
+      "sub": "ACiE0501",
+      "q": "In seismic design, the importance factor assigned to a hospital or other lifeline structure is:",
+      "o": [
+        "1.0",
+        "1.5",
+        "0.5",
+        "2.0"
+      ],
+      "a": 1,
+      "s": "An ordinary building takes I = 1.0, while hospitals, fire stations and other lifeline structures take I = 1.5 so that they remain serviceable after the earthquake.",
+      "trap": "The factor multiplies the design force, so the larger number gives a stronger structure, not a lighter one.",
+      "trick": "Lifeline buildings are designed one and a half times as hard.",
+      "mn": "Ordinary 1.0, lifeline 1.5."
+    },
+    {
+      "ch": "ACiE05",
+      "sub": "ACiE0502",
+      "q": "The relationship between the flexural strength and the characteristic compressive strength of concrete as per IS 456 is:",
+      "o": [
+        "fcr = 0.7√fck",
+        "fcr = 5000√fck",
+        "fcr = 0.35√fck",
+        "fcr = 0.7fck"
+      ],
+      "a": 0,
+      "s": "The modulus of rupture is taken as 0.7√fck in newtons per square millimetre, which is used in the deflection and cracking checks.",
+      "trap": "5000√fck is the modulus of elasticity — the same square root in the same code, but a stiffness rather than a strength.",
+      "trick": "0.7 for rupture, 5000 for elasticity.",
+      "mn": "Rupture 0.7, E 5000."
+    },
+    {
+      "ch": "ACiE05",
+      "sub": "ACiE0505",
+      "q": "A concentrated load applied to the flange of a steel beam is assumed to disperse into the web at:",
+      "o": [
+        "45° to the horizontal",
+        "60° to the vertical",
+        "30° to the horizontal",
+        "90° to the vertical"
+      ],
+      "a": 0,
+      "s": "For web yielding and web crippling checks the load is taken to spread through the flange at a slope of 1:1, that is at 45° to the horizontal.",
+      "trap": "A slope of 1:1 can be quoted from either axis, so the reference direction has to be read as carefully as the angle.",
+      "trick": "One in one is forty-five degrees.",
+      "mn": "1:1 dispersion, 45°."
     },
     {
       "ch": "AALL10",
       "sub": "AALL1001",
-      "q": "In an isometric drawing, the height of an object is measured along the:",
+      "q": "In an isometric drawing, vertical heights are measured along the:",
       "o": [
-        "Vertical isometric axis",
-        "Horizontal axis at 30°",
-        "Line of sight",
-        "Diagonal of the isometric cube"
+        "Vertical axis",
+        "Horizontal axis",
+        "Axis inclined at 30° to the left",
+        "Axis inclined at 30° to the right"
       ],
       "a": 0,
-      "s": "The three isometric axes are one vertical and two at 30° to the horizontal; height is always set out on the vertical one.",
-      "trap": "The two 30° axes carry length and width, and they are the ones that make the drawing look isometric.",
-      "trick": "Height is vertical in every projection, isometric included.",
-      "mn": "Up is up, even in isometric."
+      "s": "An isometric drawing uses two axes inclined at 30° to the horizontal together with one true vertical axis, and heights are measured along the vertical.",
+      "trap": "The two inclined axes are foreshortened, which tempts a candidate into treating the vertical the same way.",
+      "trick": "Only the vertical axis stays upright and true.",
+      "mn": "Two at thirty, one upright."
     },
     {
       "ch": "ACiE01",
       "sub": "ACiE0105",
-      "q": "In a surveying telescope, the real inverted image is formed:",
+      "q": "In a surveying telescope, the real image of the sighted target is formed at:",
       "o": [
-        "At the plane of the diaphragm (cross hairs)",
-        "At the objective lens",
-        "Behind the eyepiece",
-        "At infinity"
+        "The plane of the objective lens",
+        "The plane of the eyepiece",
+        "The plane of the cross-hairs",
+        "A point outside the telescope tube"
       ],
-      "a": 0,
-      "s": "The objective forms a real image in the plane of the cross hairs, and the eyepiece then magnifies image and hairs together.",
-      "trap": "Forming the image at the eyepiece would mean the cross hairs could never be in focus with it.",
-      "trick": "The image must coincide with the hairs, or there would be parallax.",
-      "mn": "Image on the hairs — no parallax."
+      "a": 2,
+      "s": "Focusing the objective brings the real image of the target onto the plane of the cross-hairs, so image and reticle are viewed together and no parallax remains.",
+      "trap": "The eyepiece is focused on the cross-hairs, not on the image — two separate adjustments on the same telescope.",
+      "trick": "The objective moves the image onto the cross-hairs.",
+      "mn": "Image lands on the diaphragm."
     },
     {
       "ch": "AALL10",
       "sub": "AALL1004",
-      "q": "Project risk management consists of:",
+      "q": "Project risk management is the process of:",
       "o": [
-        "Identifying, analysing, responding to and monitoring risk",
-        "Purchasing insurance for the project",
-        "Transferring all risk to the contractor",
-        "Avoiding all risky activities"
+        "Risk identification and its complete elimination",
+        "Risk assessment and its mitigation",
+        "Risk transfer and its financial auditing",
+        "Risk acceptance and its cost monitoring"
       ],
-      "a": 0,
-      "s": "It is a continuous cycle: identify what could go wrong, assess likelihood and impact, plan a response, then monitor as the project proceeds.",
-      "trap": "Insurance and transfer are *responses* to risk, so each is one part of the third step rather than the whole process.",
-      "trick": "Risk management is a process, not a product you can buy.",
-      "mn": "Identify, analyse, respond, monitor."
+      "a": 1,
+      "s": "Risk management is the systematic assessment of what can go wrong, followed by action to reduce its likelihood or its impact.",
+      "trap": "Elimination, transfer and acceptance are individual responses chosen within the process, not the process itself.",
+      "trick": "Assess first, then mitigate.",
+      "mn": "Assess and mitigate."
     },
     {
       "ch": "ACiE07",
       "sub": "ACiE0706",
-      "q": "In a waterlogged area, capillary rise:",
+      "q": "In a waterlogged area, capillary action worsens the condition because:",
       "o": [
-        "Brings salts to the surface and leaves them there as the water evaporates",
-        "Lowers the water table by drawing water upward and out of the profile",
-        "Improves the structure of the soil by bringing fine particles to the surface",
-        "Increases the permeability of the soil by opening the pores as water moves"
+        "Capillary rise lowers the water table and relieves the waterlogging",
+        "Capillary rise lifts water to the surface and worsens the waterlogging",
+        "Capillary rise holds the water table steady and changes nothing",
+        "Capillary rise drains surface water into the deeper aquifers"
       ],
-      "a": 0,
-      "s": "Water drawn up by capillarity evaporates at the surface and leaves its dissolved salts behind, so the land becomes saline as well as waterlogged.",
-      "trap": "Capillary rise does bring moisture to the root zone, which sounds beneficial until the salt is accounted for.",
-      "trick": "The water leaves; the salt does not.",
-      "mn": "Rise, evaporate, salinise."
+      "a": 1,
+      "s": "Where the water table is already high, capillarity carries water into the root zone and up to the surface, where evaporation leaves the dissolved salt behind.",
+      "trap": "Capillary action moves water upward, never downward — the two options offering downward movement describe gravity drainage.",
+      "trick": "Capillarity always pulls upward.",
+      "mn": "Capillary up, waterlogging worse."
     },
     {
       "ch": "ACiE03",
       "sub": "ACiE0301",
-      "q": "Capillary rise in a fine tube is caused by:",
+      "q": "Capillarity in a narrow tube is caused by:",
       "o": [
-        "Surface tension together with adhesion to the tube wall",
-        "Viscosity of the liquid",
-        "The compressibility of the liquid",
-        "Atmospheric pressure alone"
+        "Cohesion alone",
+        "Adhesion alone",
+        "Both adhesion and cohesion",
+        "Viscosity and density"
       ],
-      "a": 0,
-      "s": "h = 4σcosθ/(ρgd) — the rise is proportional to surface tension and inversely proportional to the tube diameter.",
-      "trap": "Viscosity governs how fast the liquid rises, not how far — a common conflation.",
-      "trick": "Narrower tube, higher rise; that points straight at surface tension.",
-      "mn": "Capillarity is surface tension at work."
+      "a": 2,
+      "s": "Capillary rise is the net result of adhesion between the liquid and the tube wall and cohesion within the liquid itself; the balance between them sets the meniscus and the rise.",
+      "trap": "Mercury in glass falls rather than rises because cohesion there beats adhesion — the same two forces, the opposite outcome.",
+      "trick": "Water wets the glass, mercury does not.",
+      "mn": "Adhesion climbs, cohesion holds."
     },
     {
       "ch": "AALL10",
       "sub": "AALL1006",
-      "q": "To be registered as a professional engineer with the NEC, a person must hold:",
+      "q": "The minimum academic qualification required for registration as a professional engineer is:",
       "o": [
-        "A recognised engineering degree and the prescribed professional experience",
-        "Any bachelor's degree",
-        "A diploma in engineering only",
-        "Only a certificate of practice from an employer"
+        "A Bachelor's degree in engineering from a recognised university",
+        "A Master's degree in engineering management",
+        "A diploma in engineering with site experience",
+        "A doctorate in an applied engineering science"
       ],
       "a": 0,
-      "s": "Registration requires a degree from an institution recognised by the Council together with the experience its regulations prescribe for the category.",
-      "trap": "A diploma qualifies a person as an associate or sub-engineer, not a professional engineer.",
-      "trick": "The category of registration follows the level of qualification.",
-      "mn": "Degree plus experience."
+      "s": "Registration as a professional engineer requires an accredited Bachelor's degree in engineering. A diploma registers the holder at sub-engineer level only.",
+      "trap": "A master's degree or a doctorate is additional, not a substitute — the bachelor's is the qualifying award.",
+      "trick": "The bachelor's degree is the entry, not the ceiling.",
+      "mn": "Bachelor's registers the engineer."
     },
     {
       "ch": "AALL10",
       "sub": "AALL1005",
-      "q": "The Sustainable Development Goals comprise:",
+      "q": "The Sustainable Development Goals adopted in 2015 comprise:",
       "o": [
-        "17 goals with 169 targets",
-        "8 goals with 21 targets",
-        "17 goals with 230 targets",
-        "15 goals with 169 targets"
+        "17 goals and 169 targets",
+        "8 goals and 21 targets",
+        "15 goals and 150 targets",
+        "20 goals and 200 targets"
       ],
       "a": 0,
-      "s": "The 2030 Agenda sets 17 goals and 169 targets; the indicators that measure them number about 230.",
-      "trap": "230 is the number of *indicators*, offered beside the targets to see whether the two are told apart.",
-      "trick": "Goals 17, targets 169, indicators about 230.",
-      "mn": "SDGs: 17 goals, 169 targets, about 230 indicators."
+      "s": "The 2030 Agenda sets 17 goals broken down into 169 targets, tracked through a global indicator framework.",
+      "trap": "Eight goals is the Millennium Development Goals count — the framework the SDGs replaced, offered as if it were current.",
+      "trick": "Seventeen goals, one hundred and sixty-nine targets.",
+      "mn": "Seventeen for 2030, eight for 2015."
     },
     {
       "ch": "ACiE09",
       "sub": "ACiE0902",
-      "q": "The stopping sight distance for a design speed of 80 km/h on a level road is about:",
+      "q": "The stopping sight distance required for a design speed of 80 km/h is about:",
       "o": [
-        "120 m",
-        "60 m",
-        "180 m",
-        "90 m"
+        "75 m",
+        "80 m",
+        "100 m",
+        "120 m"
       ],
-      "a": 0,
-      "s": "SSD = 0.278Vt + V²/(254f) with t = 2.5 s and f = 0.35 gives roughly 120 m at 80 km/h.",
-      "trap": "Doubling the speed does not double the distance — the braking term is proportional to V², which is why estimates come out low.",
-      "trick": "The braking term grows with the square of the speed.",
-      "mn": "80 km/h ⇒ about 120 m."
+      "a": 3,
+      "s": "SSD = 0.278·V·t + V²/(254f). With V = 80 km/h, t = 2.5 s and f = 0.35 this gives roughly 56 + 72 m, and IRC adopts 120 m as the design value.",
+      "trap": "The braking term alone is about 72 m and the lag term about 56 m, and each is close enough to a listed option to catch a candidate who stops halfway.",
+      "trick": "Lag plus braking, then round to the code value.",
+      "mn": "80 km/h needs 120 m."
     },
     {
       "ch": "ACiE09",
       "sub": "ACiE0902",
-      "q": "The distance travelled between the moment a driver sees an object and the moment the brakes are applied is the:",
+      "q": "The distance covered during the driver's perception and reaction time, before the brakes are applied, is the:",
       "o": [
         "Lag distance",
         "Braking distance",
-        "Stopping sight distance",
-        "Overtaking distance"
+        "Overtaking distance",
+        "Headway distance"
       ],
       "a": 0,
-      "s": "Lag (reaction) distance is the speed multiplied by the perception-reaction time, usually 2.5 s. Adding the braking distance gives the stopping sight distance.",
-      "trap": "Braking distance is the part after the brakes bite, and together the two make up the SSD.",
-      "trick": "Lag first, brake second, SSD is the sum.",
-      "mn": "Lag then brake."
+      "s": "Lag distance is what the vehicle covers while the driver perceives and reacts. Stopping sight distance is lag distance plus braking distance.",
+      "trap": "Braking distance is the other half of the same sum and is the more familiar of the two terms.",
+      "trick": "Lag comes first, braking second.",
+      "mn": "Lag before the brake."
     },
     {
       "ch": "ACiE09",
       "sub": "ACiE0904",
-      "q": "Time headway is measured in:",
+      "q": "The unit of time headway is:",
       "o": [
         "Seconds",
         "Metres",
-        "Vehicles per hour",
-        "Metres per second"
+        "Vehicles per metre",
+        "Metres per vehicle"
       ],
       "a": 0,
-      "s": "Time headway is the interval between successive vehicles passing a point; space headway, measured in metres, is the distance between them.",
-      "trap": "Space headway is the related quantity measured in metres, and the word \"headway\" alone does not say which is meant.",
-      "trick": "Time headway is a time, so it is in seconds.",
-      "mn": "Time headway, seconds; space headway, metres."
+      "s": "Time headway is the interval between successive vehicles passing a fixed point, so it is measured in seconds. Space headway is the corresponding distance, in metres.",
+      "trap": "Metres per vehicle is the space headway — the same idea measured in the other dimension.",
+      "trick": "Time in seconds, space in metres.",
+      "mn": "Headway in time, headway in space."
     },
     {
       "ch": "ACiE04",
       "sub": "ACiE0402",
-      "q": "The strain energy stored in a member of length L subjected to a constant bending moment M is:",
+      "q": "The strain energy stored in a beam of length L and flexural rigidity EI under a bending moment M is:",
       "o": [
-        "M²L/2EI",
-        "M²L/EI",
-        "ML²/2EI",
-        "M²L²/2EI"
+        "U = ∫ M²/(2EI) dx",
+        "U = M²/(2EI)",
+        "U = ∫ M²/(EI) dx",
+        "U = ∫ M/(2EI) dx"
       ],
       "a": 0,
-      "s": "U = ∫M²dx/2EI; with M constant the integral is simply M²L/2EI.",
-      "trap": "ML²/2EI has the right look but the wrong powers — it is dimensionally not an energy.",
-      "trick": "Strain energy always carries the load squared.",
-      "mn": "M squared L over 2EI."
+      "s": "Bending strain energy is U = ∫ M²/(2EI) dx taken over the length. The moment is squared and the factor of two comes from the triangular load–deflection area.",
+      "trap": "Dropping the 2 or dropping the integral each gives a nearly identical expression that is wrong by a factor or by a dimension.",
+      "trick": "Square the moment, halve the stiffness, then integrate.",
+      "mn": "M squared over two EI, integrated."
     },
     {
       "ch": "ACiE04",
       "sub": "ACiE0405",
-      "q": "For a series of moving wheel loads on a simply supported girder, the absolute maximum bending moment occurs:",
+      "q": "When a system of wheel loads crosses a simply supported girder, the absolute maximum bending moment occurs:",
       "o": [
-        "Under a load, near mid-span",
-        "Always exactly at mid-span",
-        "At the supports",
-        "At the quarter point"
+        "Under one of the wheel loads",
+        "At mid-span, whatever the position of the wheels",
+        "Behind the trailing axle, near the support",
+        "At the quarter point of the span"
       ],
       "a": 0,
-      "s": "It occurs under the load that is placed so that the centre line of the span bisects the distance between that load and the resultant of the whole system.",
-      "trap": "Mid-span is where the maximum sits for a single central load, so it is the answer carried over by habit.",
-      "trick": "The maximum always occurs *under a load*, not in the gap between them.",
-      "mn": "Bisect between the load and the resultant."
-    },
-    {
-      "ch": "ACiE09",
-      "sub": "ACiE0906",
-      "q": "A level crossing is the intersection of a road with:",
-      "o": [
-        "A railway at the same level",
-        "Another road at a different level",
-        "A canal",
-        "A footpath"
-      ],
-      "a": 0,
-      "s": "It is a road-rail intersection at grade, controlled by gates or signals because the two cannot pass at the same time.",
-      "trap": "A road-over-road intersection at the same level is simply an at-grade junction, not a level crossing.",
-      "trick": "\"Level\" refers to the grade; the crossing is with a railway.",
-      "mn": "Level crossing = road meets rail."
+      "s": "The absolute maximum occurs under a wheel, at the instant when mid-span bisects the distance between that wheel and the resultant of the whole load system.",
+      "trap": "Mid-span is where the maximum sits for a single load, which is exactly why it looks right for a train of loads.",
+      "trick": "Mid-span bisects the wheel and the resultant.",
+      "mn": "Bisect between wheel and resultant."
     },
     {
       "ch": "ACiE07",
       "sub": "ACiE0705",
-      "q": "An aqueduct is a cross-drainage work in which:",
+      "q": "When an irrigation canal and a natural drain meet at the same bed level, the structure provided is a:",
       "o": [
-        "The canal is carried over the drainage",
-        "The drainage is carried over the canal",
-        "The two flows are allowed to mix",
-        "The canal passes under the drainage in a barrel"
+        "Level crossing",
+        "Aqueduct",
+        "Super passage",
+        "Siphon aqueduct"
       ],
       "a": 0,
-      "s": "Canal over drain is an aqueduct; drain over canal is a super-passage; mixing them is a level crossing.",
-      "trap": "A super-passage is the mirror image and the two names give no clue which way round they go.",
-      "trick": "Think of a Roman aqueduct — the water channel is carried up on arches.",
-      "mn": "Aqueduct: canal on top."
+      "s": "Where canal and drain beds coincide, the drain water is admitted into the canal and both are controlled by regulators. That arrangement is a level crossing.",
+      "trap": "The aqueduct family all carry one waterway over the other; a level crossing keeps both at the same level.",
+      "trick": "Equal beds mean no crossing structure at all.",
+      "mn": "Same level, level crossing."
+    },
+    {
+      "ch": "ACiE07",
+      "sub": "ACiE0705",
+      "q": "When the bed of an irrigation canal is kept well above the high flood level of the drain below it, the cross-drainage work is a:",
+      "o": [
+        "Aqueduct",
+        "Super passage",
+        "Siphon aqueduct",
+        "Canal siphon"
+      ],
+      "a": 0,
+      "s": "In an aqueduct the canal is carried in a trough above the drain, with the canal bed clear of the drain's HFL so that the drain flows freely underneath.",
+      "trap": "A siphon aqueduct is the same arrangement when the HFL rises above the trough and the drain runs under pressure.",
+      "trick": "Canal over drain, free flow below.",
+      "mn": "Aqueduct carries the canal over."
     },
     {
       "ch": "ACiE04",
       "sub": "ACiE0404",
-      "q": "The kinematic indeterminacy of a plane truss joint is:",
+      "q": "The degree of kinematic indeterminacy of a single pin-jointed plane truss joint supported on a roller is:",
       "o": [
-        "2 (two translations)",
-        "1 (one translation)",
-        "3 (two translations and a rotation)",
+        "1",
+        "2",
+        "3",
         "0"
       ],
       "a": 0,
-      "s": "Truss members carry axial force only, so joint rotation is not a degree of freedom; each free joint has two translations in a plane.",
-      "trap": "A plane *frame* joint has three degrees of freedom, and that figure is carried across to the truss.",
-      "trick": "No moment at a pin, so no rotational freedom to count.",
-      "mn": "Truss joint: 2. Frame joint: 3."
+      "s": "A plane truss joint has two translational degrees of freedom and no rotational one, and a roller removes one of them: Dk = 2j − r = 2 − 1 = 1.",
+      "trap": "Two is the count before the support is applied, which is the figure most often quoted from memory.",
+      "trick": "Count the joint's freedoms, then subtract the restraints.",
+      "mn": "Truss Dk = 2j − r."
     },
     {
       "ch": "ACiE05",
       "sub": "ACiE0506",
-      "q": "In a nailed timber joint, the minimum spacing of nails along the grain in a tension member is about:",
+      "q": "In a nailed timber joint, the minimum pitch and end distance are specified as:",
       "o": [
-        "10 times the shank diameter",
-        "4 times the shank diameter",
-        "2 times the shank diameter",
-        "20 times the shank diameter"
+        "A multiple of the nail shank diameter",
+        "The thickness of the connected members",
+        "A fixed 50 mm for every size of nail",
+        "The width of the washer under the nail head"
       ],
       "a": 0,
-      "s": "Tension members need wider nail spacing than compression members — about 10d along the grain against roughly 5d in compression — because splitting is the governing failure.",
-      "trap": "The compression spacing is smaller, so quoting it here under-spaces the joint and invites a split.",
-      "trick": "Tension splits timber, so the fasteners must be kept further apart.",
-      "mn": "Tension 10d, compression 5d."
+      "s": "Timber codes set end and edge distances as multiples of the nail diameter — of the order of 12d along the grain in tension and 10d in compression — so that the nail does not split the grain.",
+      "trap": "The spacing scales with the nail, not with the timber: member thickness governs penetration, not pitch.",
+      "trick": "Everything is counted in shank diameters.",
+      "mn": "Spacing in d, not in millimetres."
     },
     {
       "ch": "AALL10",
       "sub": "AALL1005",
-      "q": "A professional engineer should NOT:",
+      "q": "Which of the following is prohibited for a registered professional engineer?",
       "o": [
-        "Accept work outside their field of competence",
-        "Keep up to date with technical developments",
-        "Report a danger to public safety",
-        "Decline work for which they are not qualified"
+        "Accepting a kickback for awarding a public contract",
+        "Sealing drawings prepared under their own supervision",
+        "Giving impartial technical evidence in court",
+        "Reporting a structural safety hazard to the regulator"
       ],
       "a": 0,
-      "s": "Every code of conduct limits an engineer to work within their competence; accepting work beyond it endangers the public and the profession.",
-      "trap": "The other three are positive duties, written to look like candidate prohibitions.",
-      "trick": "Only one of the four would harm anyone.",
-      "mn": "Stay within your competence."
+      "s": "A registered engineer must act with integrity and hold public safety paramount, so taking a bribe or favour over a public contract is a direct breach. The other three are professional duties.",
+      "trap": "Three of the options describe proper conduct and only one is an offence — the question asks which is prohibited, not which is required.",
+      "trick": "Read for the offence, not for the duty.",
+      "mn": "Integrity first, public safety always."
+    },
+    {
+      "ch": "ACiE06",
+      "sub": "ACiE0602",
+      "q": "The valve provided at junctions and bends in a water distribution network to isolate a length of main is the:",
+      "o": [
+        "Sluice valve",
+        "Relief valve",
+        "Reflux valve",
+        "Air valve"
+      ],
+      "a": 0,
+      "s": "Sluice or gate valves are set at junctions and bends so that a reach of main can be shut off for repair without draining the whole network.",
+      "trap": "A reflux valve also sits in the line, but it stops reverse flow rather than isolating a reach.",
+      "trick": "Isolation is the sluice valve's one job.",
+      "mn": "Sluice to shut off a reach."
     },
     {
       "ch": "ACiE06",
@@ -743,306 +823,322 @@
     {
       "ch": "ACiE06",
       "sub": "ACiE0602",
-      "q": "Which pipe material is preferred for high-pressure water mains?",
+      "q": "The pipe material most suitable for a high-pressure transmission main is:",
       "o": [
-        "Steel",
-        "Cast iron",
+        "Steel or HDPE",
+        "Unplasticised PVC",
         "Asbestos cement",
         "Vitrified clay"
       ],
       "a": 0,
-      "s": "Steel has high tensile strength and ductility, so it carries high internal pressure in thinner walls than brittle materials can.",
-      "trap": "Cast iron is the traditional water main material, but it is brittle and limited to moderate pressures.",
-      "trick": "High pressure means hoop tension, and tension means steel.",
-      "mn": "Pressure needs ductility."
+      "s": "Steel and HDPE combine high tensile strength with the ability to take surge pressure, which is what a pressure main demands. Clay and asbestos cement are low-pressure materials.",
+      "trap": "Vitrified clay is excellent in sewers, where the flow is by gravity and the attack is chemical rather than mechanical.",
+      "trick": "Pressure calls for tensile strength.",
+      "mn": "Steel and HDPE hold pressure."
     },
     {
       "ch": "ACiE06",
       "sub": "ACiE0604",
-      "q": "Stoneware sewer pipes are jointed using:",
+      "q": "Rigid underground sewer pipes are normally connected using a:",
       "o": [
-        "A cement mortar collar joint with a tarred gasket",
-        "A continuous fillet weld run around the circumference of the pipe",
-        "A screwed and threaded coupling tightened with a pipe wrench",
-        "A bolted flange with a rubber gasket between the two faces"
+        "Spigot and socket joint",
+        "Threaded screwed joint",
+        "Rigid flanged joint",
+        "Welded butt joint"
       ],
       "a": 0,
-      "s": "The spigot is centred in the socket on a jute or tarred gasket and the remaining space filled with cement mortar.",
-      "trap": "Flanged and welded joints belong to metal pipes, which cannot be used for the corrosive contents of a sewer.",
-      "trick": "A brittle ceramic pipe can only take a packed joint.",
-      "mn": "Stoneware: gasket and mortar."
+      "s": "Rigid sewers are joined with a bell-and-spigot joint sealed by a rubber ring, which stays watertight through the small ground movements that follow backfilling.",
+      "trap": "A flanged joint is rigid and would crack at the first settlement; it belongs on pump and valve connections above ground.",
+      "trick": "A buried pipe needs a joint that can move.",
+      "mn": "Bell and spigot for a buried sewer."
     },
     {
       "ch": "ACiE06",
       "sub": "ACiE0604",
-      "q": "A separate sewerage system is preferred where:",
+      "q": "In a separate sewerage system, the sewer network is designed to carry:",
       "o": [
-        "Rainfall is heavy and sewage must be treated",
-        "Rainfall is negligible",
-        "The town has a flat gradient",
-        "The sewage is highly diluted"
+        "Sanitary wastewater only",
+        "Storm water only",
+        "Sanitary wastewater and storm water together",
+        "Silt flushed from the river bed"
       ],
       "a": 0,
-      "s": "Keeping storm water out keeps the treatment works small; in a combined system every storm would swamp it.",
-      "trap": "A combined system is cheaper to build, which makes it the right answer to the *cost* question but not to this one.",
-      "trick": "Treatment capacity is what decides it: never pay to treat rainwater.",
-      "mn": "Heavy rain, separate it."
+      "s": "A separate system runs two networks: one carrying sanitary sewage to the treatment works and one carrying storm water to the nearest watercourse.",
+      "trap": "Carrying both in a single pipe is the combined system, which is exactly what the separate system is being distinguished from.",
+      "trick": "Separate means two pipes, not one.",
+      "mn": "Sewage one way, storm the other."
     },
     {
       "ch": "ACiE07",
       "sub": "ACiE0704",
-      "q": "A guide bund is provided to:",
+      "q": "The function of a guide bank at a bridge or weir site is to:",
       "o": [
-        "Confine and guide the river flow through a bridge or weir opening",
-        "Store flood water temporarily",
-        "Raise the water level for diversion",
-        "Trap sediment upstream of the intake"
+        "Guide the flow centrally through the waterway",
+        "Divert the river away from the structure altogether",
+        "Store flood water for dry-season irrigation",
+        "Trap silt upstream of the structure"
       ],
       "a": 0,
-      "s": "Guide bunds hold the river to a defined width across the structure and prevent it outflanking the works.",
-      "trap": "A spur also protects a bank, but it projects into the flow instead of guiding it along a prepared line.",
-      "trick": "Guide bunds guide; spurs deflect.",
-      "mn": "Guide the river through the gap."
+      "s": "Guide banks confine an alluvial river and steer it through the bridge or weir opening, preventing it from outflanking the structure and attacking the approaches.",
+      "trap": "Guiding is not diverting — the river is still meant to pass through the structure.",
+      "trick": "Guide the river, do not send it elsewhere.",
+      "mn": "A guide bank guides; it does not divert."
     },
     {
       "ch": "ACiE09",
       "sub": "ACiE0904",
-      "q": "The main effect of installing a traffic signal at an intersection is to:",
+      "q": "Installing a traffic signal at an urban intersection generally:",
       "o": [
-        "Separate conflicting movements in time and reduce right-angle collisions",
-        "Increase the capacity of every approach",
-        "Eliminate all delay",
-        "Remove the need for road markings"
+        "Decreases right-angle collisions and increases rear-end collisions",
+        "Increases right-angle collisions and decreases rear-end collisions",
+        "Eliminates all vehicular delay at the intersection",
+        "Increases the running speed on the turning lanes"
       ],
       "a": 0,
-      "s": "Signals assign right of way by time rather than by driver judgement. Total delay often rises even as serious collisions fall.",
-      "trap": "\"Increases capacity\" is the expectation, but a signal gives each approach only part of the time and can reduce total capacity.",
-      "trick": "Signals trade delay for safety.",
-      "mn": "Signals separate in time."
+      "s": "Separating the conflicting movements in time cuts severe right-angle crashes sharply, while the extra stopping raises the number of minor rear-end crashes.",
+      "trap": "A signal reduces the severe collisions and increases the minor ones; it does not reduce every type at once.",
+      "trick": "Right-angle down, rear-end up.",
+      "mn": "Trade broadside for bumper."
     },
     {
       "ch": "ACiE09",
       "sub": "ACiE0902",
-      "q": "Which of the following is NOT considered in the geometric design of a highway?",
+      "q": "Which of the following is not part of the geometric design of a highway?",
       "o": [
-        "The thickness of the pavement layers",
-        "The design speed",
-        "Sight distance",
-        "Camber and superelevation"
+        "Traffic signal",
+        "Horizontal alignment",
+        "Vertical alignment",
+        "Superelevation"
       ],
       "a": 0,
-      "s": "Geometric design settles the shape of the road — alignment, cross-section, sight distance. Layer thickness belongs to pavement design.",
-      "trap": "Both are part of designing a road, which makes the boundary between them the whole question.",
-      "trick": "Geometry is what you would see on a drawing of the road surface.",
-      "mn": "Shape is geometric, thickness is structural."
+      "s": "Geometric design fixes the shape of the road: horizontal alignment, vertical alignment, cross-section and superelevation. Signals belong to traffic control.",
+      "trap": "Signals are designed by highway engineers too, which makes them feel like part of the same exercise.",
+      "trick": "Geometry is shape; signals are operation.",
+      "mn": "Geometry shapes, signals regulate."
     },
     {
       "ch": "ACiE05",
       "sub": "ACiE0502",
-      "q": "In a reinforced concrete member, steel and concrete act together mainly because:",
+      "q": "The strength property by which structural concrete and steel are graded in the limit state method is the:",
       "o": [
-        "Their coefficients of thermal expansion are nearly equal and bond develops between them",
-        "They have equal strength, so neither fails before the other under load",
-        "They have the same modulus of elasticity and therefore share stress equally",
-        "They have the same density, so the composite member has a uniform weight"
+        "Characteristic strength",
+        "Compressive strength",
+        "Tensile strength",
+        "Shear strength"
       ],
       "a": 0,
-      "s": "Nearly equal thermal expansion (about 12 × 10⁻⁶ /°C) means temperature changes do not break the bond, and the bond makes them strain together.",
-      "trap": "Their moduli differ by a factor of about eight, which is precisely why the modular ratio exists.",
-      "trick": "If the expansions differed, the first hot day would destroy the bond.",
-      "mn": "Same expansion, good bond."
+      "s": "Characteristic strength is the value below which not more than 5% of test results are expected to fall — fck for concrete and fy for steel.",
+      "trap": "Compressive and tensile strength are measured properties; the characteristic value is the statistical one the code grades by.",
+      "trick": "Five per cent of results are allowed to fall below it.",
+      "mn": "Characteristic means 5% defective."
     },
     {
       "ch": "ACiE04",
       "sub": "ACiE0402",
-      "q": "The property by which a material regains its original shape after the load is removed is:",
+      "q": "The property that allows a material to regain its original size and shape when the load is removed is:",
       "o": [
-        "Elasticity",
         "Plasticity",
         "Ductility",
+        "Elasticity",
         "Malleability"
       ],
-      "a": 0,
-      "s": "Elasticity is complete recovery on unloading; plasticity is the retention of deformation after the load is taken off.",
-      "trap": "Ductility is the ability to be drawn into a wire, which also involves deformation but permanent deformation.",
-      "trick": "Recovery means elastic; retention means plastic.",
+      "a": 2,
+      "s": "Elasticity is the ability to recover the original size and shape completely once the deforming load is removed.",
+      "trap": "Plasticity is the opposite property and is printed first in the list.",
+      "trick": "Elastic returns, plastic stays put.",
       "mn": "Elastic springs back."
     },
     {
       "ch": "ACiE04",
       "sub": "ACiE0402",
-      "q": "The property by which strain continues to disappear slowly after the load has been removed is called:",
+      "q": "The stress up to which the strain disappears completely on removal of the load is the:",
       "o": [
-        "Elastic after-effect",
-        "Creep",
-        "Fatigue",
-        "Hysteresis"
+        "Elastic limit",
+        "Yield stress",
+        "Plastic limit",
+        "Ultimate tensile strength"
       ],
       "a": 0,
-      "s": "The elastic after-effect is the time lag in recovering the strain; creep is the opposite, a slow increase in strain while the load is sustained.",
-      "trap": "Creep happens under constant load, after-effect happens after unloading — the two are mirror images.",
-      "trick": "Ask whether the load is still on.",
-      "mn": "Load on: creep. Load off: after-effect."
+      "s": "The elastic limit is the greatest stress a material can carry and still return to its original dimensions, leaving no permanent strain behind.",
+      "trap": "The yield stress lies close by on the same curve, but beyond it the strain no longer disappears.",
+      "trick": "It is the last point of full recovery.",
+      "mn": "Elastic limit leaves nothing behind."
     },
     {
       "ch": "ACiE04",
       "sub": "ACiE0402",
-      "q": "On the stress-strain curve of mild steel, the point immediately after the ultimate stress is:",
+      "q": "On the stress-strain curve of mild steel, the point immediately after the ultimate stress is the:",
       "o": [
-        "The breaking (rupture) point, reached after necking",
-        "The upper yield point, where the curve first becomes horizontal",
-        "The elastic limit, beyond which strain is no longer recoverable",
-        "The limit of proportionality, where the curve ceases to be straight"
+        "Yield point",
+        "Rupture point",
+        "Proportional limit",
+        "Elastic limit"
       ],
-      "a": 0,
-      "s": "Past the ultimate stress the specimen necks, the true area falls rapidly, and the nominal stress declines until fracture.",
-      "trap": "Yield, elastic limit and proportional limit all come *before* the ultimate stress, not after it.",
-      "trick": "Only one point on the curve lies beyond the peak.",
+      "a": 1,
+      "s": "Past the ultimate stress the bar necks down and the curve falls away to the rupture or breaking point.",
+      "trap": "The yield point, the proportional limit and the elastic limit all lie before the ultimate stress, not after it.",
+      "trick": "Only rupture comes after the peak.",
       "mn": "Peak, neck, break."
     },
     {
       "ch": "ACiE02",
       "sub": "ACiE0201",
-      "q": "The shrinkage limit of a soil is:",
+      "q": "The shrinkage limit of a soil is the water content at which:",
       "o": [
-        "The water content below which no further volume reduction occurs on drying",
-        "The water content at which the soil flows",
-        "The water content at which the soil crumbles when rolled",
-        "The maximum water content a soil can hold"
+        "Further loss of moisture causes no further reduction in volume",
+        "The soil passes from the plastic state to the liquid state",
+        "The shear strength of the soil falls to zero",
+        "The volume of voids becomes zero"
       ],
       "a": 0,
-      "s": "At and below the shrinkage limit the voids stay the same size while water continues to leave, so the volume is constant.",
-      "trap": "Rolling into a thread defines the plastic limit, which is the next Atterberg limit above it.",
-      "trick": "It is the only limit defined by a change in volume rather than in behaviour.",
-      "mn": "Below SL, volume stops shrinking."
+      "s": "The shrinkage limit is the water content below which further drying produces no further reduction in the volume of the soil mass.",
+      "trap": "The liquid and plastic limits are the other two Atterberg limits, and both mark a change of consistency rather than of volume.",
+      "trick": "The shrinkage limit is about volume, not consistency.",
+      "mn": "Below SL, no more shrinking."
     },
     {
       "ch": "ACiE04",
       "sub": "ACiE0406",
-      "q": "For a two-hinged semicircular arch carrying a point load, the locus of the reaction at a support is:",
+      "q": "For a two-hinged semicircular arch of radius R, the locus of the reaction under a moving load is a:",
       "o": [
-        "A straight line",
-        "A circle",
-        "A parabola",
-        "An ellipse"
+        "Straight line",
+        "Parabolic curve",
+        "Circular arc",
+        "Triangular profile"
       ],
       "a": 0,
-      "s": "The horizontal and vertical components vary in fixed proportion as the load moves, so the resultant reaction traces a straight line.",
-      "trap": "The arch is semicircular, which tempts the eye towards a circular locus.",
-      "trick": "A locus of a resultant of two linearly related components is always straight.",
-      "mn": "Linear components, straight locus."
+      "s": "The locus of reactions for a two-hinged semicircular arch is a straight line parallel to the springing line, at a height of πR/2 above it.",
+      "trap": "The arch itself is circular, which makes a circular locus look natural — the locus is not the shape of the arch.",
+      "trick": "Curved arch, straight locus.",
+      "mn": "Straight line at πR/2."
     },
     {
       "ch": "ACiE01",
       "sub": "ACiE0104",
-      "q": "For a semicircular lamina, the centre of gravity lies:",
+      "q": "The centre of gravity of a body:",
       "o": [
-        "Inside the lamina, on the axis of symmetry",
-        "Outside the lamina",
-        "On the curved boundary",
-        "At the centre of the full circle"
+        "Always lies inside the body",
+        "Always lies outside the body",
+        "May lie inside or outside the body",
+        "Always lies on the geometric surface"
       ],
-      "a": 0,
-      "s": "It lies on the axis of symmetry at 4R/3π from the diameter, which is inside the material.",
-      "trap": "The centroid of a *ring* or an angle section can indeed fall outside the material, which is where this idea comes from.",
-      "trick": "For any solid convex shape, the centroid must lie within it.",
-      "mn": "Semicircle: 4R/3π, and inside."
+      "a": 2,
+      "s": "The centre of gravity need not lie within the material: for a ring, a hollow sphere or an angle section it falls in the empty space.",
+      "trap": "The options offering only 'inside' or only 'outside' are each true for some bodies and false for others.",
+      "trick": "Think of a ring.",
+      "mn": "The CG can sit in the hole."
     },
     {
       "ch": "ACiE01",
       "sub": "ACiE0104",
-      "q": "The centre of gravity of a quadrant of a circle of radius R lies from each straight edge at:",
+      "q": "The distance of the centroid of a solid quadrant of a circle of radius R from each of its straight edges is:",
       "o": [
-        "4R/3π",
-        "2R/3π",
-        "4R/3",
+        "4R/(3π)",
+        "2R/π",
+        "3R/8",
         "R/2"
       ],
       "a": 0,
-      "s": "By symmetry it is 4R/3π from both radii — the same distance as the semicircular lamina from its diameter.",
-      "trap": "2R/3π is half the right value and appears in the same family of results.",
-      "trick": "The quadrant shares the semicircle's centroidal distance, taken about both edges.",
-      "mn": "4R over 3π, twice over."
+      "s": "For a solid quarter circle of radius R, symmetry gives x̄ = ȳ = 4R/(3π) measured from each straight edge.",
+      "trap": "4R/(3π) is also the centroid of a semicircle from its diameter, and 3R/8 is the centroid of a solid hemisphere.",
+      "trick": "Quadrant and semicircle share the same 4R/3π.",
+      "mn": "Four R over three pi."
     },
     {
       "ch": "AALL10",
       "sub": "AALL1002",
-      "q": "In the sum-of-years-digits method of depreciation over a 4-year life, the sum of the digits is:",
+      "q": "In the sum-of-years'-digits method of depreciation, the sum of digits for a useful life of 4 years is:",
       "o": [
         "10",
-        "4",
-        "16",
-        "24"
+        "8",
+        "15",
+        "12"
       ],
       "a": 0,
-      "s": "1 + 2 + 3 + 4 = 10, so the first year's depreciation is 4/10 of the depreciable value and the last year's is 1/10.",
-      "trap": "24 is 4 factorial and 16 is 4 squared — both plausible-looking arithmetic on the number 4.",
-      "trick": "n(n+1)/2 = 4 × 5/2 = 10.",
-      "mn": "Add the years, do not multiply them."
+      "s": "The sum of the years' digits for a four-year life is 1 + 2 + 3 + 4 = 10, or n(n+1)/2 = 4 × 5 / 2.",
+      "trap": "Using n(n+1)/2 with n taken as 5 gives 15, which is the answer only if the life is miscounted.",
+      "trick": "Add up the digits of the life.",
+      "mn": "Sum of digits is n times n plus one, over two."
     },
     {
       "ch": "ACiE02",
       "sub": "ACiE0205",
-      "q": "An open (shallow) foundation is used where:",
+      "q": "An open caisson or well foundation is used chiefly for:",
       "o": [
-        "Firm soil of adequate capacity is available at a shallow depth",
-        "The soil is weak for a great depth",
-        "The structure is subject to large uplift",
-        "The water table is very high"
+        "Bridge piers",
+        "Shallow residential footings",
+        "Reinforcing a pavement subgrade",
+        "Stabilising a hill slope"
       ],
       "a": 0,
-      "s": "It is excavated in open cut and built in place, which is only economical while the bearing stratum is near the surface.",
-      "trap": "Weak soil to great depth is exactly the case that forces a *deep* foundation instead.",
-      "trick": "Open means dug out in the open, which limits how deep it can go.",
-      "mn": "Good soil near the top, open footing."
+      "s": "An open caisson is sunk through soft riverbed material down to firm strata, which is why it is the standard foundation for bridge piers and waterfront structures.",
+      "trap": "It is a deep foundation; the other three options all describe shallow or surface works.",
+      "trick": "Deep water and deep soft soil mean a caisson.",
+      "mn": "Wells carry bridge piers."
     },
     {
       "ch": "AALL10",
-      "sub": "AALL1005",
-      "q": "Effective communication in a construction project is important mainly because it:",
+      "sub": "AALL1004",
+      "q": "Effective communication within a project organisation matters mainly because it:",
       "o": [
-        "Prevents misunderstanding between the parties and reduces disputes",
-        "Replaces the need for written contracts",
-        "Reduces the cost of materials",
-        "Shortens the design period"
+        "Coordinates the team and prevents costly construction errors",
+        "Increases the quantity of material required for the works",
+        "Replaces the formal contract documents",
+        "Removes the need for a site safety risk assessment"
       ],
       "a": 0,
-      "s": "Most construction disputes begin as a misunderstanding of scope, instruction or expectation, which clear and recorded communication prevents.",
-      "trap": "Communication supports a contract; it never replaces one.",
-      "trick": "The benefit is fewer disputes, not cheaper materials.",
-      "mn": "Talk clearly, argue less."
+      "s": "Clear communication aligns the parties, settles technical queries early and keeps misinterpretation off the site, where correcting it is expensive.",
+      "trap": "Communication supports the contract and the safety system; it never replaces either of them.",
+      "trick": "Coordination, not substitution.",
+      "mn": "Talk early, build once."
     },
     {
       "ch": "ACiE03",
       "sub": "ACiE0306",
-      "q": "Watershed deterioration is caused mainly by:",
+      "q": "Progressive deterioration of a river watershed is caused primarily by:",
       "o": [
-        "Deforestation and unplanned land use",
-        "Afforestation",
-        "Contour ploughing",
-        "Construction of check dams"
+        "Flooding and landslides",
+        "Prolonged drought and soil erosion",
+        "Lack of coordination among the people of the catchment",
+        "Natural channel scouring and vegetation growth"
       ],
-      "a": 0,
-      "s": "Removing vegetation exposes the soil, so runoff and erosion rise and the catchment loses its ability to regulate flow.",
-      "trap": "The other three options are all *remedies* for the same problem, offered as if they were causes.",
-      "trick": "Pick the one that removes vegetation rather than adds it.",
-      "mn": "Lose the trees, lose the watershed."
+      "a": 2,
+      "s": "Floods, landslides and erosion are the symptoms. Sustained deterioration comes from the failure of the community and its institutions to manage the catchment together.",
+      "trap": "The natural-hazard options are all genuine contributors, which makes the human cause easy to read past.",
+      "trick": "A catchment is managed by people, not by rainfall.",
+      "mn": "No coordination, no conservation."
     },
     {
       "ch": "ACiE07",
       "sub": "ACiE0702",
-      "q": "A canal is designed for a velocity that is:",
+      "q": "In a stable alluvial channel the bed neither scours nor silts when the mean velocity V is:",
       "o": [
-        "Non-silting and non-scouring",
-        "As high as possible",
-        "As low as possible",
-        "Equal to the critical velocity of the flow"
+        "Equal to the critical velocity V₀",
+        "Less than the critical velocity V₀",
+        "Greater than the critical velocity V₀",
+        "Independent of the critical velocity V₀"
       ],
       "a": 0,
-      "s": "Too low and sediment settles; too high and the bed and banks erode. Kennedy's and Lacey's theories both aim at the regime between the two.",
-      "trap": "\"Critical velocity\" in Kennedy's sense is the non-silting velocity, which is only half the requirement.",
-      "trick": "The design velocity is a band, not a maximum or a minimum.",
-      "mn": "Neither silt nor scour."
+      "s": "Kennedy's critical velocity V₀ is the velocity that generates just enough eddy to hold the silt in suspension. At V = V₀ the channel neither scours nor silts.",
+      "trap": "Below V₀ the channel silts and above it the channel scours — both are offered, and both describe an unstable channel.",
+      "trick": "Exactly critical means exactly stable.",
+      "mn": "V equals V₀, nothing moves."
+    },
+    {
+      "ch": "ACiE02",
+      "sub": "ACiE0204",
+      "q": "The at-rest earth pressure coefficient K₀ applies when:",
+      "o": [
+        "The retaining wall undergoes no lateral movement",
+        "The retaining wall moves away from the backfill",
+        "The retaining wall is pushed into the backfill",
+        "The passive wedge behind the wall has failed"
+      ],
+      "a": 0,
+      "s": "The at-rest condition applies when the wall does not move at all, so the backfill keeps the lateral stress it had in the ground.",
+      "trap": "Moving away gives active pressure and moving in gives passive — both are offered, and both require movement.",
+      "trick": "At rest means no movement whatsoever.",
+      "mn": "No wall yield means the at-rest coefficient."
     },
     {
       "ch": "ACiE02",
@@ -1062,307 +1158,259 @@
     },
     {
       "ch": "ACiE02",
-      "sub": "ACiE0204",
-      "q": "The coefficient of earth pressure at rest K₀ for a normally consolidated soil is given by:",
-      "o": [
-        "1 − sinφ",
-        "1 + sinφ",
-        "(1 − sinφ)/(1 + sinφ)",
-        "(1 + sinφ)/(1 − sinφ)"
-      ],
-      "a": 0,
-      "s": "Jaky's expression K₀ = 1 − sinφ applies when there has been no lateral strain at all.",
-      "trap": "(1 − sinφ)/(1 + sinφ) is the *active* coefficient, which applies only after the wall has yielded away from the soil.",
-      "trick": "At rest means nothing has moved, so Ka does not apply.",
-      "mn": "At rest: 1 − sinφ."
-    },
-    {
-      "ch": "ACiE02",
       "sub": "ACiE0202",
-      "q": "When total stress on a saturated clay is increased rapidly, the immediate effect is:",
+      "q": "When a saturated soil is loaded rapidly under undrained conditions, the pore water pressure:",
       "o": [
-        "The pore water pressure rises by the whole increment",
-        "The effective stress rises by the whole increment",
-        "Both rise equally",
-        "Neither changes"
+        "Rises by the full increment of total stress",
+        "Falls immediately below its initial value",
+        "Does not change at all",
+        "Drives the effective stress negative"
       ],
       "a": 0,
-      "s": "Water cannot escape at once, so it carries the whole of the increase; effective stress rises only as the excess pore pressure dissipates.",
-      "trap": "In sand the pore pressure dissipates almost instantly, so the intuition from granular soils gives the wrong answer here.",
-      "trick": "Water is incompressible and cannot leave quickly, so it takes the load first.",
-      "mn": "Load first to the water, then to the grains."
+      "s": "The water cannot escape, so the whole total-stress increment is carried by the pore water: Δu = Δσ, and the effective stress is unchanged at that instant.",
+      "trap": "The effective stress rises only later, as the excess pore pressure dissipates — not at the moment of loading.",
+      "trick": "No drainage, no change in effective stress.",
+      "mn": "Δu = Δσ at the instant of loading."
     },
     {
       "ch": "ACiE07",
       "sub": "ACiE0702",
-      "q": "Kennedy's critical velocity ratio depends on:",
+      "q": "In Kennedy's silt theory, the critical velocity ratio m depends chiefly on:",
       "o": [
-        "The type and grade of the silt carried",
+        "The grade and size of the silt carried",
+        "The hydraulic mean radius",
         "The bed slope of the canal",
-        "The side slope of the canal",
-        "The command area served"
+        "Manning's roughness coefficient"
       ],
       "a": 0,
-      "s": "The critical velocity ratio m adjusts Kennedy's formula for silt coarser or finer than the Upper Bari Doab material it was derived from.",
-      "trap": "Bed slope governs the velocity itself, so it is easily mistaken for what the ratio corrects.",
-      "trick": "The ratio corrects for the sediment, not for the geometry.",
-      "mn": "CVR follows the silt."
+      "s": "The critical velocity ratio m = V/V₀ corrects Kennedy's V₀ = 0.55 C y^0.64 for the grade of the silt: above one for coarse material, below one for fine.",
+      "trap": "Hydraulic radius, slope and roughness all appear elsewhere in Kennedy's or Lacey's work, but m is the silt correction alone.",
+      "trick": "m corrects for grain size and nothing else.",
+      "mn": "Coarse m > 1, fine m < 1."
     },
     {
       "ch": "ACiE01",
       "sub": "ACiE0103",
-      "q": "In a stair, the handrail is connected to the:",
+      "q": "In a staircase, the vertical member standing on the tread and supporting the handrail is the:",
       "o": [
-        "Newel post and the balusters",
-        "Tread only",
-        "Riser only",
-        "Stringer soffit"
+        "Baluster",
+        "Newel post",
+        "Riser",
+        "String"
       ],
       "a": 0,
-      "s": "The balusters stand on the string or the treads and carry the handrail, which terminates against the newel post at each change of direction.",
-      "trap": "Treads and risers are the walking surfaces and carry no part of the rail.",
-      "trick": "Follow the load path: rail to baluster to string or newel.",
-      "mn": "Newel and balusters hold the rail."
+      "s": "A baluster is the vertical member standing on the tread or string and carrying the handrail. The newel is the heavier post at the ends and turns of the flight.",
+      "trap": "The newel post is also vertical and also carries the handrail, but only at the start, the landing and the turn.",
+      "trick": "Many balusters, few newels.",
+      "mn": "Balusters in a row, newels at the ends."
     },
     {
       "ch": "ACiE06",
       "sub": "ACiE0605",
       "q": "Night soil is another name for:",
       "o": [
-        "Human excreta collected without water carriage",
-        "Sullage from kitchens",
-        "Industrial effluent",
-        "Storm water"
+        "Human excreta",
+        "Sullage",
+        "Sludge",
+        "Refuse"
       ],
       "a": 0,
-      "s": "It is the excreta collected in a conservancy system, so called because it was removed at night.",
-      "trap": "Sullage is the waste water from kitchens and baths and contains no excreta, which is precisely the distinction.",
-      "trick": "Sullage has no faecal matter; sewage and night soil do.",
-      "mn": "Night soil is excreta; sullage is wash water."
+      "s": "Night soil is untreated human excreta collected from dry latrines, named for the hour at which it used to be carried away.",
+      "trap": "Sullage is the wastewater from kitchens and bathrooms and carries no excreta at all.",
+      "trick": "Night soil is the solid, sullage the washing water.",
+      "mn": "Night soil is excreta."
     },
     {
       "ch": "ACiE06",
       "sub": "ACiE0601",
-      "q": "Alkalinity in natural water is chiefly due to:",
+      "q": "Alkalinity in a natural water is caused mainly by:",
       "o": [
         "Bicarbonates, carbonates and hydroxides",
-        "Chlorides of sodium and potassium dissolved from the surrounding rock",
-        "Sulphates of calcium and magnesium leached out of gypsum deposits",
-        "Nitrates washed in from agricultural fertiliser applied on the catchment"
+        "Chlorides, nitrates and sulphates",
+        "Sodium and potassium ions",
+        "Dissolved silica and iron"
       ],
       "a": 0,
-      "s": "These three ions give water its capacity to neutralise acid, and bicarbonate dominates at normal pH.",
-      "trap": "Chlorides and sulphates contribute to hardness and to taste, but neither buffers acid.",
-      "trick": "Alkalinity is an acid-neutralising capacity, so it must come from basic ions.",
+      "s": "Alkalinity is the water's capacity to neutralise acid, and it comes almost entirely from bicarbonate, carbonate and hydroxide ions.",
+      "trap": "Chlorides, nitrates and sulphates are common dissolved salts too, but they contribute nothing to alkalinity.",
+      "trick": "The carbonate family, plus hydroxide.",
       "mn": "Bicarbonate, carbonate, hydroxide."
     },
     {
       "ch": "ACiE06",
       "sub": "ACiE0603",
-      "q": "The lime-soda process is used for:",
+      "q": "The lime-soda process in a water treatment plant is used for:",
       "o": [
-        "Softening hard water",
-        "Disinfecting water",
+        "Removing hardness",
+        "Killing pathogenic bacteria",
         "Removing turbidity",
-        "Removing colour"
+        "Fluoridating the supply"
       ],
       "a": 0,
-      "s": "Lime removes carbonate hardness and soda ash removes non-carbonate hardness, both by precipitating calcium and magnesium.",
-      "trap": "Alum removes turbidity and chlorine disinfects — each stage of a treatment works has its own chemical.",
-      "trick": "Lime and soda both target hardness ions.",
-      "mn": "Lime-soda softens."
+      "s": "Lime–soda softening precipitates calcium as carbonate and magnesium as hydroxide, removing both carbonate and non-carbonate hardness.",
+      "trap": "Chlorination kills the bacteria and coagulation removes the turbidity — different unit processes in the same plant.",
+      "trick": "Lime and soda are for hardness.",
+      "mn": "Soften with lime–soda."
     },
     {
       "ch": "ACiE06",
       "sub": "ACiE0605",
-      "q": "In the conventional activated sludge process, the returned sludge is about:",
+      "q": "In a conventional activated sludge plant, the return activated sludge is typically:",
       "o": [
-        "25-50% of the incoming sewage flow",
-        "1-5% of the incoming sewage flow, enough to seed the tank",
-        "100% of the incoming sewage flow, matching it litre for litre",
-        "200% of the incoming sewage flow, twice the volume being treated"
+        "20% to 50% of the incoming flow",
+        "0% to 20% of the incoming flow",
+        "50% to 100% of the incoming flow",
+        "100% to 150% of the incoming flow"
       ],
       "a": 0,
-      "s": "Returning a quarter to a half of the flow maintains the mixed liquor suspended solids at the design concentration.",
-      "trap": "Extended aeration and other modifications use far higher return ratios, so larger figures are not absurd.",
-      "trick": "The return keeps the biomass up without doubling the tank throughput.",
-      "mn": "Return a quarter to a half."
+      "s": "Return activated sludge is normally recirculated at 20 to 50% of the incoming flow, most often around 25 to 30%, to hold the MLSS in the aeration tank.",
+      "trap": "Rates above 50% belong to extended aeration and contact stabilisation, not to the conventional process.",
+      "trick": "A quarter to a half of the inflow.",
+      "mn": "RAS, twenty to fifty."
     },
     {
       "ch": "ACiE03",
       "sub": "ACiE0302",
-      "q": "The piezometric head at a point is equal to:",
+      "q": "The piezometric head at a point in a fluid is the sum of:",
       "o": [
-        "The pressure head plus the datum head",
-        "The velocity head plus the datum head",
-        "The total head",
-        "The pressure head alone"
+        "Pressure head and datum head",
+        "Pressure head and velocity head",
+        "Datum head and velocity head",
+        "Total head and friction head"
       ],
       "a": 0,
-      "s": "It is the level to which water rises in a piezometer, which measures pressure and elevation but not velocity.",
-      "trap": "Total head adds the velocity head, and in a slow-moving flow the two are nearly equal — but not identical.",
-      "trick": "A piezometer is open and still, so it cannot register velocity head.",
-      "mn": "Piezometric = p/γ + z."
+      "s": "Piezometric head is pressure head plus datum head, p/γ + z. Adding the velocity head to it gives the total head.",
+      "trap": "Total head is the one that carries the velocity term; a piezometer measures only the static part.",
+      "trick": "A piezometer cannot feel the velocity.",
+      "mn": "Piezometric head is p over gamma, plus z."
     },
     {
       "ch": "ACiE07",
       "sub": "ACiE0701",
-      "q": "The irrigation interval (frequency) is equal to:",
+      "q": "The optimum interval between two successive irrigations is the ratio of:",
       "o": [
-        "The net depth of water available in the root zone divided by the peak daily consumptive use",
-        "The base period of the crop divided by the delta of water applied to it",
-        "The delta of the crop multiplied by the duty of the water supplying it",
-        "The duty of the water divided by the base period of the crop grown"
+        "Readily available moisture depth to daily consumptive use",
+        "Field capacity to the total crop water requirement",
+        "Wilting point depth to the root zone storage capacity",
+        "Depth of water applied to the base period of the crop"
       ],
       "a": 0,
-      "s": "The soil holds a certain depth of readily available water; dividing by the rate at which the crop uses it gives the days between waterings.",
-      "trap": "Delta, duty and base period are related to one another by their own formula, which is a different relation entirely.",
-      "trick": "Interval is a storage divided by a rate, so it comes out in days.",
-      "mn": "Available depth over daily use."
+      "s": "The interval is the depth of readily available moisture in the root zone divided by the daily consumptive use — that is, how many days the stored water will last.",
+      "trap": "Dividing a depth by a total requirement gives a dimensionless number, not a number of days; check the units.",
+      "trick": "Depth available ÷ daily use = days.",
+      "mn": "Storage over daily use."
     },
     {
       "ch": "ACiE07",
       "sub": "ACiE0703",
-      "q": "The crest of the under-sluices is kept:",
+      "q": "The crest of the undersluice is kept, relative to the sill of the canal head regulator:",
       "o": [
-        "Lower than the crest of the head regulator",
-        "Higher than the crest of the head regulator",
-        "At the same level as the head regulator",
-        "At pond level"
+        "1.0 m to 2.0 m below",
+        "1.0 m to 2.0 m above",
+        "0.2 m to 0.5 m below",
+        "0.2 m to 0.5 m above"
       ],
       "a": 0,
-      "s": "Keeping the under-sluice crest low forms a still pocket in front of the head regulator, so the coarse sediment settles there and is scoured away through the sluices.",
-      "trap": "Setting both crests level would let the bed load travel straight into the canal.",
-      "trick": "Sediment collects at the lowest point, so put the scouring outlet there.",
-      "mn": "Sluice low, regulator high."
+      "s": "The undersluice crest is kept 1.0 to 2.0 m below the head regulator sill so that a still pocket forms in front of the regulator and the silt settles there to be scoured away.",
+      "trap": "Keeping it above would send the silt straight into the canal — the direction matters as much as the figure.",
+      "trick": "Lower crest, silt pocket, scour.",
+      "mn": "The undersluice sits a metre or two lower."
     },
     {
       "ch": "ACiE08",
       "sub": "ACiE0802",
-      "q": "A power plant with a high operating cost but great flexibility is best used for:",
+      "q": "A power station that is highly flexible in operation but expensive to run is best used as a:",
       "o": [
-        "Peak load",
-        "Base load",
-        "Continuous industrial supply",
-        "Pumped storage charging"
+        "Peak load plant",
+        "Base load plant",
+        "Run-of-river plant",
+        "Nuclear plant"
       ],
       "a": 0,
-      "s": "Peaking plant runs for only a few hours a day, so a high running cost matters little; what matters is how quickly it can start and stop.",
-      "trap": "Base load plant is the opposite case: low running cost, poor flexibility, run continuously.",
-      "trick": "Few hours of operation make capital and flexibility matter more than fuel cost.",
-      "mn": "Flexible and dear → peak."
+      "s": "A peak load plant starts and stops quickly to follow the daily peak, and that flexibility is paid for in a higher running cost per unit.",
+      "trap": "A base load plant is the opposite trade: cheap to run but slow to respond.",
+      "trick": "Flexible but expensive means peaking.",
+      "mn": "Peak is quick and dear."
     },
     {
       "ch": "ACiE08",
       "sub": "ACiE0802",
-      "q": "The main factor in selecting a plant for peak load service is its:",
+      "q": "The most critical parameter in selecting a peak load power station is:",
       "o": [
-        "Ability to start and change output quickly",
-        "Lowest cost per unit generated",
-        "Largest installed capacity",
-        "Highest annual load factor"
+        "Short start-up time and rapid response",
+        "A continuous fuel supply over 24 hours",
+        "A high capital construction cost",
+        "A zero operating cost"
       ],
       "a": 0,
-      "s": "A peaking plant must come on line within minutes and follow a rapidly changing demand.",
-      "trap": "Lowest cost per unit is exactly the criterion for *base* load plant, which runs all the time.",
-      "trick": "Peaking is about speed of response, not economy.",
-      "mn": "Peaking plant is chosen for speed, base load for cheapness."
+      "s": "What a peaking station must do is come on load quickly, so start-up time and ramp rate govern the choice of plant.",
+      "trap": "A continuous 24-hour fuel supply is what a base load station needs; a peaking station runs for only a few hours a day.",
+      "trick": "Peaking is about response, not endurance.",
+      "mn": "Fast start for the peak."
     },
     {
       "ch": "ACiE08",
       "sub": "ACiE0802",
-      "q": "The area under a daily load curve represents:",
+      "q": "A load curve of a power system shows:",
       "o": [
-        "The total energy generated in the day",
-        "The maximum demand",
-        "The load factor",
-        "The installed capacity"
+        "The peak and minimum demand",
+        "The reservoir storage volume",
+        "The structural dead load",
+        "The velocity in the penstock"
       ],
       "a": 0,
-      "s": "Power multiplied by time is energy, so the area beneath the curve is the number of units supplied over the day.",
-      "trap": "The maximum demand is the *peak* of the curve, a single ordinate rather than an area.",
-      "trick": "Area under a power-time plot is always energy.",
-      "mn": "Area = energy, peak = demand."
+      "s": "A load curve plots demand against time, so it shows the peak and minimum loads directly, and the area under it is the energy supplied.",
+      "trap": "Reservoir storage and penstock velocity belong to the water side of the plant, not to the demand side.",
+      "trick": "The load curve is demand against time.",
+      "mn": "Peak off the curve, energy under it."
     },
     {
       "ch": "ACiE03",
       "sub": "ACiE0306",
-      "q": "A double mass curve is used to:",
+      "q": "A double mass curve in hydrology is used to:",
       "o": [
-        "Check the consistency of a rainfall record",
-        "Estimate the peak flood",
-        "Find the time of concentration",
-        "Route a flood through a reservoir"
+        "Check and adjust the consistency of a rainfall record",
+        "Compute the peak flood discharge",
+        "Determine the average evaporation loss",
+        "Estimate the rate of groundwater recharge"
       ],
       "a": 0,
-      "s": "Plotting the cumulative rainfall of one station against the cumulative mean of surrounding stations gives a straight line; a change in slope shows the record has been disturbed.",
-      "trap": "A mass curve on its own is used for reservoir storage calculations, which is a different plot with a similar name.",
-      "trick": "\"Double\" means two cumulative totals plotted against each other.",
-      "mn": "Double mass, double-check the record."
+      "s": "A double mass curve plots a station's cumulative rainfall against the cumulative mean of its neighbours; a change of slope reveals an inconsistency to be corrected.",
+      "trap": "It checks and corrects the record — it does not estimate a flood, a loss or a recharge.",
+      "trick": "A break in the slope means a break in the record.",
+      "mn": "Double mass checks consistency."
     },
     {
       "ch": "ACiE08",
       "sub": "ACiE0803",
-      "q": "A gravity dam is preferred on a foundation of:",
+      "q": "A concrete gravity dam is best founded on:",
       "o": [
-        "Sound rock",
-        "Soft clay",
-        "Loose sand",
-        "Fissured shale"
+        "Sound unweathered bedrock",
+        "A deep permeable sand stratum",
+        "A soft marine clay layer",
+        "A recent silt deposit"
       ],
       "a": 0,
-      "s": "The whole weight of the dam is carried on a narrow base, so the foundation must take high bearing pressure and resist sliding — which only sound rock does.",
-      "trap": "An earthen dam is the one that can be founded on soil, and that flexibility is easy to transfer to the wrong dam type.",
-      "trick": "Concrete dam, rock foundation; earth dam, soil foundation.",
-      "mn": "Gravity needs rock."
+      "s": "A gravity dam resists by its own weight, so it needs a foundation able to take high compressive stress and resist sliding — sound, unweathered rock.",
+      "trap": "Permeable sand and soft clay are foundations for an earthfill dam, which spreads its load far more widely.",
+      "trick": "Concrete gravity means rock beneath.",
+      "mn": "Gravity dam, rock foundation."
     },
     {
       "ch": "ACiE09",
       "sub": "ACiE0905",
-      "q": "A newly laid rigid (cement concrete) pavement is normally opened to traffic after:",
+      "q": "A concrete rigid pavement is normally opened to heavy traffic after:",
       "o": [
         "28 days",
+        "3 days",
         "7 days",
-        "14 days",
-        "3 days"
+        "60 days"
       ],
       "a": 0,
-      "s": "Concrete reaches its characteristic strength at 28 days, and only then can the slab carry its design wheel load.",
-      "trap": "7 days is the usual curing period, after which the surface is firm — but the concrete has only about two-thirds of its strength.",
-      "trick": "Curing period and opening time are not the same thing.",
-      "mn": "Cure 7, open 28."
-    },
-    {
-      "ch": "ACiE04",
-      "sub": "ACiE0401",
-      "q": "The rate of change of bending moment with respect to distance along a beam is equal to:",
-      "o": [
-        "The shear force",
-        "The load intensity",
-        "The deflection",
-        "The slope"
-      ],
-      "a": 0,
-      "s": "dM/dx = V, and differentiating once more gives dV/dx = −w.",
-      "trap": "The load intensity is the derivative of the *shear force*, one step further along the same chain.",
-      "trick": "Load → shear → moment, each by one integration.",
-      "mn": "dM/dx = V, dV/dx = −w."
-    },
-    {
-      "ch": "ACiE03",
-      "sub": "ACiE0304",
-      "q": "The flow in a penstock or any large pressure pipe is almost always:",
-      "o": [
-        "Turbulent",
-        "Laminar",
-        "Transitional",
-        "Steady and laminar"
-      ],
-      "a": 0,
-      "s": "Reynolds numbers in a penstock run into the millions, far above the transition value of about 2000.",
-      "trap": "Laminar flow is the case analysed first in every textbook, so it is the more familiar word.",
-      "trick": "Large diameter and high velocity both drive Re up.",
-      "mn": "Big pipe, fast water, turbulent."
+      "s": "A rigid pavement reaches its design strength at 28 days, which is when it is opened to heavy traffic unless an early-strength mix has been used.",
+      "trap": "Seven days is a curing milestone, not an opening date — the concrete has only about two-thirds of its strength by then.",
+      "trick": "Design strength is a 28-day figure.",
+      "mn": "Cure 28, then open."
     },
     {
       "ch": "ACiE09",
@@ -1381,116 +1429,84 @@
       "mn": "Up is cut, down is fill."
     },
     {
-      "ch": "ACiE06",
-      "sub": "ACiE0602",
-      "q": "A pressure relief valve in a pipeline is provided to:",
+      "ch": "ACiE04",
+      "sub": "ACiE0401",
+      "q": "The rate of change of bending moment along the axis of a beam, dM/dx, represents the:",
       "o": [
-        "Protect the pipe from excessive internal pressure",
-        "Maintain a minimum flow",
-        "Remove sediment",
-        "Admit air during emptying"
+        "Shear force",
+        "Rate of loading",
+        "Deflection",
+        "Flexural rigidity"
       ],
       "a": 0,
-      "s": "It opens automatically when the pressure exceeds a set value and discharges enough water to bring it back down.",
-      "trap": "Admitting air during emptying is the duty of an air valve, which also sits at the top of the main.",
-      "trick": "A relief valve relieves pressure.",
-      "mn": "Over-pressure, open up."
-    },
-    {
-      "ch": "ACiE03",
-      "sub": "ACiE0302",
-      "q": "When a floating block of ice melts in a container of water, the water level:",
-      "o": [
-        "Remains unchanged",
-        "Rises",
-        "Falls",
-        "Rises then falls"
-      ],
-      "a": 0,
-      "s": "Floating ice displaces its own weight of water, and on melting it produces exactly that weight of water, so the volume displaced is unchanged.",
-      "trap": "Ice is less dense, so it looks as though melting must reduce the volume and lower the level.",
-      "trick": "Compare weights, not volumes: the displaced weight equals the ice weight either way.",
-      "mn": "Floating ice melts to its own displacement."
-    },
-    {
-      "ch": "ACiE05",
-      "sub": "ACiE0503",
-      "q": "Minimum shear reinforcement in a beam is provided in the form of:",
-      "o": [
-        "Vertical stirrups at a prescribed maximum spacing",
-        "Extra longitudinal bars at the bottom",
-        "Bent-up bars alone",
-        "Additional cover to the main steel"
-      ],
-      "a": 0,
-      "s": "IS 456 requires Asv/(b·sv) ≥ 0.4/0.87fy, so that a beam always has some stirrups even where the calculated shear is small.",
-      "trap": "Bent-up bars can carry shear but are never allowed to provide more than half of it, so they cannot supply the minimum alone.",
-      "trick": "The minimum is about guaranteeing stirrups everywhere.",
-      "mn": "Minimum shear steel = stirrups."
+      "s": "Differentiating the bending moment along the beam gives the shear force: dM/dx = V, and differentiating again gives dV/dx = −w.",
+      "trap": "The rate of loading is the next derivative down, and the two relations are easily taken in the wrong order.",
+      "trick": "Moment to shear to load, one derivative at each step.",
+      "mn": "dM/dx = V, dV/dx = −w."
     },
     {
       "ch": "ACiE03",
       "sub": "ACiE0304",
-      "q": "The exit head loss at a submerged outlet from a pipe into a large reservoir is:",
+      "q": "The flow of water inside a penstock is:",
       "o": [
-        "V²/2g — the whole velocity head is lost",
-        "0.5V²/2g — half the velocity head, as at a sharp-edged entrance",
-        "Zero, since the water simply joins the still water of the reservoir",
-        "0.1V²/2g — a small loss, as the jet spreads gradually into the body"
+        "Turbulent",
+        "Laminar",
+        "Laminar near the entry and turbulent beyond",
+        "Unpredictable"
       ],
       "a": 0,
-      "s": "The jet dissipates in the still water of the reservoir, so all the kinetic energy it carried is lost.",
-      "trap": "0.5V²/2g is the *entrance* loss for a sharp-edged pipe, the mirror case at the other end.",
-      "trick": "Entry costs half a velocity head, exit costs a whole one.",
-      "mn": "In 0.5, out 1.0."
+      "s": "Penstock velocities and diameters put the Reynolds number far above 4000, so the flow is firmly turbulent along the whole length.",
+      "trap": "Laminar flow in water needs a very small pipe or a very low velocity, and a penstock has neither.",
+      "trick": "Big pipe, fast water, turbulent flow.",
+      "mn": "Re far above 4000 in a penstock."
     },
     {
-      "ch": "ACiE01",
-      "sub": "ACiE0101",
-      "q": "The hardening of cement is due to:",
+      "ch": "ACiE08",
+      "sub": "ACiE0805",
+      "q": "A pressure relief valve on a penstock is installed to:",
       "o": [
-        "Hydration of the cement compounds",
-        "Evaporation of the mixing water",
-        "Carbonation by atmospheric CO₂",
-        "Crystallisation of the aggregate"
+        "Prevent excessive pressure from bursting the pipe",
+        "Prevent the backflow of water into the forebay",
+        "Release trapped air from the pipeline",
+        "Measure the discharge passing the valve"
       ],
       "a": 0,
-      "s": "Water reacts chemically with the silicates and aluminates to form the hydrated gel that binds the mix. Drying out stops the reaction.",
-      "trap": "Concrete does dry as it hardens, which makes evaporation look like the cause rather than an unwanted side effect.",
-      "trick": "If evaporation hardened concrete, curing would not require keeping it wet.",
-      "mn": "Hydration, not dehydration."
+      "s": "A pressure relief valve opens when the pressure exceeds its set limit, bleeding off the surge before it can burst the pipe.",
+      "trap": "Stopping backflow is the reflux valve and venting air is the air valve — three valves, three different jobs.",
+      "trick": "Relief lets the pressure out.",
+      "mn": "The relief valve protects the pipe."
     },
     {
-      "ch": "ACiE01",
-      "sub": "ACiE0106",
-      "q": "The value of a property estimated without dismantling or physically testing it is called:",
+      "ch": "ACiE03",
+      "sub": "ACiE0302",
+      "q": "Floating ice cubes melt completely in a glass filled to the brim with water. The water level will:",
       "o": [
-        "Valuation by inspection and comparison",
-        "Salvage value",
-        "Scrap value",
-        "Book value"
+        "Remain unchanged",
+        "Overflow the glass",
+        "Fall noticeably",
+        "Rise and then fall"
       ],
       "a": 0,
-      "s": "A valuer forms an opinion from inspection, measurement and comparison with similar properties; nothing is taken apart.",
-      "trap": "Scrap value is what the materials fetch after demolition — the opposite situation.",
-      "trick": "Scrap and salvage both assume the building has come down.",
-      "mn": "Valuation standing, scrap demolished."
+      "s": "Floating ice displaces its own weight of water, and on melting it becomes exactly that weight of water. The level is therefore unchanged.",
+      "trap": "The ice stands proud of the surface, which makes an overflow look inevitable — but the part above water is already accounted for by the displacement.",
+      "trick": "Weight displaced equals weight produced.",
+      "mn": "Floating ice melts level."
     },
     {
-      "ch": "ACiE02",
-      "sub": "ACiE0201",
-      "q": "The degree of saturation of a fully saturated soil is:",
+      "ch": "ACiE05",
+      "sub": "ACiE0503",
+      "q": "Minimum shear reinforcement in a reinforced concrete beam is provided in the form of:",
       "o": [
-        "100%",
-        "0%",
-        "50%",
-        "Greater than 100%"
+        "Vertical or inclined stirrups",
+        "Main longitudinal bars",
+        "Aggregate interlock and nominal cover",
+        "Transverse distribution bars in the flange"
       ],
       "a": 0,
-      "s": "All the voids are filled with water, so the volume of water equals the volume of voids and S = 1.",
-      "trap": "A saturation above 100% is impossible, since water cannot exceed the space available.",
-      "trick": "S is a ratio of water volume to void volume, so it can never exceed one.",
-      "mn": "Saturated = voids full = 100%."
+      "s": "Minimum shear reinforcement takes the form of vertical or inclined stirrups, which cross the diagonal tension crack and hold the longitudinal bars in position.",
+      "trap": "Longitudinal bars resist bending and run parallel to the beam; they do not cross the diagonal crack.",
+      "trick": "Shear cracks run diagonally, so the steel must cross them.",
+      "mn": "Stirrups take the shear."
     },
     {
       "ch": "ACiE05",
@@ -1509,100 +1525,84 @@
       "mn": "Beam 0.85/fy, slab 0.12%."
     },
     {
-      "ch": "ACiE09",
-      "sub": "ACiE0901",
-      "q": "In highway planning, the saturation system considers:",
+      "ch": "ACiE03",
+      "sub": "ACiE0304",
+      "q": "For a submerged culvert outlet running full, the exit head loss in terms of the exit velocity V is:",
       "o": [
-        "The utility of each road to the area it serves, scored by population and produce",
-        "Only the cost of constructing each road, so the cheapest is built first",
-        "Only the traffic already using the alignment before the road is improved",
-        "The number of major bridges and culverts each alignment would require"
+        "V²/2g",
+        "0.5 V²/2g",
+        "2V²/g",
+        "Zero"
       ],
       "a": 0,
-      "s": "Each proposed road is scored by the population served and the agricultural and industrial produce carried, and the roads are built in order of merit.",
-      "trap": "Cost and existing traffic are inputs to many planning methods, but the saturation system is built on utility units.",
-      "trick": "It saturates the area with the roads that serve the most people and goods.",
-      "mn": "Utility per road decides the order."
-    },
-    {
-      "ch": "AALL10",
-      "sub": "AALL1006",
-      "q": "A person may practise engineering in Nepal only after:",
-      "o": [
-        "Obtaining registration and a certificate from the Nepal Engineering Council",
-        "Graduating from any university recognised by the government of Nepal",
-        "Joining a professional society and paying its annual subscription",
-        "Completing five years of practice under a registered senior engineer"
-      ],
-      "a": 0,
-      "s": "The NEC Act makes registration a precondition of practice; a degree alone is not sufficient.",
-      "trap": "A degree is a *requirement for* registration, which makes it look sufficient on its own.",
-      "trick": "Qualification and license are two separate steps.",
-      "mn": "Degree, then registration, then practice."
+      "s": "Discharging into a large body of water destroys the whole velocity head in turbulence, so the exit loss is V²/2g.",
+      "trap": "0.5 V²/2g is the entry loss at a sharp-edged inlet — the same formula with half the coefficient.",
+      "trick": "All of it on the way out, half of it on the way in.",
+      "mn": "Exit 1.0, entry 0.5."
     },
     {
       "ch": "ACiE01",
-      "sub": "ACiE0103",
-      "q": "As per NBC, the standard size of a brick in Nepal is:",
+      "sub": "ACiE0101",
+      "q": "The rate of hydration of cement:",
       "o": [
-        "240 mm × 115 mm × 57 mm",
-        "230 mm × 110 mm × 55 mm",
-        "200 mm × 100 mm × 50 mm",
-        "250 mm × 120 mm × 60 mm"
+        "Increases as the curing temperature rises",
+        "Is highest at freezing point",
+        "Is unaffected by temperature",
+        "Falls as the curing temperature rises"
       ],
       "a": 0,
-      "s": "The Nepal Building Code gives 240 × 115 × 57 mm, which with a 10 mm joint makes a modular 250 × 125 × 67 mm.",
-      "trap": "230 × 110 × 55 mm is the Indian standard brick, and the two differ by only a few millimetres.",
-      "trick": "Add the 10 mm mortar joint and the Nepali brick comes to a round 250 mm.",
-      "mn": "Nepal 240, India 230."
+      "s": "Hydration is a chemical reaction and speeds up with temperature: warm curing gives rapid early strength, while cold curing delays the set.",
+      "trap": "The ultimate strength moves the other way — concrete cured warm gains early but finishes lower, which is the opposite trend to the rate.",
+      "trick": "Rate rises with heat; final strength does not.",
+      "mn": "Hot sets fast, cold sets slow."
     },
     {
-      "ch": "ACiE05",
-      "sub": "ACiE0502",
-      "q": "The relationship between the flexural strength and the characteristic compressive strength of concrete as per IS 456 is:",
+      "ch": "ACiE01",
+      "sub": "ACiE0106",
+      "q": "The value of a structure at the end of its useful life, without being dismantled, is called its:",
       "o": [
-        "fcr = 0.7√fck",
-        "fcr = 5000√fck",
-        "fcr = 0.35√fck",
-        "fcr = 0.7fck"
+        "Salvage value",
+        "Scrap value",
+        "Book value",
+        "Market value"
       ],
       "a": 0,
-      "s": "The modulus of rupture is taken as 0.7√fck in newtons per square millimetre, which is used in the deflection and cracking checks.",
-      "trap": "5000√fck is the modulus of elasticity — the same square root in the same code, but a stiffness rather than a strength.",
-      "trick": "0.7 for rupture, 5000 for elasticity.",
-      "mn": "Rupture 0.7, E 5000."
+      "s": "Salvage value is what a property is worth at the end of its useful life without being dismantled. Dismantled and sold as material, it becomes the scrap value.",
+      "trap": "Scrap value is the same idea for a demolished structure, and the two words are routinely interchanged.",
+      "trick": "Salvage still stands; scrap is broken up.",
+      "mn": "Salvage whole, scrap in pieces."
     },
     {
-      "ch": "ACiE08",
-      "sub": "ACiE0802",
-      "q": "The theoretical power in kilowatts available from a discharge Q in m³/s under a net head H in metres is:",
+      "ch": "ACiE06",
+      "sub": "ACiE0603",
+      "q": "The material used as the top filtering medium in a slow sand filter is:",
       "o": [
-        "9.81 QH",
-        "1000 QH",
-        "0.00981 QH",
-        "98.1 QH"
+        "Fine sand",
+        "Coarse gravel",
+        "Crushed granite",
+        "Activated carbon"
       ],
       "a": 0,
-      "s": "P = ρgQH = 1000 × 9.81 × Q × H watts, which is 9.81QH kilowatts before efficiency is applied.",
-      "trap": "1000QH forgets g; the other two options move the decimal point by a factor of ten in each direction.",
-      "trick": "Divide the watt expression by 1000 and ρ cancels against it, leaving g.",
-      "mn": "Power in kilowatts is 9.81 QH, before efficiency."
+      "s": "The top layer of a slow sand filter is fine sand of effective size about 0.2 to 0.3 mm, on which the schmutzdecke forms and does the biological work.",
+      "trap": "Gravel is present too, but underneath, as the support layer — the filtering medium is the sand above it.",
+      "trick": "Fine sand on top, gravel below.",
+      "mn": "The schmutzdecke grows on fine sand."
     },
     {
-      "ch": "ACiE07",
-      "sub": "ACiE0703",
-      "q": "According to Khosla’s theory, the exit gradient in the absence of a downstream cut-off is:",
+      "ch": "ACiE01",
+      "sub": "ACiE0101",
+      "q": "Which of the following conditions does not cause decay of timber?",
       "o": [
-        "Infinite",
-        "Zero",
-        "Unity",
-        "Equal to the critical gradient"
+        "Keeping the timber dry",
+        "Storing the timber in a damp place",
+        "Alternate wetting and drying",
+        "Poor ventilation in a wet place"
       ],
       "a": 0,
-      "s": "With no vertical cut-off the seepage path ends abruptly at the floor, and the mathematics returns an infinite exit gradient — which is why a downstream cut-off is always provided.",
-      "trap": "Zero is the intuitive answer for “nothing there”, but removing the cut-off makes the condition worse, not safer.",
-      "trick": "The cut-off is what makes the exit gradient finite.",
-      "mn": "No cut-off, infinite gradient."
+      "s": "Timber decay is fungal, and fungus needs moisture. Wood kept dry, below about 20% moisture content, does not decay.",
+      "trap": "The question asks which condition does not cause decay — three of the four options are classic decay conditions.",
+      "trick": "Dry timber is safe timber.",
+      "mn": "No moisture, no fungus."
     }
   ]
 }
