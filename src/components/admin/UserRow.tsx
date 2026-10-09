@@ -13,6 +13,7 @@ export interface AdminUser {
   role: 'student' | 'moderator' | 'admin';
   institute: string | null;
   isBanned: boolean;
+  isPremium: boolean;
   bannedReason: string | null;
   createdAt: string;
 }
@@ -22,17 +23,22 @@ export function UserRow({
   isSelf,
   setRole,
   setBanned,
+  setEntitlement,
 }: {
   user: AdminUser;
   isSelf: boolean;
   setRole: Action;
   setBanned: Action;
+  setEntitlement: Action;
 }) {
   const [roleState, roleAction, rolePending] = useActionState<AdminState, FormData>(setRole, {});
   const [banState, banAction, banPending] = useActionState<AdminState, FormData>(setBanned, {});
+  const [entState, entAction, entPending] = useActionState<AdminState, FormData>(setEntitlement, {});
 
-  const message = roleState.error ?? banState.error ?? roleState.notice ?? banState.notice;
-  const isError = Boolean(roleState.error ?? banState.error);
+  const message =
+    roleState.error ?? banState.error ?? entState.error ??
+    roleState.notice ?? banState.notice ?? entState.notice;
+  const isError = Boolean(roleState.error ?? banState.error ?? entState.error);
 
   return (
     <tr className="border-b border-soft last:border-0">
@@ -86,6 +92,11 @@ export function UserRow({
         ) : (
           <span className="text-xs text-muted">Active</span>
         )}
+        {user.isPremium && (
+          <span className="mt-1 block text-xs font-semibold" style={{ color: 'var(--positive)' }}>
+            Premium
+          </span>
+        )}
       </td>
 
       <td className="px-4 py-3 text-right">
@@ -118,6 +129,21 @@ export function UserRow({
             </button>
           </form>
         )}
+
+        {/*
+          Granting premium is kept separate from the role control on purpose.
+          A role is what someone IS on the site; an entitlement is what they
+          have been given access to, and conflating the two is how a student
+          ends up a moderator because somebody wanted to unlock a paper for
+          them. Inert while gating is off, which the Access tab explains.
+        */}
+        <form action={entAction} className="mt-1.5 inline-flex items-center gap-1.5">
+          <input type="hidden" name="userId" value={user.id} />
+          <input type="hidden" name="grant" value={user.isPremium ? 'false' : 'true'} />
+          <button type="submit" disabled={entPending} className="chip">
+            {entPending ? '…' : user.isPremium ? 'Remove premium' : 'Grant premium'}
+          </button>
+        </form>
       </td>
     </tr>
   );

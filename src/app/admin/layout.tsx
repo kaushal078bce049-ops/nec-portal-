@@ -15,6 +15,8 @@ const TABS = [
   { href: '/admin/users', label: 'Users' },
   { href: '/admin/moderation', label: 'Moderation' },
   { href: '/admin/content', label: 'Content' },
+  { href: '/admin/access', label: 'Access' },
+  { href: '/admin/settings', label: 'Settings' },
 ];
 
 export default async function AdminLayout({ children }: { children: React.ReactNode }) {

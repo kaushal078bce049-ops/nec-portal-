@@ -1,6 +1,7 @@
 import Link from 'next/link';
 
-import { setUserBanned, setUserRole } from '@/app/admin/actions';
+import { setEntitlement, setUserBanned, setUserRole } from '@/app/admin/actions';
+import { activeEntitlements } from '@/lib/access';
 import { UserRow, type AdminUser } from '@/components/admin/UserRow';
 import { getAdminClient, getSessionUser } from '@/lib/supabase/server';
 
@@ -35,6 +36,17 @@ export default async function AdminUsersPage({
 
   const { data: profiles, count } = await query;
 
+  // Which of the accounts on this page hold an unexpired premium entitlement.
+  // Fetched for the page rather than per row so the table costs one query.
+  const ids = (profiles ?? []).map((p) => p.id);
+  // The empty-list branch is typed explicitly: left to inference it widens to
+  // never[], and the union of that with the query result stops matching.
+  type EntitlementRow = { user_id: string; expires_at: string | null };
+  const { data: ents } = ids.length
+    ? await db.from('entitlements').select('user_id, expires_at').in('user_id', ids).eq('tier', 'premium')
+    : { data: [] as EntitlementRow[] };
+  const premium = activeEntitlements(ents as EntitlementRow[] | null);
+
   const users: AdminUser[] = (profiles ?? []).map((p) => ({
     id: p.id,
     email: p.email,
@@ -42,6 +54,7 @@ export default async function AdminUsersPage({
     role: p.role,
     institute: p.institute,
     isBanned: p.is_banned,
+    isPremium: premium.has(p.id),
     bannedReason: p.banned_reason,
     createdAt: p.created_at,
   }));
@@ -102,6 +115,7 @@ export default async function AdminUsersPage({
                     isSelf={u.id === me?.id}
                     setRole={setUserRole}
                     setBanned={setUserBanned}
+                    setEntitlement={setEntitlement}
                   />
                 ))
               )}

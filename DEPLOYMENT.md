@@ -203,14 +203,27 @@ works without it.
 
 ### D3. Run the schema
 
-**SQL Editor → New query.** Run the two migration files **in this order**,
+**SQL Editor → New query.** Run the migration files **in this order**,
 one at a time:
 
 1. Open `supabase/migrations/0001_init.sql`, copy the whole file, paste, **Run**.
 2. Open `supabase/migrations/0002_forum_triggers.sql`, copy the whole file,
    paste, **Run**.
+3. `0003_username.sql`, then `0004_avatars.sql`, then `0005_access_tiers.sql`.
 
 Each should report *Success. No rows returned.*
+
+> **0005 is additive and safe to run on a live database.** It creates three
+> tables — `app_settings`, `content_access` and `entitlements` — and changes
+> nothing that already exists. It leaves premium gating **switched off**, so
+> the portal carries on exactly as before: every paper, bank, theory page and
+> revision deck stays free to every signed-in account until somebody
+> deliberately turns the switch on from **Admin → Settings**.
+>
+> Until you run it, **Admin → Settings** and **Admin → Access** show a notice
+> saying which file to run instead of failing. Nothing else on the site is
+> affected: the access layer treats an unreadable policy as "everything is
+> free", which is what the portal does anyway.
 
 If the first one fails part-way, do not just re-run it — some objects will
 already exist. Fix the reported error, then in **Settings → General** reset

@@ -860,10 +860,10 @@
         "Shear",
         "Tension",
         "Compression",
-        "One-way shear"
+        "Torsion"
       ],
-      "answerIndex": 2,
-      "solution": "**Compression** — the option standing in for flexure.\n\nA slab is a flexural member. Its thickness has to provide a large enough **lever arm** and enough depth of concrete in the **compression zone** to develop the bending moment, since concrete carries the compression while the steel carries the tension. Of the four options only compression names a flexural action, so it is the intended answer.\n\n**Worth being precise about, because the question is loosely framed:** in real design the thickness of a slab is almost never governed by strength at all. It is governed by **deflection control**, applied through the span-to-effective-depth limits of IS 456 cl. 23.2.1:\n\n| Support condition | Basic span/depth |\n|---|---|\n| Cantilever | 7 |\n| Simply supported | 20 |\n| Continuous | 26 |\n\nmodified by the tension-steel percentage. Shear rarely governs a slab, and **punching (two-way) shear** governs only locally around a column in a flat slab.\n\nSo: choose compression here, but carry the real rule — **slab depth is fixed by deflection, then checked for flexure and shear.**",
+      "answerIndex": 0,
+      "solution": "**Shear.**\n\n> **A slab is not normally given shear reinforcement.** Stirrups cannot be fitted usefully into a thin member, so there is nothing to carry the diagonal tension except the concrete itself — and the only way to give the concrete enough capacity is to make the section deeper.\n\n> Flexure does not govern the minimum, because a slab that is too shallow in bending can simply be given more tension steel. Shear has no such escape, so it sets the floor on thickness.\n\n**In practice the depth is then checked against two further limits:** the span-to-depth ratio for deflection, and the cover needed for durability and fire.",
       "difficulty": "medium",
       "tags": [
         "RCC slab",
@@ -871,12 +871,14 @@
         "deflection"
       ],
       "verification": {
-        "status": "verified",
-        "checkedOn": "2026-08-24"
+        "status": "key-corrected",
+        "checkedOn": "2026-10-09",
+        "notes": "Re-keyed from Compression to Shear. Set 15 asks the same question and keys Shear, and the capsule states it directly. The distractor \"One-way shear\" was replaced with \"Torsion\" so that only one option names shear."
       },
       "examTip": {
-        "trick": "For a slab the depth is not usually set by bending strength at all — a thin slab has ample moment capacity. What governs is **stiffness (deflection)** and the compressive block depth at the top face.",
-        "mnemonic": "**Slabs are governed by DEFLECTION, not by moment** — hence the span/depth rules (IS 456: 20 simply supported, 26 continuous, 7 cantilever). Slabs also rarely need shear reinforcement, which is why keeping them thick enough matters."
+        "trick": "Ask what the member **cannot** be rescued with. More steel fixes a flexure shortfall; nothing fixes a shear shortfall in a slab except depth.",
+        "trap": "**Flexure is the reflex answer** because a slab is obviously a bending member. But bending capacity can be bought with reinforcement, and shear capacity cannot.",
+        "mnemonic": "**No stirrups in a slab, so the depth carries the shear.**"
       }
     },
     {

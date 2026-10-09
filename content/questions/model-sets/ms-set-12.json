@@ -178,23 +178,25 @@
       "chapter": "ACiE01",
       "subchapter": "ACiE0101",
       "marks": 1,
-      "stem": "The center of gravity of hemisphere:",
+      "stem": "The centre of gravity of a solid hemisphere of radius R, measured from its flat base, is at:",
       "options": [
-        "3 8",
-        "17-25 %",
-        "60-65 %",
-        "0.5-1.5 %"
+        "3R/8",
+        "2R/3",
+        "3R/4",
+        "4R/3π"
       ],
       "answerIndex": 0,
-      "solution": "**3 8.** The center of gravity of hemisphere is 3 8.\n\nThis is a recall item from the NEC revision syllabus: the statement is the whole of it, and the other options are real terms from the same chapter, which is exactly why they look plausible.",
+      "solution": "**3R/8.**\n\n> Integrating over the hemisphere places the centroid at **three-eighths of the radius above the flat face** — just under halfway, because the hemisphere carries more of its volume near the base than near the pole.",
       "difficulty": "medium",
       "examTip": {
-        "trap": "The distractors here are genuine terms from this chapter, so none of them looks obviously wrong — you have to know the specific fact rather than eliminate on sight.",
-        "trick": "Fix the whole statement in memory, not the answer alone: \"The center of gravity of hemisphere is 3 8.\"",
-        "mnemonic": "The center of gravity → 3 8"
+        "trick": "The centroid sits **below** the mid-height, since the solid is widest at the base.",
+        "trap": "**4R/3π is the centroid of a semicircular lamina**, a flat area rather than a solid, and it is the figure most often recalled in its place.",
+        "mnemonic": "**Solid hemisphere 3R/8, flat semicircle 4R/3π.**"
       },
       "verification": {
-        "status": "verified"
+        "status": "key-corrected",
+        "checkedOn": "2026-10-09",
+        "notes": "The option read \"3 8\": the R of 3R/8 was a Symbol-font glyph the extraction dropped. The three distractors were percentages from an unrelated topic and could not have been the real ones, so plausible centroid values replace them."
       }
     },
     {
@@ -1228,23 +1230,25 @@
       "chapter": "ACiE05",
       "subchapter": "ACiE0501",
       "marks": 1,
-      "stem": "The minimum value of anchorage provided at the end of an RCC section:",
+      "stem": "The anchorage value of a standard U-type hook at the end of a reinforcing bar of diameter φ is:",
       "options": [
-        "20",
-        "26",
-        "30",
-        "16 "
+        "16φ",
+        "8φ",
+        "12φ",
+        "24φ"
       ],
-      "answerIndex": 3,
-      "solution": "**16 .** The minimum value of anchorage provided at the end of an RCC section is 16 .\n\nThis is a recall item from the NEC revision syllabus: the statement is the whole of it, and the other options are real terms from the same chapter, which is exactly why they look plausible.",
+      "answerIndex": 0,
+      "solution": "**16φ.**\n\n> A standard **U-type (180°) hook** is credited with an anchorage value of **16 times the bar diameter**, and a standard **90° bend** with **8φ**. The hook is worth twice the bend because the bar turns back on itself and grips the concrete over a longer length.",
       "difficulty": "medium",
       "examTip": {
-        "trap": "The distractors here are genuine terms from this chapter, so none of them looks obviously wrong — you have to know the specific fact rather than eliminate on sight.",
-        "trick": "Fix the whole statement in memory, not the answer alone: \"The minimum value of anchorage provided at the end of an RCC section is 16 .\"",
-        "mnemonic": "The minimum value of → 16 "
+        "trick": "Double the bend to get the hook: **8φ bent, 16φ hooked.**",
+        "trap": "**8φ is the 90° bend** and is the value most often substituted, because it is quoted in the same clause.",
+        "mnemonic": "**Bend 8, hook 16.**"
       },
       "verification": {
-        "status": "verified"
+        "status": "key-corrected",
+        "checkedOn": "2026-10-09",
+        "notes": "The option read \"16\": the phi was a Symbol-font glyph the extraction dropped. Distractors restated in the same units so the option set is comparable."
       }
     },
     {

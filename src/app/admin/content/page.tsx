@@ -51,11 +51,13 @@ export default function AdminContentPage() {
     unverified: chapters.reduce((n, c) => n + c.unverified, 0),
   };
 
-  // The publishing targets for the portal. All content is free, so these are
-  // simply the number of sets the project intends to publish.
-  const targets = {
-    pastPapers: 15,
-    modelSets: 10,
+  // What is published, not what was once aimed at. The original targets of 15
+  // past papers and 10 model sets were both passed some time ago, and a
+  // dashboard reporting "20 / 15" reads as a fault rather than as an
+  // achievement.
+  const published = {
+    pastPapers: pastPapers.length,
+    modelSets: modelSets.length,
   };
 
   return (
@@ -70,8 +72,8 @@ export default function AdminContentPage() {
         {[
           { label: 'Theory pages', value: `${totals.theory} / ${totals.subchapters}` },
           { label: 'Practice questions', value: totals.practice },
-          { label: 'Past papers', value: `${pastPapers.length} / ${targets.pastPapers}` },
-          { label: 'Model sets', value: `${modelSets.length} / ${targets.modelSets}` },
+          { label: 'Past papers', value: published.pastPapers },
+          { label: 'Model sets', value: published.modelSets },
           { label: 'Revision cards', value: totals.revision },
           { label: 'Source corrections', value: totals.corrected },
           {
