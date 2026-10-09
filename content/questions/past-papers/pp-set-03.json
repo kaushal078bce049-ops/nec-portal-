@@ -32,7 +32,8 @@
       },
       "examTip": {
         "trick": "Waterproof tiles solve a **water exclusion** problem, not a structural or aesthetic one. Their purpose is to keep water out of the layers below.",
-        "mnemonic": "**Waterproofing works only if it is CONTINUOUS** — the tile itself is impervious, but the joints and the upturns at the edges are where water actually gets in. Detail the perimeter, or the tiles are decoration."
+        "mnemonic": "**Waterproofing works only if it is CONTINUOUS** — the tile itself is impervious, but the joints and the upturns at the edges are where water actually gets in. Detail the perimeter, or the tiles are decoration.",
+        "trap": "**Smooth surface and sound insulation are genuine properties of tiles.** The question asks what a WATERPROOF tile is for, and the clue is in its name."
       }
     },
     {
@@ -62,7 +63,8 @@
       },
       "examTip": {
         "trick": "Column sections need a **large radius of gyration about BOTH axes**, because a column can buckle either way. A deep narrow I-beam is very weak about its minor axis.",
-        "mnemonic": "**Beams are deep and narrow (bending about ONE axis); columns are square-ish (buckling about BOTH).** That is why beam sections and column sections look so different — and why a section chosen for its beam properties makes a poor column."
+        "mnemonic": "**Beams are deep and narrow (bending about ONE axis); columns are square-ish (buckling about BOTH).** That is why beam sections and column sections look so different — and why a section chosen for its beam properties makes a poor column.",
+        "trap": "**ISMB, ISLB and ISWB are all beam sections**, and a beam is the section most often met first. A column section is wider relative to its depth, which is what resists buckling both ways."
       }
     },
     {
@@ -92,7 +94,8 @@
       },
       "examTip": {
         "trick": "Condensation **above** freezing gives **dew**; condensation **below** freezing gives **frost** — water vapour goes directly to ice.",
-        "mnemonic": "**Dew above zero, frost below.** In pavement and foundation engineering the concern is **frost heave**, where capillary water is drawn up to a growing ice lens. **Silt is the most frost-susceptible soil** — enough capillary rise AND enough permeability to feed the lens."
+        "mnemonic": "**Dew above zero, frost below.** In pavement and foundation engineering the concern is **frost heave**, where capillary water is drawn up to a growing ice lens. **Silt is the most frost-susceptible soil** — enough capillary rise AND enough permeability to feed the lens.",
+        "trap": "**Mist, haze and fog are all suspended water in the air above freezing.** Only frost is condensation that has gone straight to ice on a surface."
       }
     },
     {
@@ -122,7 +125,8 @@
       },
       "examTip": {
         "trick": "Line conventions carry meaning: **continuous thick** for visible outlines, **dashed** for hidden edges, **thin chain (long-short)** for centre lines and axes, **thick chain** for cutting planes.",
-        "mnemonic": "**Chain line = centre line.** A centre line should **cross at the centre with the long dashes**, not the gaps — a small convention that a marker will notice."
+        "mnemonic": "**Chain line = centre line.** A centre line should **cross at the centre with the long dashes**, not the gaps — a small convention that a marker will notice.",
+        "trap": "**A continuous thin line is the DIMENSION line** and a thick continuous one is a visible edge. The chain line, long dash short dash, is reserved for axes and centres."
       }
     },
     {
@@ -152,7 +156,8 @@
       },
       "examTip": {
         "trick": "**Rutting** is a **deformation** failure: permanent longitudinal depressions in the wheel paths, from accumulated plastic strain in the layers or subgrade.",
-        "mnemonic": "**Rutting = too soft or under-compacted. Cracking = too brittle (fatigue or ageing).** The two failure families need opposite remedies, so diagnosing which one you have is the first step in any pavement investigation."
+        "mnemonic": "**Rutting = too soft or under-compacted. Cracking = too brittle (fatigue or ageing).** The two failure families need opposite remedies, so diagnosing which one you have is the first step in any pavement investigation.",
+        "trap": "**Shear failure and longitudinal cracking are also wheel-path distresses**, which makes them tempting. Rutting is the one that is a depression rather than a crack."
       }
     },
     {
@@ -182,7 +187,8 @@
       },
       "examTip": {
         "trick": "**Webster's optimum cycle: C₀ = (1.5L + 5)/(1 − Y)**, where L is the total lost time and Y the sum of the critical flow ratios. Substituting L = 10 and Y = 0.6: (15 + 5)/0.4 = **50 s** ✓",
-        "mnemonic": "**As Y approaches 1 the cycle time goes to infinity** — the intersection is saturated and no signal setting can clear it. That is the mathematical statement of a junction that has run out of capacity, and the answer then is geometry, not timing."
+        "mnemonic": "**As Y approaches 1 the cycle time goes to infinity** — the intersection is saturated and no signal setting can clear it. That is the mathematical statement of a junction that has run out of capacity, and the answer then is geometry, not timing.",
+        "trap": "**Webster's formula is (1.5L + 5)/(1 − Y).** Forgetting the 5, or dividing by Y instead of (1 − Y), lands on one of the other options."
       }
     },
     {
@@ -212,7 +218,8 @@
       },
       "examTip": {
         "trick": "Unified/IS symbols are read **letter by letter**: first letter the **major** fraction (**S** sand, **G** gravel, **M** silt, **C** clay, **O** organic), second the **qualifier** (**W** well graded, **P** poorly graded, **M** silty fines, **C** clayey/plastic fines).",
-        "mnemonic": "**SC = Sand with Clayey (plastic) fines; SM = Sand with silty fines.** For fine soils the second letter is the plasticity: **L** low (LL < 35), **I** intermediate (35–50), **H** high (> 50). So **CH** is a fat clay and **ML** a low-plasticity silt."
+        "mnemonic": "**SC = Sand with Clayey (plastic) fines; SM = Sand with silty fines.** For fine soils the second letter is the plasticity: **L** low (LL < 35), **I** intermediate (35–50), **H** high (> 50). So **CH** is a fat clay and **ML** a low-plasticity silt.",
+        "trap": "**The first letter gives the coarse fraction and the second the fines.** S is sand and C is clay, so SC is sand with clayey — that is, plastic — fines."
       }
     },
     {
@@ -242,7 +249,8 @@
       },
       "examTip": {
         "trick": "**A_r = (D_o² − D_i²)/D_i² × 100** — the ratio of the soil the sampler wall **displaces** to the soil it **collects**.",
-        "mnemonic": "**Under 10% for undisturbed sampling.** A thin-walled Shelby tube achieves it; a **split spoon is around 100%**, which is exactly why an SPT sample is a **disturbed** sample and can never be used for a strength or consolidation test."
+        "mnemonic": "**Under 10% for undisturbed sampling.** A thin-walled Shelby tube achieves it; a **split spoon is around 100%**, which is exactly why an SPT sample is a **disturbed** sample and can never be used for a strength or consolidation test.",
+        "trap": "**Two options divide by the wrong diameter and two reverse the subtraction.** The ratio measures how much soil the sampler displaces, so the difference must be positive and divided by the inner area."
       }
     },
     {
@@ -303,7 +311,8 @@
       },
       "examTip": {
         "trick": "Read what the symbol represents in the mobilised-strength context — the shear stress actually **applied**, as distinct from the shear **strength** available.",
-        "mnemonic": "**Factor of safety = strength AVAILABLE ÷ stress APPLIED.** Keeping those two apart is the whole of stability analysis: the soil's strength does not change with the loading, but the demand on it does."
+        "mnemonic": "**Factor of safety = strength AVAILABLE ÷ stress APPLIED.** Keeping those two apart is the whole of stability analysis: the soil's strength does not change with the loading, but the demand on it does.",
+        "trap": "**'Shear strength of soil' is the AVAILABLE value**, not the mobilised one, and the two are routinely swapped. C_m is what the soil is actually being asked to supply."
       }
     },
     {
@@ -333,7 +342,8 @@
       },
       "examTip": {
         "trick": "The three states are decided entirely by **movement**: wall moves **AWAY** from the soil → **active** (soil expands, pressure falls to a minimum); wall moves **INTO** the soil → **passive** (maximum); **no movement** → **at rest**.",
-        "mnemonic": "**Active is the MINIMUM pressure and needs only 0.1–0.4% of H to mobilise; passive is the MAXIMUM and needs 2–5% of H.** That asymmetry is why passive resistance in front of a wall is usually ignored — it arrives too late to help."
+        "mnemonic": "**Active is the MINIMUM pressure and needs only 0.1–0.4% of H to mobilise; passive is the MAXIMUM and needs 2–5% of H.** That asymmetry is why passive resistance in front of a wall is usually ignored — it arrives too late to help.",
+        "trap": "**Option D describes PASSIVE pressure** — the wall pushing into the soil — and the first two describe the at-rest case. Active pressure needs the wall to move away."
       }
     },
     {
@@ -455,7 +465,8 @@
       },
       "examTip": {
         "trick": "Soil water by availability: **gravitational** water drains away and is unavailable; **hygroscopic** water is held too tightly for roots; **capillary** water, held between field capacity and wilting point, is what plants can actually use.",
-        "mnemonic": "**Available water = field capacity − permanent wilting point**, and that difference is what irrigation scheduling is built on. Sandy soils hold little of it; loams hold the most."
+        "mnemonic": "**Available water = field capacity − permanent wilting point**, and that difference is what irrigation scheduling is built on. Sandy soils hold little of it; loams hold the most.",
+        "trap": "**Gravity water drains away before the roots can use it** and hygroscopic water is held too tightly to be taken. Only capillary water is both present and available."
       }
     },
     {
@@ -485,7 +496,8 @@
       },
       "examTip": {
         "trick": "**EGL = p/γ + z + V²/2g** and **HGL = p/γ + z**. Subtract and the difference is the **velocity head**.",
-        "mnemonic": "**EGL always falls in the direction of flow (friction); HGL may RISE where the pipe expands** and the velocity head converts back to pressure. And **HGL below the pipe means NEGATIVE pressure** — which risks air ingress and, in a water main, **contamination being drawn in**."
+        "mnemonic": "**EGL always falls in the direction of flow (friction); HGL may RISE where the pipe expands** and the velocity head converts back to pressure. And **HGL below the pipe means NEGATIVE pressure** — which risks air ingress and, in a water main, **contamination being drawn in**.",
+        "trap": "**The HGL already contains the pressure head and the datum head**, so what the EGL adds on top can only be the velocity head. Options A and B are both inside the HGL."
       }
     },
     {
@@ -515,7 +527,8 @@
       },
       "examTip": {
         "trick": "Compare the two filters: a **slow sand filter** uses **finer sand in a thicker bed** and works largely by the biological **schmutzdecke** at the surface; a **rapid sand filter** uses coarser sand and works by physical straining and adsorption.",
-        "mnemonic": "**Slow sand: 90–110 cm of fine sand, rate 100–200 l/m²/h, cleaned by SCRAPING the top layer. Rapid: 60–75 cm of coarser sand, rate 3000–6000 l/m²/h, cleaned by BACKWASHING.** Slow filters need no coagulation and remove bacteria well; rapid filters need coagulation first."
+        "mnemonic": "**Slow sand: 90–110 cm of fine sand, rate 100–200 l/m²/h, cleaned by SCRAPING the top layer. Rapid: 60–75 cm of coarser sand, rate 3000–6000 l/m²/h, cleaned by BACKWASHING.** Slow filters need no coagulation and remove bacteria well; rapid filters need coagulation first.",
+        "trap": "**The options overlap and shade into each other**, so the figure has to be recalled rather than bracketed. A slow sand bed is about a metre of fine sand."
       }
     },
     {
@@ -545,7 +558,8 @@
       },
       "examTip": {
         "trick": "Trachoma is an **eye infection spread by contact and flies**, strongly associated with a lack of water for **washing** — so the remedy is water **quantity and availability**, not only its quality.",
-        "mnemonic": "**Water-washed diseases (trachoma, scabies, skin and eye infections) are prevented by having ENOUGH water; water-borne diseases (cholera, typhoid, hepatitis A) by having CLEAN water.** Two different problems with two different engineering answers."
+        "mnemonic": "**Water-washed diseases (trachoma, scabies, skin and eye infections) are prevented by having ENOUGH water; water-borne diseases (cholera, typhoid, hepatitis A) by having CLEAN water.** Two different problems with two different engineering answers.",
+        "trap": "**Chlorination deals with water-BORNE disease** and is offered as the reflex answer. Trachoma is water-washed: it is the cleanliness of the water, and the washing it allows, that matters."
       }
     },
     {
@@ -575,7 +589,8 @@
       },
       "examTip": {
         "trick": "Grout is a **flowable** mixture designed to fill voids and cracks. Neat grout is cement and water; sanded grout adds fine sand for volume and shrinkage control. No coarse aggregate — it would block the void.",
-        "mnemonic": "**Grout FLOWS into voids; mortar BEDS units; concrete CARRIES load.** The distinguishing feature is the maximum particle size relative to the space being filled."
+        "mnemonic": "**Grout FLOWS into voids; mortar BEDS units; concrete CARRIES load.** The distinguishing feature is the maximum particle size relative to the space being filled.",
+        "trap": "**Water and cement alone is a cement SLURRY or neat grout**, which is offered first. Adding sand is what makes it a grout for filling joints and cavities."
       }
     },
     {
@@ -635,7 +650,8 @@
       },
       "examTip": {
         "trick": "The two design philosophies use different language: **working stress** uses **permissible stresses** (a factor of safety applied to the material strength); **limit state** uses **design strengths** (characteristic strength divided by a partial safety factor) and factored loads.",
-        "mnemonic": "**Working stress: permissible = strength ÷ FoS, and the structure is checked at SERVICE load. Limit state: design = characteristic ÷ γ_m, and the structure is checked at FACTORED load.** Limit state is the current method; working stress survives for water-retaining structures and for checking serviceability."
+        "mnemonic": "**Working stress: permissible = strength ÷ FoS, and the structure is checked at SERVICE load. Limit state: design = characteristic ÷ γ_m, and the structure is checked at FACTORED load.** Limit state is the current method; working stress survives for water-retaining structures and for checking serviceability.",
+        "trap": "**Yield and ultimate stress are both real material properties** and both appear in design. The permissible stress is the yield value divided by the factor of safety."
       }
     },
     {
@@ -697,7 +713,8 @@
       },
       "examTip": {
         "trick": "The **soundness test** subjects aggregate to repeated cycles of immersion in sodium or magnesium sulphate solution and drying, simulating the disruptive effect of **freeze–thaw and salt crystallisation**.",
-        "mnemonic": "**Soundness = resistance to WEATHERING. Los Angeles abrasion = resistance to WEAR. Impact value = resistance to SHOCK. Crushing value = resistance to gradual LOAD.** Four tests, four different kinds of durability."
+        "mnemonic": "**Soundness = resistance to WEATHERING. Los Angeles abrasion = resistance to WEAR. Impact value = resistance to SHOCK. Crushing value = resistance to gradual LOAD.** Four tests, four different kinds of durability.",
+        "trap": "**Impact and crushing both measure STRENGTH under load.** Soundness measures what repeated wetting, drying and freezing do, which is weathering rather than loading."
       }
     },
     {
@@ -727,7 +744,8 @@
       },
       "examTip": {
         "trick": "Cement is about **60–65% CaO**, and only limestone can supply that much calcium. Clay is the **secondary** material, supplying silica and alumina.",
-        "mnemonic": "**Roughly 3 parts limestone to 1 part clay.** The kiln then produces the four compounds: **C₃S** (early strength), **C₂S** (late strength), **C₃A** (flash set — restrained by gypsum), **C₄AF** (colour only)."
+        "mnemonic": "**Roughly 3 parts limestone to 1 part clay.** The kiln then produces the four compounds: **C₃S** (early strength), **C₂S** (late strength), **C₃A** (flash set — restrained by gypsum), **C₄AF** (colour only).",
+        "trap": "**Coal is used in the kiln but is a FUEL, not a raw material**, which is the distinction the question turns on. Limestone supplies the lime that makes up most of the clinker."
       }
     },
     {
@@ -757,7 +775,8 @@
       },
       "examTip": {
         "trick": "Nepal's building code divides the country into wind zones based on the basic wind speed, and the number is small because the topography rather than the zone dominates local wind at most sites.",
-        "mnemonic": "**Basic wind speed is then modified by k₁ (risk/life of structure), k₂ (terrain, height and structure size) and k₃ (topography).** On a Nepali ridge or escarpment the **topography factor k₃ can be decisive** — a hilltop site sees far higher wind than the zone map alone suggests."
+        "mnemonic": "**Basic wind speed is then modified by k₁ (risk/life of structure), k₂ (terrain, height and structure size) and k₃ (topography).** On a Nepali ridge or escarpment the **topography factor k₃ can be decisive** — a hilltop site sees far higher wind than the zone map alone suggests.",
+        "trap": "**Nepal has more zones for SEISMIC purposes than for wind**, and the seismic count is the one more often recalled. The wind map divides the country in two."
       }
     },
     {
@@ -787,7 +806,8 @@
       },
       "examTip": {
         "trick": "Two families, distinguished by what is treated as unknown: **FORCE (flexibility) methods** solve for redundant **forces**; **DISPLACEMENT (stiffness) methods** solve for unknown **joint displacements**.",
-        "mnemonic": "**Force methods: consistent deformation, column analogy, three-moment. Displacement methods: slope-deflection, moment distribution, MATRIX STIFFNESS.** Every commercial analysis package is a stiffness solver — because the method is **systematic and programmable**, with no case-by-case choice of redundants."
+        "mnemonic": "**Force methods: consistent deformation, column analogy, three-moment. Displacement methods: slope-deflection, moment distribution, MATRIX STIFFNESS.** Every commercial analysis package is a stiffness solver — because the method is **systematic and programmable**, with no case-by-case choice of redundants.",
+        "trap": "**Flexibility and force method are the SAME alternative method under two names**, which is a clue that neither is the answer. Stiffness works in displacements."
       }
     },
     {
@@ -817,7 +837,8 @@
       },
       "examTip": {
         "trick": "**bd³/12 about the centroid; bd³/3 about the base** — and they differ by exactly the parallel-axis term bd(d/2)² = bd³/4.",
-        "mnemonic": "**Rectangle: 12 at the centre, 3 at the base. Triangle: 36 at the centroid, 12 at the base, 4 at the vertex.** Note the **cube on the depth** — doubling a beam's depth multiplies its stiffness by eight."
+        "mnemonic": "**Rectangle: 12 at the centre, 3 at the base. Triangle: 36 at the centroid, 12 at the base, 4 at the vertex.** Note the **cube on the depth** — doubling a beam's depth multiplies its stiffness by eight.",
+        "trap": "**db³/12 is the moment about the OTHER centroidal axis**, and bd³/3 is about the base. Only the depth parallel to the bending is cubed."
       }
     },
     {
@@ -847,7 +868,8 @@
       },
       "examTip": {
         "trick": "Distinguish the points on the stress–strain curve: **proportional limit** (Hooke's law ends), **elastic limit** (permanent set begins), **yield point**, **ultimate**, **fracture**.",
-        "mnemonic": "**Beyond the elastic limit the strain no longer fully recovers — that is a PERMANENT SET.** For high-strength steel with no defined yield, the equivalent is the **0.2% proof stress**: the stress at which a line of slope E, offset by 0.2% strain, meets the curve."
+        "mnemonic": "**Beyond the elastic limit the strain no longer fully recovers — that is a PERMANENT SET.** For high-strength steel with no defined yield, the equivalent is the **0.2% proof stress**: the stress at which a line of slope E, offset by 0.2% strain, meets the curve.",
+        "trap": "**Proof stress and proof load differ only by an area**, and both are offered. The question asks for a load, which settles it."
       }
     },
     {
@@ -877,7 +899,8 @@
       },
       "examTip": {
         "trick": "The influence line for **moment at a section** of a simply supported span is **triangular**, peaking at **ab/L** under the section. The influence line for **shear** is two parallel lines with a **unit step**.",
-        "mnemonic": "**Moment ILD triangular; shear ILD a step.** Do not confuse the moment ILD with the bending moment diagram — they happen to share a triangular shape here, which is exactly why the confusion persists, but they answer different questions."
+        "mnemonic": "**Moment ILD triangular; shear ILD a step.** Do not confuse the moment ILD with the bending moment diagram — they happen to share a triangular shape here, which is exactly why the confusion persists, but they answer different questions.",
+        "trap": "**The influence line for SHEAR is made of straight lines with a step**, which tempts option A. For bending moment the two straight segments meet in a peak under the section."
       }
     },
     {
@@ -906,7 +929,8 @@
       },
       "examTip": {
         "trick": "Learn the four cantilever standards: **end load W → WL³/3EI; UDL w → wL⁴/8EI; end couple M → ML²/2EI**.",
-        "mnemonic": "**Cantilever end load WL³/3EI against simply supported central load WL³/48EI — SIXTEEN times more.** A cantilever is structurally expensive, which is why its span/depth limit (7) is a third of a simply supported beam's (20), and why **deflection almost always governs**."
+        "mnemonic": "**Cantilever end load WL³/3EI against simply supported central load WL³/48EI — SIXTEEN times more.** A cantilever is structurally expensive, which is why its span/depth limit (7) is a third of a simply supported beam's (20), and why **deflection almost always governs**.",
+        "trap": "**WL³/3EI is the cantilever with a point load; WL⁴/8EI is the same cantilever under UDL.** The distractors change only the denominator, so the coefficient has to be remembered exactly."
       }
     },
     {
@@ -935,7 +959,8 @@
       },
       "examTip": {
         "trick": "A couple applied at the free end of a cantilever produces a **CONSTANT bending moment M along the entire length** — there is no other load to vary it.",
-        "mnemonic": "**A couple gives constant moment and ZERO shear.** That is the general rule: an applied couple **steps the BMD** and leaves the SFD untouched, the exact reverse of a point load. It is a standard examination discriminator."
+        "mnemonic": "**A couple gives constant moment and ZERO shear.** That is the general rule: an applied couple **steps the BMD** and leaves the SFD untouched, the exact reverse of a point load. It is a standard examination discriminator.",
+        "trap": "**A moment applied to a cantilever is carried UNCHANGED to the support**, which surprises a candidate expecting amplification by the length. There is no lever arm for it to act through."
       }
     },
     {
@@ -997,7 +1022,8 @@
       },
       "examTip": {
         "trick": "Sediment moves in two modes: **BED load** rolls, slides and saltates along the bed; **SUSPENDED load** is carried within the flow by turbulence.",
-        "mnemonic": "**Bed load rolls; suspended load floats along; wash load is the very fine fraction that never settles.** Bed load is what **fills reservoirs and abrades turbines**; suspended load is what makes the water brown. Total load = bed + suspended."
+        "mnemonic": "**Bed load rolls; suspended load floats along; wash load is the very fine fraction that never settles.** Bed load is what **fills reservoirs and abrades turbines**; suspended load is what makes the water brown. Total load = bed + suspended.",
+        "trap": "**'Contact load' sounds plausible and is offered last**, but it is not the standard term. Material in contact with the bed, rolling and bouncing, is the bed load."
       }
     },
     {
@@ -1058,7 +1084,8 @@
       },
       "examTip": {
         "trick": "The surge tank gives the decelerating water column a **free surface** to rise into, turning a destructive pressure wave into a slow rise and fall of level.",
-        "mnemonic": "**It protects only what is UPSTREAM of it** — the long low-pressure headrace tunnel. The short penstock **below** the tank still takes the full water hammer and is built strong enough for it. Place the tank as close to the turbine as the topography allows."
+        "mnemonic": "**It protects only what is UPSTREAM of it** — the long low-pressure headrace tunnel. The short penstock **below** the tank still takes the full water hammer and is built strong enough for it. Place the tank as close to the turbine as the topography allows.",
+        "trap": "**Valves and gates CAUSE the water hammer** by closing, which makes option A a neat inversion. The surge tank is what absorbs the wave they create."
       }
     },
     {
@@ -1089,7 +1116,8 @@
       },
       "examTip": {
         "trick": "Integrating the velocity **√(2gh)** over the depth of the nappe gives **h^(3/2)** — velocity varies as √h and the flow area as h.",
-        "mnemonic": "**All weirs of constant width give H^(3/2); a V-notch gives H^(5/2)** because its width grows with depth too. That higher exponent is exactly why a **V-notch suits SMALL flows** — a small discharge still produces a readable head."
+        "mnemonic": "**All weirs of constant width give H^(3/2); a V-notch gives H^(5/2)** because its width grows with depth too. That higher exponent is exactly why a **V-notch suits SMALL flows** — a small discharge still produces a readable head.",
+        "trap": "**√H is the velocity relation**, which is why it is offered — discharge adds the area of flow, which itself grows with H. The two together give the three-halves power."
       }
     },
     {
@@ -1118,7 +1146,8 @@
       },
       "examTip": {
         "trick": "**GM = BM − BG** with **BM = I/V**, so **GM = I/V − BG** ✓. I is the second moment of the **waterline plane** about the axis of tilt.",
-        "mnemonic": "**I ∝ beam³**, which is why a wide raft is very stable and a log rolls. Design tension: a **large GM is stable but rolls harshly**; a small positive GM is comfortable but leaves little margin. GM is measured in practice by the **inclining experiment**."
+        "mnemonic": "**I ∝ beam³**, which is why a wide raft is very stable and a log rolls. Design tension: a **large GM is stable but rolls harshly**; a small positive GM is comfortable but leaves little margin. GM is measured in practice by the **inclining experiment**.",
+        "trap": "**Three options are the same equation rearranged**, and only one of the rearrangements is done correctly. Check by setting BG to zero: GM must then equal I/V."
       }
     },
     {
@@ -1148,7 +1177,8 @@
       },
       "examTip": {
         "trick": "A septic tank must hold sewage long enough for **solids to settle and anaerobic digestion to begin** — a day is the conventional design figure for domestic use.",
-        "mnemonic": "**Detention 24 hours; sludge removed every 1–2 years.** The **effluent is NOT treated** — it still carries pathogens and BOD, which is why it must go to a **soak pit or drain field**, never to a watercourse. That second stage is the part most often omitted or undersized."
+        "mnemonic": "**Detention 24 hours; sludge removed every 1–2 years.** The **effluent is NOT treated** — it still carries pathogens and BOD, which is why it must go to a **soak pit or drain field**, never to a watercourse. That second stage is the part most often omitted or undersized.",
+        "trap": "**12 hours is a typical SEDIMENTATION tank detention**, and it is offered. A septic tank must also digest, which needs a full day."
       }
     },
     {
@@ -1178,7 +1208,8 @@
       },
       "examTip": {
         "trick": "A **thin steel pipe** is excellent in **hoop tension** (internal pressure) but has almost no resistance to **buckling under external pressure** — the shell simply collapses inward.",
-        "mnemonic": "**Internal pressure puts the wall in TENSION (strong); external pressure puts it in COMPRESSION and it BUCKLES (weak).** Which is exactly why a main being drained needs a **large-orifice air valve** to admit air — otherwise the vacuum collapses the pipe. It is a real maintenance failure mode."
+        "mnemonic": "**Internal pressure puts the wall in TENSION (strong); external pressure puts it in COMPRESSION and it BUCKLES (weak).** Which is exactly why a main being drained needs a **large-orifice air valve** to admit air — otherwise the vacuum collapses the pipe. It is a real maintenance failure mode.",
+        "trap": "**Cast iron and concrete are the brittle ones, strong in compression from outside.** Steel is thin-walled and strong in tension, so it buckles under external pressure."
       }
     },
     {
@@ -1239,7 +1270,8 @@
       },
       "examTip": {
         "trick": "The colour unit is defined against a **platinum-cobalt standard** — 1 mg of platinum per litre produces 1 True Colour Unit (also called 1 Hazen unit).",
-        "mnemonic": "**Colour ≤ 5 TCU and turbidity ≤ 5 NTU (ideally 1) for drinking water.** They measure different things: **colour is DISSOLVED matter, turbidity is SUSPENDED matter** — which is why the sample is filtered before a true colour reading."
+        "mnemonic": "**Colour ≤ 5 TCU and turbidity ≤ 5 NTU (ideally 1) for drinking water.** They measure different things: **colour is DISSOLVED matter, turbidity is SUSPENDED matter** — which is why the sample is filtered before a true colour reading.",
+        "trap": "**Each option strips one qualifier from the definition.** A colour unit is meaningless without both the mass of platinum cobalt and the volume of water it is dissolved in."
       }
     },
     {
@@ -1269,7 +1301,8 @@
       },
       "examTip": {
         "trick": "Spot welding fuses **overlapping** sheets at discrete points by passing current through electrodes clamped either side — so the plates must be **lapped**, one on top of the other.",
-        "mnemonic": "**Spot and seam welding need a LAP; butt welding needs plates edge to edge.** Spot welding suits thin sheet and is a production process; structural steelwork uses fillet and butt welds instead."
+        "mnemonic": "**Spot and seam welding need a LAP; butt welding needs plates edge to edge.** Spot welding suits thin sheet and is a production process; structural steelwork uses fillet and butt welds instead.",
+        "trap": "**'Butting against the other' describes a BUTT weld** and 'at right angles' a fillet. Spot welding joins overlapping plates through their thickness."
       }
     },
     {
@@ -1330,7 +1363,8 @@
       },
       "examTip": {
         "trick": "Extra widening on a horizontal curve has **two components**: **mechanical** (the rear wheels track inside the front wheels, so the vehicle occupies more width) and **psychological** (drivers keep further from the edge on a curve).",
-        "mnemonic": "**W_e = nl²/2R + V/(9.5√R)** — the first term mechanical, the second psychological. Both grow as the radius falls, which is why tight curves on hill roads need substantial widening."
+        "mnemonic": "**W_e = nl²/2R + V/(9.5√R)** — the first term mechanical, the second psychological. Both grow as the radius falls, which is why tight curves on hill roads need substantial widening.",
+        "trap": "**Both named components are real and each reads as a complete answer on its own.** Extra widening is the sum: the vehicle tracks wider, and the driver wants more room."
       }
     },
     {
@@ -1361,7 +1395,8 @@
       },
       "examTip": {
         "trick": "A retaining structure's toe or base projection serves stability, and depth serves protection — so a single feature can address both **overturning** and **frost** at once.",
-        "mnemonic": "**A retaining wall is checked for FOUR things: overturning (FoS 2.0), sliding (1.5), bearing (3.0), and OVERALL slope stability (1.5).** The fourth is the one most often skipped — and on a Nepali hillside it frequently governs. The commonest actual cause of failure, though, is **blocked drainage**."
+        "mnemonic": "**A retaining wall is checked for FOUR things: overturning (FoS 2.0), sliding (1.5), bearing (3.0), and OVERALL slope stability (1.5).** The fourth is the one most often skipped — and on a Nepali hillside it frequently governs. The commonest actual cause of failure, though, is **blocked drainage**.",
+        "trap": "**The two erosion options describe what pitching and turfing do**, not freeboard. Freeboard is about the water not getting over the top in the first place."
       }
     },
     {
@@ -1391,7 +1426,8 @@
       },
       "examTip": {
         "trick": "**Bedding** shapes the field into broad, gently crowned strips separated by **dead furrows** that act as shallow surface drains.",
-        "mnemonic": "**Bedding is SURFACE drainage for flat, slowly permeable land** — cheap and shallow. Compare **subsurface (tile) drainage**, which lowers the water table itself and is what waterlogging and salinity actually require."
+        "mnemonic": "**Bedding is SURFACE drainage for flat, slowly permeable land** — cheap and shallow. Compare **subsurface (tile) drainage**, which lowers the water table itself and is what waterlogging and salinity actually require.",
+        "trap": "**Tile drainage and the French drain are both SUBSURFACE methods.** Bedding is the surface method that uses the dead furrows between the ploughed beds."
       }
     },
     {
@@ -1452,7 +1488,8 @@
       },
       "examTip": {
         "trick": "A **head regulator** controls flow from the river into the canal, at the very start of the canal. A **canal aqueduct** carries a canal over a drainage line — a structure of the canal's route, not of its head.",
-        "mnemonic": "**At the head you find: the head regulator, the SILT EXCLUDER, and the divide wall.** Cross-drainage works belong further down the alignment, wherever the canal meets a natural drain."
+        "mnemonic": "**At the head you find: the head regulator, the SILT EXCLUDER, and the divide wall.** Cross-drainage works belong further down the alignment, wherever the canal meets a natural drain.",
+        "trap": "**A fish ladder, a divide wall and undersluices all belong at the headworks**, alongside the head regulator. An aqueduct is a cross-drainage work out along the canal."
       }
     },
     {
@@ -1545,7 +1582,8 @@
       },
       "examTip": {
         "trick": "IRR is popular because it reports a **single percentage** that can be compared directly against the cost of capital, with no discount rate needing to be assumed first.",
-        "mnemonic": "**IRR is the rate at which NPV = 0.** Its weaknesses matter though: it can give **multiple values** when cash flows change sign more than once, and it can **rank mutually exclusive projects wrongly**. For choosing *between* alternatives, **NPV is the safer criterion**."
+        "mnemonic": "**IRR is the rate at which NPV = 0.** Its weaknesses matter though: it can give **multiple values** when cash flows change sign more than once, and it can **rank mutually exclusive projects wrongly**. For choosing *between* alternatives, **NPV is the safer criterion**.",
+        "trap": "**Payback is the simplest and ARR the most familiar from accounts.** A business comparing projects wants a rate it can set against its cost of capital, which is what IRR gives."
       }
     },
     {
@@ -1575,7 +1613,8 @@
       },
       "examTip": {
         "trick": "Everything downstream depends on the objective — you cannot generate alternatives, screen them, or appraise them until you know what the project is for.",
-        "mnemonic": "**Objectives → identification of alternatives → screening → feasibility → detailed formulation → appraisal → implementation.** A project that skips the first step is usually a solution looking for a problem, and it shows up later as scope creep."
+        "mnemonic": "**Objectives → identification of alternatives → screening → feasibility → detailed formulation → appraisal → implementation.** A project that skips the first step is usually a solution looking for a problem, and it shows up later as scope creep.",
+        "trap": "**Planning is offered first and feels like the beginning.** You cannot plan until you know what the project is for, so the objective comes before the plan."
       }
     },
     {
@@ -1668,7 +1707,8 @@
       },
       "examTip": {
         "trick": "A liquid's viscosity comes from **cohesion** between closely packed molecules, and heat weakens it. A **gas's** viscosity comes from **molecular momentum exchange** and therefore **increases** with temperature — the opposite behaviour.",
-        "mnemonic": "**Hot oil runs; hot air drags.** Practical consequence in soil mechanics: since **k = Kγ/μ**, laboratory permeability results are corrected to **27 °C** before use — a real correction, not a formality, since μ nearly halves between 10 °C and 30 °C."
+        "mnemonic": "**Hot oil runs; hot air drags.** Practical consequence in soil mechanics: since **k = Kγ/μ**, laboratory permeability results are corrected to **27 °C** before use — a real correction, not a formality, since μ nearly halves between 10 °C and 30 °C.",
+        "trap": "**A GAS behaves the opposite way** — its viscosity rises with temperature — and that is the fact being traded on. In a liquid, heat loosens the cohesion between molecules."
       }
     },
     {
@@ -1698,7 +1738,8 @@
       },
       "examTip": {
         "trick": "A gutter must be **impervious, formable into a channel section, and durable in continuous wetting** — which suits thin sheet metal (galvanised steel, aluminium) or uPVC.",
-        "mnemonic": "**Size the gutter and downpipe from the ROOF AREA and the rainfall INTENSITY, not from habit.** In Nepal's monsoon intensities, undersized gutters overflow and the water runs down the wall — which is a damp problem, not a drainage inconvenience."
+        "mnemonic": "**Size the gutter and downpipe from the ROOF AREA and the rainfall INTENSITY, not from habit.** In Nepal's monsoon intensities, undersized gutters overflow and the water runs down the wall — which is a damp problem, not a drainage inconvenience.",
+        "trap": "**Cement, sand and bitumen are all building materials** and all appear on a roof somewhere. A gutter has to be thin, formed and watertight, which points to sheet metal."
       }
     },
     {
@@ -1728,7 +1769,8 @@
       },
       "examTip": {
         "trick": "Highway geometry splits into three: **horizontal alignment** (curves, superelevation, extra widening, transitions), **vertical alignment** (gradients, summit and valley curves), and **cross section** (camber, width, shoulders, side slopes).",
-        "mnemonic": "**Gradient and vertical curves = vertical alignment. Camber and width = cross section.** Confusing gradient with the cross section is a standard trap — gradient runs *along* the road, camber *across* it."
+        "mnemonic": "**Gradient and vertical curves = vertical alignment. Camber and width = cross section.** Confusing gradient with the cross section is a standard trap — gradient runs *along* the road, camber *across* it.",
+        "trap": "**'Vertical control' is a surveying term** for establishing levels, and 'levelling' is how it is done. Alignment is the design of the road's profile."
       }
     },
     {
@@ -1760,7 +1802,8 @@
       },
       "examTip": {
         "trick": "**Scoping** determines which impacts a study must examine, and it is required for the fuller assessment, not for the preliminary screening-level one.",
-        "mnemonic": "**IEE (Initial Environmental Examination) is the shorter study for smaller projects; EIA is the full one for large or sensitive projects.** The sequence for an EIA runs **screening → scoping → terms of reference → study → report → review → approval → monitoring**."
+        "mnemonic": "**IEE (Initial Environmental Examination) is the shorter study for smaller projects; EIA is the full one for large or sensitive projects.** The sequence for an EIA runs **screening → scoping → terms of reference → study → report → review → approval → monitoring**.",
+        "trap": "**Scoping is what decides the terms of reference**, so it precedes the TOR rather than being skipped. The full EIA follows a scoping exercise that has already been done."
       }
     },
     {
@@ -1822,7 +1865,8 @@
       },
       "examTip": {
         "trick": "**Positive (sagging) moment** means **compression on top, tension at the bottom**, so the beam curves with its concave side upward — that is, **convex downward**.",
-        "mnemonic": "**Sagging holds water; hogging sheds it.** The detailing consequence is what matters: **sagging → main steel at the BOTTOM; hogging → main steel at the TOP.** Getting that reversed in a cantilever or over a continuous support is a real and dangerous site error."
+        "mnemonic": "**Sagging holds water; hogging sheds it.** The detailing consequence is what matters: **sagging → main steel at the BOTTOM; hogging → main steel at the TOP.** Getting that reversed in a cantilever or over a continuous support is a real and dangerous site error.",
+        "trap": "**'Concave downward' is the same shape described the other way**, and the two are easily transposed. A sagging beam holds water, which is convex downward."
       }
     },
     {
@@ -1852,7 +1896,8 @@
       },
       "examTip": {
         "trick": "The two sloping sides each have length **y√(1 + S²)** (from Pythagoras on a rise y and a run Sy), so the two together give **2y√(1 + S²)**.",
-        "mnemonic": "**Wetted perimeter P = B + 2y√(1 + S²); area A = By + Sy².** With S = 0 these reduce to the rectangle's B + 2y and By ✓ — always check a channel formula against the rectangular case."
+        "mnemonic": "**Wetted perimeter P = B + 2y√(1 + S²); area A = By + Sy².** With S = 0 these reduce to the rectangle's B + 2y and By ✓ — always check a channel formula against the rectangular case.",
+        "trap": "**Two options use the bed width B where the sloping length is needed**, and one forgets that there are two banks. The slope length per unit run is y√(1 + S²)."
       }
     },
     {
@@ -1882,7 +1927,8 @@
       },
       "examTip": {
         "trick": "This is a **regime / tractive force** slope problem. **Lacey's silt factor f = 1.76√d** (d in mm), then **S = f^(5/3)/(3340 Q^(1/6))**.",
-        "mnemonic": "**Lacey's regime equations: P = 4.75√Q, R = 0.473(Q/f)^⅓, S = f^(5/3)/(3340 Q^(1/6)).** A channel \"in regime\" carries both its water **and its sediment load** without net scour or deposition — a stricter criterion than hydraulic efficiency alone."
+        "mnemonic": "**Lacey's regime equations: P = 4.75√Q, R = 0.473(Q/f)^⅓, S = f^(5/3)/(3340 Q^(1/6)).** A channel \"in regime\" carries both its water **and its sediment load** without net scour or deposition — a stricter criterion than hydraulic efficiency alone.",
+        "trap": "**The options run in even hundreds**, so the Lacey or Shields relation has to be carried through rather than bracketed. Check which of D₁₀ and discharge each term needs."
       }
     },
     {
@@ -1912,7 +1958,8 @@
       },
       "examTip": {
         "trick": "For a three-hinged parabolic arch under a point load, the maximum moment occurs at a characteristic fraction of the span from the crown, and the **L/2√3** form is the standard result.",
-        "mnemonic": "**A three-hinged arch is DETERMINATE** — the crown hinge supplies the extra equation, so H = M_crown(as simple beam)/rise. Being determinate, it develops **no self-stress from settlement or temperature**, which is exactly why the form is used on compressible ground."
+        "mnemonic": "**A three-hinged arch is DETERMINATE** — the crown hinge supplies the extra equation, so H = M_crown(as simple beam)/rise. Being determinate, it develops **no self-stress from settlement or temperature**, which is exactly why the form is used on compressible ground.",
+        "trap": "**L/4 is where the maximum sits on a simply supported BEAM carrying the same load.** The arch's thrust shifts it to L/2√3, which is the distinctive result here."
       }
     },
     {
@@ -1942,7 +1989,8 @@
       },
       "examTip": {
         "trick": "**Sludge Volume Index SVI = (settled volume in ml/l × 1000)/(MLSS in mg/l)** — but read carefully what the question gives and what units it uses.",
-        "mnemonic": "**SVI below 100 settles well; above 150 indicates SLUDGE BULKING** — filamentous organisms that will not settle, so solids escape over the final weir. Bulking is the classic operational failure of an activated sludge plant."
+        "mnemonic": "**SVI below 100 settles well; above 150 indicates SLUDGE BULKING** — filamentous organisms that will not settle, so solids escape over the final weir. Bulking is the classic operational failure of an activated sludge plant.",
+        "trap": "**SVI is the settled volume in millilitres per gram of dry solids.** Dividing the other way, or forgetting to convert the litre, gives 81 or 30 exactly."
       }
     },
     {
@@ -1973,7 +2021,8 @@
       },
       "examTip": {
         "trick": "**Outlet discharge factor (duty) = 8.64 B/Δ**, with B in days and Δ in metres. Here: **8.64 × 14/0.19 = 636.6 ≈ 637 hectares per cumec** ✓",
-        "mnemonic": "**Kor depth is the water needed at the CRITICAL growth stage, and the kor period is how long it must be delivered** — so it sizes the **peak** canal capacity, not the seasonal total. Note the inverse relation: **higher duty means LESS water per hectare**, so a high duty signals an efficient system."
+        "mnemonic": "**Kor depth is the water needed at the CRITICAL growth stage, and the kor period is how long it must be delivered** — so it sizes the **peak** canal capacity, not the seasonal total. Note the inverse relation: **higher duty means LESS water per hectare**, so a high duty signals an efficient system.",
+        "trap": "**The outlet factor is the duty at the kor period**, so the kor depth and period must both be used. Treating the depth as a delta over the whole base period gives one of the larger options."
       }
     },
     {
@@ -2003,7 +2052,8 @@
       },
       "examTip": {
         "trick": "Read the question precisely: it asks how many members the **Council itself** nominates, as distinct from those nominated by the Government or elected by the engineers' association.",
-        "mnemonic": "**Two nominated by the Council itself.** The rest of the composition: **chairman (15 years' experience) and vice-chairman (10 years)** nominated by the Government, **five engineers** nominated by the Government, plus the president of the Nepal Engineers' Association and other ex-officio members."
+        "mnemonic": "**Two nominated by the Council itself.** The rest of the composition: **chairman (15 years' experience) and vice-chairman (10 years)** nominated by the Government, **five engineers** nominated by the Government, plus the president of the Nepal Engineers' Association and other ex-officio members.",
+        "trap": "**The Council has many members and only a few are its own nominations**, the rest coming from government and the universities. The question asks for the self-selected ones alone."
       }
     },
     {
@@ -2033,7 +2083,8 @@
       },
       "examTip": {
         "trick": "**Dew point** is the temperature at which air becomes saturated. If it is **above 0 °C**, the condensate forms as **liquid dew**; if below, it deposits directly as **frost**.",
-        "mnemonic": "**Dew point above zero → dew; below zero → frost.** In building physics the same idea governs **interstitial condensation** — moisture condensing inside a wall wherever the temperature falls below the dew point of the air within it, which is why vapour barriers go on the warm side."
+        "mnemonic": "**Dew point above zero → dew; below zero → frost.** In building physics the same idea governs **interstitial condensation** — moisture condensing inside a wall wherever the temperature falls below the dew point of the air within it, which is why vapour barriers go on the warm side.",
+        "trap": "**Frost is the answer when the dew point is BELOW zero**, and it is offered first. Above zero the vapour condenses as liquid water on the surface."
       }
     },
     {
@@ -2063,7 +2114,8 @@
       },
       "examTip": {
         "trick": "The **lane distribution factor** apportions the total commercial traffic to the **critical lane** for pavement design — not all vehicles use all lanes equally.",
-        "mnemonic": "**More lanes, smaller factor per lane — but never 1/n, because traffic distributes unevenly.** The design traffic in **msa** then follows: **N = 365 × A × D × F × [(1+r)ⁿ − 1]/r**, where D is this distribution factor and F the vehicle damage factor."
+        "mnemonic": "**More lanes, smaller factor per lane — but never 1/n, because traffic distributes unevenly.** The design traffic in **msa** then follows: **N = 365 × A × D × F × [(1+r)ⁿ − 1]/r**, where D is this distribution factor and F the vehicle damage factor.",
+        "trap": "**Each option pairs a number with a lane count**, so both halves have to be right. Picking the right figure against the wrong lane basis is the usual error."
       }
     },
     {
@@ -2157,7 +2209,8 @@
       },
       "examTip": {
         "trick": "At the **yield plateau**, strain increases greatly at **essentially constant stress** — the defining feature of a ductile material and the source of its warning before failure.",
-        "mnemonic": "**The yield plateau IS ductility, and ductility is the most valuable property a structural material can have** — it gives warning, permits moment redistribution, and absorbs earthquake energy. High-strength steels have **no plateau**, which is why their yield is defined by the **0.2% proof stress** instead."
+        "mnemonic": "**The yield plateau IS ductility, and ductility is the most valuable property a structural material can have** — it gives warning, permits moment redistribution, and absorbs earthquake energy. High-strength steels have **no plateau**, which is why their yield is defined by the **0.2% proof stress** instead.",
+        "trap": "**'Increases slowly' is the near miss.** Past yield the stress barely moves while the strain runs away, which is what the yield plateau is."
       }
     },
     {
@@ -2187,7 +2240,8 @@
       },
       "examTip": {
         "trick": "The shear stress on a plane at angle θ to the axis is **τ = (σ/2)sin 2θ**, and it is **maximum at θ = 45°** where τ = σ/2. Here σ = 2000/1000 = 2 N/mm², so the maximum shear is 1 N/mm² — check what angle the question asks for.",
-        "mnemonic": "**Maximum shear is HALF the axial stress, on a plane at 45°.** That is why a **ductile** tensile specimen fails on a **45° cone** (shear) while a **brittle** one fails square across (direct tension) — same stress state, different weakest mode."
+        "mnemonic": "**Maximum shear is HALF the axial stress, on a plane at 45°.** That is why a **ductile** tensile specimen fails on a **45° cone** (shear) while a **brittle** one fails square across (direct tension) — same stress state, different weakest mode.",
+        "trap": "**2 N/mm² is the full axial stress**, offered to catch a candidate who stops before resolving onto the plane. Shear on an inclined plane carries sin θ cos θ, which peaks at 45°."
       }
     },
     {
@@ -2218,7 +2272,8 @@
       },
       "examTip": {
         "trick": "Read the letters: **B-O-O-T = Build, Own, Operate, Transfer**. The distinguishing feature against BOT is the **ownership** during the concession period.",
-        "mnemonic": "**BOT: build, operate, transfer (no ownership). BOOT: build, OWN, operate, transfer. BOO: never transfers.** The concession model matters for who carries the **construction, operating and revenue risk**, and for how the asset appears on the public balance sheet."
+        "mnemonic": "**BOT: build, operate, transfer (no ownership). BOOT: build, OWN, operate, transfer. BOO: never transfers.** The concession model matters for who carries the **construction, operating and revenue risk**, and for how the asset appears on the public balance sheet.",
+        "trap": "**BOT and BOOT differ only in whether the builder OWNS the asset** before transferring it. The extra O is the whole question."
       }
     },
     {
@@ -2248,7 +2303,8 @@
       },
       "examTip": {
         "trick": "This is a **jet trajectory** problem: water issues at **V = √(2gh)** and then behaves as a **projectile**, so horizontal distance x = V t with t from the fall height.",
-        "mnemonic": "**x = 2√(h × y)** where h is the head above the orifice and y the fall to the floor — a clean result worth carrying. Maximising it: for a jar of height H standing at height Y, the range is greatest for an orifice at **mid-height of the total**."
+        "mnemonic": "**x = 2√(h × y)** where h is the head above the orifice and y the fall to the floor — a clean result worth carrying. Maximising it: for a jar of height H standing at height Y, the range is greatest for an orifice at **mid-height of the total**.",
+        "trap": "**The theoretical jet distance uses the full head and the fall together.** Using only one of the two heights gives a coefficient above one or well below, neither of which is offered."
       }
     },
     {
@@ -2278,7 +2334,8 @@
       },
       "examTip": {
         "trick": "The permissible stress is increased because an **eccentric load within the middle third** still keeps the whole section in compression — the masonry is not being asked to do anything it cannot.",
-        "mnemonic": "**Middle third rule: e ≤ t/6 keeps the entire section in COMPRESSION.** Beyond that, part of the section lifts off, the contact area shrinks, the resultant moves further toward the edge — and the process is **progressive**, which is why the limit is enforced rather than merely recommended."
+        "mnemonic": "**Middle third rule: e ≤ t/6 keeps the entire section in COMPRESSION.** Beyond that, part of the section lifts off, the contact area shrinks, the resultant moves further toward the edge — and the process is **progressive**, which is why the limit is enforced rather than merely recommended.",
+        "trap": "**The options are the common percentage increases used elsewhere in the code**, which is why none stands out. 25 per cent is the figure for this case."
       }
     },
     {
@@ -2308,7 +2365,8 @@
       },
       "examTip": {
         "trick": "The **dominant (channel-forming) discharge** is not the biggest flood — a rare flood does great work but too seldom to shape the channel. It is the flow whose **magnitude × frequency product** is greatest.",
-        "mnemonic": "**Roughly the 1 to 2 year flood, close to BANKFULL discharge.** The channel a river maintains is the one that suits this flow, not the flood of record — which is why bankfull width is such a good predictor of a river's regime dimensions."
+        "mnemonic": "**Roughly the 1 to 2 year flood, close to BANKFULL discharge.** The channel a river maintains is the one that suits this flow, not the flood of record — which is why bankfull width is such a good predictor of a river's regime dimensions.",
+        "trap": "**Maximum flood and design discharge are both larger**, which makes them tempting for a question about shaping the river. It is the frequent, moderate flow that does the work over time."
       }
     },
     {
@@ -2369,7 +2427,8 @@
       },
       "examTip": {
         "trick": "The closing error has two components — **ΣL** (latitudes) and **ΣD** (departures) — and its direction is **tan δ = ΣD/ΣL**, with the quadrant taken from the two signs.",
-        "mnemonic": "**Magnitude = √(ΣL² + ΣD²); direction from tan δ = ΣD/ΣL.** The **relative** error (closing error ÷ perimeter) is what judges the survey: 1 in 1000 for ordinary work, 1 in 5000 or better for precise. Then balance by **Bowditch** or **Transit**."
+        "mnemonic": "**Magnitude = √(ΣL² + ΣD²); direction from tan δ = ΣD/ΣL.** The **relative** error (closing error ÷ perimeter) is what judges the survey: 1 in 1000 for ordinary work, 1 in 5000 or better for precise. Then balance by **Bowditch** or **Transit**.",
+        "trap": "**Two options square both sums**, which would make the ratio dimensionally the same but numerically wrong. Departure over latitude gives the bearing, not latitude over departure."
       }
     },
     {
@@ -2399,7 +2458,8 @@
       },
       "examTip": {
         "trick": "For a **fully saturated** soil, **e = wG = 0.45 × 2.6 = 1.17**. Then **n = e/(1 + e) = 1.17/2.17 = 0.539 ≈ 0.55** ✓",
-        "mnemonic": "**eS = wG is the master phase relation — with S = 1 it becomes simply e = wG.** Then convert with **n = e/(1+e)** and **e = n/(1−n)**. Note void ratio can exceed 1; **porosity never can**, which is a useful check on the answer."
+        "mnemonic": "**eS = wG is the master phase relation — with S = 1 it becomes simply e = wG.** Then convert with **n = e/(1+e)** and **e = n/(1−n)**. Note void ratio can exceed 1; **porosity never can**, which is a useful check on the answer.",
+        "trap": "**Saturated means the voids are full**, so the void ratio follows from wG and porosity from e/(1 + e). Reporting e instead of n lands on a neighbouring option."
       }
     },
     {
@@ -2429,7 +2489,8 @@
       },
       "examTip": {
         "trick": "The second stage treats only what the **first stage left behind**, so its efficiency applies to the **remaining** fraction (1 − E₁) — hence **E = E₁ + E₂(1 − E₁)**.",
-        "mnemonic": "**Stages combine on what REMAINS, never by simple addition.** Two 80% stages give 80 + 80(0.2) = **96%**, not 160%. The same logic governs any multi-stage treatment train — and it is why the last few percent of removal are always the most expensive."
+        "mnemonic": "**Stages combine on what REMAINS, never by simple addition.** Two 80% stages give 80 + 80(0.2) = **96%**, not 160%. The same logic governs any multi-stage treatment train — and it is why the last few percent of removal are always the most expensive.",
+        "trap": "**Simply adding the two efficiencies** would let the total exceed 100 per cent, which is why option A is wrong. The second stage only works on what the first left behind."
       }
     },
     {
@@ -2459,7 +2520,8 @@
       },
       "examTip": {
         "trick": "Timber defects by cause: **shake** (separation along the grain, from growth stresses or felling), **knot** (a branch base), **check** (a crack across the rings, from drying), **wane** (missing edge), **twist and cup** (seasoning distortions).",
-        "mnemonic": "**Shakes follow the annual rings; checks cut across them.** Both are separations, and the direction is what names them. Shakes are a **natural (growth) defect**; checks are a **seasoning defect** — which matters, because one can be avoided by better drying and the other cannot."
+        "mnemonic": "**Shakes follow the annual rings; checks cut across them.** Both are separations, and the direction is what names them. Shakes are a **natural (growth) defect**; checks are a **seasoning defect** — which matters, because one can be avoided by better drying and the other cannot.",
+        "trap": "**A wane is a missing corner and a knot is a branch scar** — both are defects, neither is a split. A shake opens along the grain before the timber is converted."
       }
     },
     {
@@ -2489,7 +2551,8 @@
       },
       "examTip": {
         "trick": "The lintel must bear far enough onto the masonry to spread its reaction without crushing the wall or spalling the edge — and the conventional minimum is the **wall thickness or 200 mm**, whichever is greater.",
-        "mnemonic": "**Bearing at least 200 mm each end.** The load a lintel actually carries is usually taken from the **triangular arching action** above it (a 60° triangle), not the full wall height — masonry above the opening arches over and carries itself, provided there is enough wall above and either side."
+        "mnemonic": "**Bearing at least 200 mm each end.** The load a lintel actually carries is usually taken from the **triangular arching action** above it (a 60° triangle), not the full wall height — masonry above the opening arches over and carries itself, provided there is enough wall above and either side.",
+        "trap": "**The options are all plausible round bearings**, so the figure has to be recalled. Too little bearing crushes the masonry under the lintel's end reaction."
       }
     },
     {
@@ -2519,7 +2582,8 @@
       },
       "examTip": {
         "trick": "Rate analysis builds a unit rate from **materials + labour + plant + overheads + profit**. Profit is a percentage on the whole.",
-        "mnemonic": "**Contractor's profit 10–15%; contingencies in the estimate 3–5%; work-charged establishment 1.5–2%.** Three different allowances that serve three different purposes — profit belongs to the contractor's rate, contingencies to the employer's estimate."
+        "mnemonic": "**Contractor's profit 10–15%; contingencies in the estimate 3–5%; work-charged establishment 1.5–2%.** Three different allowances that serve three different purposes — profit belongs to the contractor's rate, contingencies to the employer's estimate.",
+        "trap": "**Overheads are often quoted separately at a similar percentage**, which is why several figures look familiar. Profit alone is conventionally ten per cent."
       }
     },
     {
@@ -2549,7 +2613,8 @@
       },
       "examTip": {
         "trick": "**v = ki**, and the hydraulic gradient **i is dimensionless** (length over length). So k must carry the same units as v — a **velocity**, m/s.",
-        "mnemonic": "**k is a velocity, not a volume rate** — specifically, the discharge velocity at unit hydraulic gradient. And remember **v is NOT the real water speed**: the seepage velocity **v_s = v/n** is 2–3 times faster, which is what governs contaminant travel times."
+        "mnemonic": "**k is a velocity, not a volume rate** — specifically, the discharge velocity at unit hydraulic gradient. And remember **v is NOT the real water speed**: the seepage velocity **v_s = v/n** is 2–3 times faster, which is what governs contaminant travel times.",
+        "trap": "**'Discharge' is tempting because Darcy's law is about flow.** The law reads v = ki, and i is dimensionless, so k must carry the units of velocity."
       }
     },
     {
@@ -2579,7 +2644,8 @@
       },
       "examTip": {
         "trick": "The triaxial cell is **sealed**, so the drainage line can be opened or closed at will and the **pore pressure measured** through a transducer. A shear box is open and can do neither.",
-        "mnemonic": "**Triaxial: drainage controlled, pore pressure measured, failure plane free to find itself. Shear box: cheap, quick, and blind.** That is why the shear box is acceptable for a drained sand test and useless whenever pore pressure matters — which is whenever clay is involved."
+        "mnemonic": "**Triaxial: drainage controlled, pore pressure measured, failure plane free to find itself. Shear box: cheap, quick, and blind.** That is why the shear box is acceptable for a drained sand test and useless whenever pore pressure matters — which is whenever clay is involved.",
+        "trap": "**The direct shear box drains freely and cannot measure pore pressure at all.** Only the triaxial cell seals the sample and lets both be controlled."
       }
     },
     {
@@ -2609,7 +2675,8 @@
       },
       "examTip": {
         "trick": "**Re = ρVD/μ = VD/ν** — inertia over viscosity. At low Re viscosity damps every disturbance; at high Re inertia lets disturbances grow into turbulence.",
-        "mnemonic": "**Re < 2000 laminar, > 4000 turbulent in a pipe** (500 in an open channel, since R = D/4). Its companion is the **FROUDE number** = inertia/gravity, which governs **free-surface** flow — and it is Froude, not Reynolds, that a spillway model is scaled on."
+        "mnemonic": "**Re < 2000 laminar, > 4000 turbulent in a pipe** (500 in an open channel, since R = D/4). Its companion is the **FROUDE number** = inertia/gravity, which governs **free-surface** flow — and it is Froude, not Reynolds, that a spillway model is scaled on.",
+        "trap": "**Each option names a real dimensionless group.** Inertia over gravity is Froude and inertia over surface tension is Weber; Reynolds is the viscous one."
       }
     },
     {
@@ -2639,7 +2706,8 @@
       },
       "examTip": {
         "trick": "Setting **dE/dy = 0** for E = y + q²/(2gy²) gives **y_c³ = q²/g** — the depth of minimum specific energy, by definition the critical depth.",
-        "mnemonic": "**y_c depends ONLY on q — not on slope, not on roughness.** That independence is exactly why critical-flow structures (broad-crested weir, Parshall flume) make reliable permanent gauges: their calibration does not drift as the channel silts or grows weed. Also **E_c = 1.5 y_c**."
+        "mnemonic": "**y_c depends ONLY on q — not on slope, not on roughness.** That independence is exactly why critical-flow structures (broad-crested weir, Parshall flume) make reliable permanent gauges: their calibration does not drift as the channel silts or grows weed. Also **E_c = 1.5 y_c**.",
+        "trap": "**Normal depth is where the flow is uniform**, which is a different idea entirely. Minimum specific energy is the definition of critical depth."
       }
     },
     {
@@ -2669,7 +2737,8 @@
       },
       "examTip": {
         "trick": "Curing keeps water available for **hydration**, which continues for months but is fastest in the first week. Seven days captures most of it for OPC.",
-        "mnemonic": "**7 days for OPC, 10–14 days for blended cements and in hot weather** — mineral admixtures react more slowly, so they need longer. Inadequate curing is one of the commonest and most damaging site failures: it costs strength, and far more importantly it costs **surface durability**, where the cover concrete is exactly what protects the steel."
+        "mnemonic": "**7 days for OPC, 10–14 days for blended cements and in hot weather** — mineral admixtures react more slowly, so they need longer. Inadequate curing is one of the commonest and most damaging site failures: it costs strength, and far more importantly it costs **surface durability**, where the cover concrete is exactly what protects the steel.",
+        "trap": "**28 days is when the strength is ASSESSED**, not how long curing must continue, and the two are routinely confused. Seven days is the minimum for OPC."
       }
     },
     {
@@ -2699,7 +2768,8 @@
       },
       "examTip": {
         "trick": "**Dead load** is permanent and does not move: self-weight, floor finishes, permanent partitions, fixed services. **Live (imposed) load** is variable — occupants, furniture, stored goods.",
-        "mnemonic": "**Dead load DOMINATES in concrete construction** — self weight plus slab often exceeds the imposed load, which is why a preliminary design must include the structure's own weight from the outset. And note the **0.9 DL** combination: where dead load is **stabilising** (overturning, uplift), it is factored **DOWN**, not up."
+        "mnemonic": "**Dead load DOMINATES in concrete construction** — self weight plus slab often exceeds the imposed load, which is why a preliminary design must include the structure's own weight from the outset. And note the **0.9 DL** combination: where dead load is **stabilising** (overturning, uplift), it is factored **DOWN**, not up.",
+        "trap": "**Imposed load is the one that comes and goes** — people, furniture, stored goods. Anything permanently attached is part of the dead load."
       }
     },
     {
