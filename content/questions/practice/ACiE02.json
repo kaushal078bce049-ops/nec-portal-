@@ -2266,7 +2266,8 @@
       },
       "examTip": {
         "trick": "A boundary footing cannot be centred, so it is eccentric, so it tilts. The strap beam transfers that moment to an interior footing and lets both bear uniformly.",
-        "mnemonic": "**The strap is a BEAM, not a bearing element — cast it clear of the soil.** If it bears, it attracts load and the whole analysis is invalid. That single detail is what the design depends on."
+        "mnemonic": "**The strap is a BEAM, not a bearing element — cast it clear of the soil.** If it bears, it attracts load and the whole analysis is invalid. That single detail is what the design depends on.",
+        "trap": "**Option A describes a COMBINED footing**, which is the neighbouring solution for two columns. A strap keeps the two bases separate and ties them with a beam."
       }
     },
     {
@@ -2856,7 +2857,8 @@
       },
       "examTip": {
         "trick": "Sand's permeability is high, so pore water escapes as fast as the load is applied — no excess pore pressure, no time lag.",
-        "mnemonic": "**Sand settles as you build; clay settles for years afterwards.** The practical benefit is that sand settlement happens **before the finishes go on**, so it damages nothing — but it is not negligible, and it is exactly why settlement governs the allowable pressure on sand."
+        "mnemonic": "**Sand settles as you build; clay settles for years afterwards.** The practical benefit is that sand settlement happens **before the finishes go on**, so it damages nothing — but it is not negligible, and it is exactly why settlement governs the allowable pressure on sand.",
+        "trap": "**'Spread over ten to twenty years' is the CLAY case**, which is the contrast being drawn. Sand drains as fast as it is loaded, so the settlement arrives with the construction."
       }
     },
     {
@@ -2886,7 +2888,8 @@
       },
       "examTip": {
         "trick": "The **log** has two consequences worth carrying: settlement is **not proportional to load** (quadrupling Δσ only about doubles the settlement), and the **same increment at depth causes far less settlement**, because σ′₀ is already large.",
-        "mnemonic": "**Layers near the footing dominate.** And for an **over-consolidated** clay the calculation splits at σ′_c — using C_c throughout can overestimate settlement five-fold and buy a foundation you never needed."
+        "mnemonic": "**Layers near the footing dominate.** And for an **over-consolidated** clay the calculation splits at σ′_c — using C_c throughout can overestimate settlement five-fold and buy a foundation you never needed.",
+        "trap": "**Option A would make settlement grow without limit**, which the logarithmic form avoids. The e–log p relation is a straight line, which is where the logarithm comes from."
       }
     },
     {
@@ -2947,7 +2950,8 @@
       },
       "examTip": {
         "trick": "A presumptive value is keyed to a **verbal description** and takes no account of footing width, depth, water table, layering or settlement — every factor that actually governs.",
-        "mnemonic": "**Presumptive values are for a first sketch and a sanity check, never for a final design.** They remain genuinely useful for the sanity check: if your calculation gives 800 kPa on soft clay, something is wrong with the inputs."
+        "mnemonic": "**Presumptive values are for a first sketch and a sanity check, never for a final design.** They remain genuinely useful for the sanity check: if your calculation gives 800 kPa on soft clay, something is wrong with the inputs.",
+        "trap": "**'In place of a site investigation' is the dangerous answer** and is what presumptive values are most often misused for. They are a starting point, not a substitute for knowing the ground."
       }
     },
     {
@@ -3008,7 +3012,8 @@
       },
       "examTip": {
         "trick": "For φ = 0 the whole equation collapses: **N_q = 1, N_γ = 0, N_c = 5.7** (Terzaghi) or **5.14** (Prandtl, and what IS 6403 uses).",
-        "mnemonic": "**5.14 shallow strip, 9 at a deep pile tip.** Those are the two ends of the same relationship — N_c rises with depth as the failure surface becomes confined, reaching 9 at about D/B = 4."
+        "mnemonic": "**5.14 shallow strip, 9 at a deep pile tip.** Those are the two ends of the same relationship — N_c rises with depth as the failure surface becomes confined, reaching 9 at about D/B = 4.",
+        "trap": "**9.0 is SKEMPTON's value for a deep foundation in clay**, and 1.0 is the surcharge factor N_q for φ = 0. Terzaghi's shallow strip value is 5.7."
       }
     },
     {
@@ -3100,7 +3105,8 @@
       },
       "examTip": {
         "trick": "**B − 2e**, not B − e, because the reduced footing must be **symmetrical about the load** — so the same amount comes off both sides.",
-        "mnemonic": "**Trim twice the eccentricity.** And the penalty is double: the reduced B′ also goes into the width term, so capacity per unit area falls too. Keep e within **B/6** (the middle third) or part of the base lifts off — after which the process is progressive and unstable."
+        "mnemonic": "**Trim twice the eccentricity.** And the penalty is double: the reduced B′ also goes into the width term, so capacity per unit area falls too. Keep e within **B/6** (the middle third) or part of the base lifts off — after which the process is progressive and unstable.",
+        "trap": "**Option C keeps the dimensions and reduces the pressure**, which is the opposite approach. The effective area method shrinks the footing so the load is central on what remains."
       }
     },
     {
@@ -3130,7 +3136,8 @@
       },
       "examTip": {
         "trick": "Check the units and three of the four options die instantly: **q** in kPa × **B** in m ÷ **E_s** in kPa gives **metres** ✓. Nothing else does.",
-        "mnemonic": "**μ = 0.5 for saturated clay undrained** — incompressible, so (1 − μ²) = 0.75. A **rigid** footing settles uniformly with non-uniform pressure; a **flexible** one does the reverse."
+        "mnemonic": "**μ = 0.5 for saturated clay undrained** — incompressible, so (1 − μ²) = 0.75. A **rigid** footing settles uniformly with non-uniform pressure; a **flexible** one does the reverse.",
+        "trap": "**Settlement must rise with the load and the width and fall with the stiffness**, which immediately rules out options C and D. The (1 − μ²) term is the elastic half-space correction."
       }
     },
     {
@@ -3160,7 +3167,8 @@
       },
       "examTip": {
         "trick": "Compare with structural design, where 1.15–1.5 suffices. Steel is manufactured to specification and tested; soil is a natural material, sampled at a few points and inferred through a simplified theory.",
-        "mnemonic": "**2.5–3 on the NET ultimate.** The factor buys back ignorance as much as strength — which is also why slope stability gets only 1.5 (measured parameters, gradual failure) while piping gets 4–7 (sudden, progressive, catastrophic)."
+        "mnemonic": "**2.5–3 on the NET ultimate.** The factor buys back ignorance as much as strength — which is also why slope stability gets only 1.5 (measured parameters, gradual failure) while piping gets 4–7 (sudden, progressive, catastrophic).",
+        "trap": "**The lower factors are those used against SETTLEMENT or in retaining wall checks.** Bearing capacity carries a large factor because the consequence of shear failure is sudden."
       }
     }
   ]

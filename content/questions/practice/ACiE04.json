@@ -62,7 +62,8 @@
       },
       "examTip": {
         "trick": "Get it from the **area of the shear diagram**: ½ × (L/2) × (wL/2) = wL²/8. Same answer, and it is a check on the formula.",
-        "mnemonic": "**UDL wL²/8, central point load WL/4** — the point load gives **twice** the moment for the same total load. Note **M ∝ L²**: doubling the span quadruples the moment, which is why long spans need a different structural system rather than a deeper beam."
+        "mnemonic": "**UDL wL²/8, central point load WL/4** — the point load gives **twice** the moment for the same total load. Note **M ∝ L²**: doubling the span quadruples the moment, which is why long spans need a different structural system rather than a deeper beam.",
+        "trap": "**wL²/12 is the fixed beam SUPPORT moment and wL²/2 the cantilever moment** — both belong to different support conditions and both are offered."
       }
     },
     {
@@ -189,7 +190,8 @@
       },
       "examTip": {
         "trick": "**dV/dx = −w**, and w is constant for a UDL, so the shear must vary **linearly** — from +wL/2 through zero at midspan to −wL/2.",
-        "mnemonic": "**Shear peaks at the SUPPORTS, moment at MIDSPAN.** Different sections, which is the whole basis of efficient detailing — stirrups close together near the supports, main bars fully provided at midspan. IS 456 also lets you take the critical shear section at **d from the support face**."
+        "mnemonic": "**Shear peaks at the SUPPORTS, moment at MIDSPAN.** Different sections, which is the whole basis of efficient detailing — stirrups close together near the supports, main bars fully provided at midspan. IS 456 also lets you take the critical shear section at **d from the support face**.",
+        "trap": "**The BENDING MOMENT diagram is the parabola**, and it is offered as option C. Shear is the derivative of moment, so it falls linearly."
       }
     },
     {
@@ -253,7 +255,8 @@
       },
       "examTip": {
         "trick": "A hinge transmits shear and axial force but **not moment**, so it supplies one **equation of condition** and reduces the indeterminacy by one.",
-        "mnemonic": "**Determinate structures are FREE OF SELF-STRESS** — settlement, temperature and shrinkage produce movement but no force. That is the real reason for a Gerber beam, not the easier arithmetic. The price is **no redundancy**: one failure is collapse."
+        "mnemonic": "**Determinate structures are FREE OF SELF-STRESS** — settlement, temperature and shrinkage produce movement but no force. That is the real reason for a Gerber beam, not the easier arithmetic. The price is **no redundancy**: one failure is collapse.",
+        "trap": "**Zero shear marks the point of maximum MOMENT**, which is a different condition entirely. A hinge cannot transmit moment, which is what releases the extra equation."
       }
     },
     {
@@ -284,7 +287,8 @@
       },
       "examTip": {
         "trick": "The overhang produces a **hogging** moment at the support that partly cancels the sagging moment in the span. With overhangs of **0.207L** the maximum moment is **halved**, from wL²/8 to wL²/16.",
-        "mnemonic": "**Move the supports inboard and halve the design moment** — for nothing but a change of position. The check that catches people is **UPLIFT**: load the overhang and leave the span light, and the far support can go into tension."
+        "mnemonic": "**Move the supports inboard and halve the design moment** — for nothing but a change of position. The check that catches people is **UPLIFT**: load the overhang and leave the span light, and the far support can go into tension.",
+        "trap": "**'Supported at the centre only' describes a beam that also projects at both ends**, which makes it the strongest distractor. What defines an overhang is the span continuing past a support."
       }
     },
     {
@@ -379,7 +383,8 @@
       },
       "examTip": {
         "trick": "**D_s = 3m + r − 3j = 9 + 6 − 12 = 3.** The 3s appear because a rigid plane member carries three internal forces and each joint gives three equations.",
-        "mnemonic": "**Frame 3m + r − 3j; TRUSS m + r − 2j** — the truss uses 2 because a pin carries no moment. Critical caveat: **the count checks DEGREE, not STABILITY.** Three parallel or three concurrent reactions give a valid count and an unstable structure."
+        "mnemonic": "**Frame 3m + r − 3j; TRUSS m + r − 2j** — the truss uses 2 because a pin carries no moment. Critical caveat: **the count checks DEGREE, not STABILITY.** Three parallel or three concurrent reactions give a valid count and an unstable structure.",
+        "trap": "**Count both ways: D_s = 3m + r − 3j = 9 + 6 − 12.** Forgetting that each rigid joint supplies three equations gives 6, which is offered."
       }
     },
     {
@@ -410,7 +415,8 @@
       },
       "examTip": {
         "trick": "**M ∝ L²**, so doubling L multiplies the moment by 4. But note the companion: **δ ∝ L⁴**, so deflection goes up **sixteenfold**.",
-        "mnemonic": "**Moment ×4, deflection ×16.** That is why **deflection, not strength, governs long spans**, and why the answer to a long span is a different structural system — truss, arch or cable, all of which carry load **axially** rather than in bending. Bending is inefficient because only the extreme fibres work."
+        "mnemonic": "**Moment ×4, deflection ×16.** That is why **deflection, not strength, governs long spans**, and why the answer to a long span is a different structural system — truss, arch or cable, all of which carry load **axially** rather than in bending. Bending is inefficient because only the extreme fibres work.",
+        "trap": "**The moment carries L SQUARED**, so doubling the span quadruples it. Doubling the answer is the commonest error, and eight times would be the deflection's response."
       }
     },
     {
@@ -441,7 +447,8 @@
       },
       "examTip": {
         "trick": "The shear diagram runs linearly from +wL/2 to −wL/2, so the extremes are at the ends.",
-        "mnemonic": "**Shear governs stirrups; moment governs main steel — and they peak at opposite ends of the beam.** Design consequence worth knowing: if **τ_v exceeds τ_c,max the SECTION is inadequate** and no amount of extra stirrups will do, because the failure mode becomes crushing of the web strut."
+        "mnemonic": "**Shear governs stirrups; moment governs main steel — and they peak at opposite ends of the beam.** Design consequence worth knowing: if **τ_v exceeds τ_c,max the SECTION is inadequate** and no amount of extra stirrups will do, because the failure mode becomes crushing of the web strut.",
+        "trap": "**Midspan is where the BENDING MOMENT peaks**, and the two diagrams are routinely confused. Shear is greatest where the reaction is applied."
       }
     },
     {
@@ -568,7 +575,8 @@
       },
       "examTip": {
         "trick": "**σ = Eε.** E has the units of **stress** because strain is dimensionless — which kills any option that is dimensionally wrong.",
-        "mnemonic": "**Steel 200 GPa, concrete 25 GPa (E_c = 5000√f_ck) — a ratio of about 8, which IS the modular ratio.** Critical point: **E is the SAME for every structural steel grade.** A higher grade buys strength, not stiffness, so deflection is unimproved — which is why it often governs in high-strength design."
+        "mnemonic": "**Steel 200 GPa, concrete 25 GPa (E_c = 5000√f_ck) — a ratio of about 8, which IS the modular ratio.** Critical point: **E is the SAME for every structural steel grade.** A higher grade buys strength, not stiffness, so deflection is unimproved — which is why it often governs in high-strength design.",
+        "trap": "**'Stress equals strain' is dimensionally impossible**, since strain has no units. Hooke's law gives proportionality, and the constant of proportionality is E."
       }
     },
     {
@@ -599,7 +607,8 @@
       },
       "examTip": {
         "trick": "**e_v = ε(1 − 2μ)**, so μ = 0.5 gives zero volume change — the theoretical upper limit, meaning **incompressible**.",
-        "mnemonic": "**Steel 0.3, concrete 0.15–0.2, saturated clay undrained 0.5.** The clay value is not a coincidence: undrained means no volume change, which is exactly what μ = 0.5 states. Practical use: restraining lateral expansion (**confinement**) greatly increases concrete's strength and, far more importantly, its **ductility** — the basis of IS 13920 detailing."
+        "mnemonic": "**Steel 0.3, concrete 0.15–0.2, saturated clay undrained 0.5.** The clay value is not a coincidence: undrained means no volume change, which is exactly what μ = 0.5 states. Practical use: restraining lateral expansion (**confinement**) greatly increases concrete's strength and, far more importantly, its **ductility** — the basis of IS 13920 detailing.",
+        "trap": "**0.5 is the theoretical maximum**, for a perfectly incompressible material, and values above it are impossible. Most metals sit around a third of that limit."
       }
     },
     {
@@ -630,7 +639,8 @@
       },
       "examTip": {
         "trick": "Read it straight off **Mohr's circle**: the maximum-shear points are the top and bottom, and their horizontal coordinate is the **centre**, at (σ₁ + σ₂)/2.",
-        "mnemonic": "**Principal planes carry no shear; maximum-shear planes are at 45° to them** (90° apart on the circle, and circle angles are doubled). This is why a **ductile** tensile specimen fails on a 45° cone (shear) while a **brittle** one fails square across (direct tension) — same stress state, different weakest mode."
+        "mnemonic": "**Principal planes carry no shear; maximum-shear planes are at 45° to them** (90° apart on the circle, and circle angles are doubled). This is why a **ductile** tensile specimen fails on a 45° cone (shear) while a **brittle** one fails square across (direct tension) — same stress state, different weakest mode.",
+        "trap": "**'Zero' is what holds on a PRINCIPAL plane**, where the shear vanishes instead — the two planes are 45° apart and routinely swapped. On Mohr's circle the maximum shear point sits directly above the centre."
       }
     },
     {
@@ -693,7 +703,8 @@
       },
       "examTip": {
         "trick": "**σ = αΔT·E = 12e−6 × 30 × 200 000 = 72 MPa.** Note what is **absent**: the length. Thermal stress does not depend on it.",
-        "mnemonic": "**FREE expansion causes no stress; RESTRAINT causes stress.** A fully restrained 1 km rail develops exactly the same stress as a 1 m bar. Fortunate accident worth knowing: **steel and concrete have nearly the same α** (12 against 10–12) — reinforced concrete would not work otherwise."
+        "mnemonic": "**FREE expansion causes no stress; RESTRAINT causes stress.** A fully restrained 1 km rail develops exactly the same stress as a 1 m bar. Fortunate accident worth knowing: **steel and concrete have nearly the same α** (12 against 10–12) — reinforced concrete would not work otherwise.",
+        "trap": "**The length does not appear in the answer at all**, which surprises a candidate who multiplies by it. The stress is simply EαΔT."
       }
     },
     {
@@ -724,7 +735,8 @@
       },
       "examTip": {
         "trick": "The **½** comes from the load building up **gradually** — the work is the triangular area under the load–extension curve.",
-        "mnemonic": "**Resilience is energy stored ELASTICALLY (recoverable); TOUGHNESS is the total area to fracture.** Toughness is what earthquake engineering needs, because the demand is to **absorb** energy, not return it. Hence ductility, not strength, is the property that saves structures."
+        "mnemonic": "**Resilience is energy stored ELASTICALLY (recoverable); TOUGHNESS is the total area to fracture.** Toughness is what earthquake engineering needs, because the demand is to **absorb** energy, not return it. Hence ductility, not strength, is the property that saves structures.",
+        "trap": "**Option A forgets the half**, which comes from the triangular area under the stress–strain line. Energy is the area, not the product."
       }
     },
     {
@@ -787,7 +799,8 @@
       },
       "examTip": {
         "trick": "Moment equilibrium of a small element forces **τ_xy = τ_yx** — a shear on one face cannot exist alone or the element would spin.",
-        "mnemonic": "**Vertical shear in a beam REQUIRES an equal HORIZONTAL shear** — which is what makes a stack of loose planks slip at every interface, and what glue or **shear connectors** resist. Note τ is maximum at the **neutral axis**, where bending stress is zero: flanges take the moment, the web takes the shear."
+        "mnemonic": "**Vertical shear in a beam REQUIRES an equal HORIZONTAL shear** — which is what makes a stack of loose planks slip at every interface, and what glue or **shear connectors** resist. Note τ is maximum at the **neutral axis**, where bending stress is zero: flanges take the moment, the web takes the shear.",
+        "trap": "**'Opposite in sense' is the near miss.** The two shear stresses must both point towards the common edge or both away, or the element would spin."
       }
     },
     {
@@ -851,7 +864,8 @@
       },
       "examTip": {
         "trick": "Add the three strains: **ε + (−με) + (−με) = ε(1 − 2μ)**. At μ = 0.5 it vanishes — incompressible, consistent with K → ∞.",
-        "mnemonic": "**Volume change depends only on the SUM of the normal stresses; shear never changes volume.** That split is why **metals yield on the DEVIATORIC part alone** (von Mises, Tresca) while **soil and concrete depend on the mean stress too** (Mohr–Coulomb) — confinement strengthens them."
+        "mnemonic": "**Volume change depends only on the SUM of the normal stresses; shear never changes volume.** That split is why **metals yield on the DEVIATORIC part alone** (von Mises, Tresca) while **soil and concrete depend on the mean stress too** (Mohr–Coulomb) — confinement strengthens them.",
+        "trap": "**3ε would be right only if the strain were applied in ALL THREE directions.** Under uniaxial tension the lateral contractions subtract, which is where the (1 − 2μ) comes from."
       }
     },
     {
@@ -882,7 +896,8 @@
       },
       "examTip": {
         "trick": "Hoop from a diametral cut (**pD/2t**, two wall thicknesses resisting), longitudinal from an end cut (**pD/4t**, the full annulus resisting). Ratio exactly 2.",
-        "mnemonic": "**A pressurised cylinder SPLITS LENGTHWISE** — hoop reaches the limit first. A **sphere is pD/4t in every direction**, so it needs half the thickness, which is why gas storage vessels are spherical. For a penstock, always add the **water hammer** surge, which often exceeds the static head."
+        "mnemonic": "**A pressurised cylinder SPLITS LENGTHWISE** — hoop reaches the limit first. A **sphere is pD/4t in every direction**, so it needs half the thickness, which is why gas storage vessels are spherical. For a penstock, always add the **water hammer** surge, which often exceeds the static head.",
+        "trap": "**0.5 is the ratio the other way up**, and it is offered. The hoop stress is the larger, which is why a pressurised pipe splits along its length rather than across it."
       }
     },
     {
@@ -945,7 +960,8 @@
       },
       "examTip": {
         "trick": "With a **gradual** load the work is ½Pδ; with a **sudden** load the full P acts through the whole δ, so the work is Pδ — twice as much, hence twice the stress.",
-        "mnemonic": "**The bar OVERSHOOTS to twice the static deflection, then oscillates back.** Counter-intuitive corollary: under impact a **more FLEXIBLE member is better**, because it absorbs the same energy at lower stress. Stiffness and impact resistance pull in opposite directions — which is why crash barriers and seismic isolators are deliberately soft."
+        "mnemonic": "**The bar OVERSHOOTS to twice the static deflection, then oscillates back.** Counter-intuitive corollary: under impact a **more FLEXIBLE member is better**, because it absorbs the same energy at lower stress. Stiffness and impact resistance pull in opposite directions — which is why crash barriers and seismic isolators are deliberately soft.",
+        "trap": "**'Four times' confuses suddenly applied load with IMPACT from a height.** A load dropped from zero height doubles the stress, because the bar must absorb the work done."
       }
     },
     {
@@ -1008,7 +1024,8 @@
       },
       "examTip": {
         "trick": "Work it in two steps so each can be checked: **σ = 100 000/490.9 = 203.7 MPa**, then **δ = σL/E = 203.7 × 4000/200 000 = 4.07 mm** ✓",
-        "mnemonic": "**Three rigidities in parallel: AE for axial (δ = PL/AE), EI for bending, GJ for torsion.** Striking comparison: this rod carries 100 kN in tension but would **buckle at about 2.4 kN in compression** (Euler, L/r = 640) — a factor of forty. Slenderness, not strength, governs compression members."
+        "mnemonic": "**Three rigidities in parallel: AE for axial (δ = PL/AE), EI for bending, GJ for torsion.** Striking comparison: this rod carries 100 kN in tension but would **buckle at about 2.4 kN in compression** (Euler, L/r = 640) — a factor of forty. Slenderness, not strength, governs compression members.",
+        "trap": "**The area uses the diameter SQUARED over four**, and forgetting the four doubles or halves the answer. PL/AE with consistent units gives about 4 mm."
       }
     },
     {
@@ -1040,7 +1057,8 @@
       },
       "examTip": {
         "trick": "The Tresca **hexagon** lies inside the von Mises **ellipse**, so Tresca always predicts yielding first. They agree exactly in uniaxial tension and diverge most — by **15.5%** — in pure shear.",
-        "mnemonic": "**Tresca τ_y = 0.5σ_y; von Mises τ_y = 0.577σ_y**, and experiment favours von Mises. Von Mises dominates modern work because its **smooth** surface has no corners to trouble a numerical algorithm. Neither applies to soil or concrete, which need **Mohr–Coulomb** because their strength depends on confinement."
+        "mnemonic": "**Tresca τ_y = 0.5σ_y; von Mises τ_y = 0.577σ_y**, and experiment favours von Mises. Von Mises dominates modern work because its **smooth** surface has no corners to trouble a numerical algorithm. Neither applies to soil or concrete, which need **Mohr–Coulomb** because their strength depends on confinement.",
+        "trap": "**Tresca predicts yield at a lower load than von Mises**, which is what 'more conservative' means. A candidate reading conservative as 'less safe' picks option B."
       }
     },
     {

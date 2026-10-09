@@ -155,7 +155,8 @@
       },
       "examTip": {
         "trick": "**h = 4σcosθ/(γd) = 4(0.073)/(9810 × 0.001) ≈ 0.030 m.** The relation is **h ∝ 1/d**, so a ten-times finer tube gives ten times the rise.",
-        "mnemonic": "**Fine pores, big rise.** In soils: sand 0.1–2 m, **silt 1–10 m**, clay 10 m+. Silt's combination of high rise and workable permeability is exactly what makes it the most **frost-susceptible** soil."
+        "mnemonic": "**Fine pores, big rise.** In soils: sand 0.1–2 m, **silt 1–10 m**, clay 10 m+. Silt's combination of high rise and workable permeability is exactly what makes it the most **frost-susceptible** soil.",
+        "trap": "**Every option is the same figure moved by a power of ten.** Capillary rise is 4σ/(ρgd), and the error is almost always converting the millimetre diameter to metres."
       }
     },
     {
@@ -185,7 +186,8 @@
       },
       "examTip": {
         "trick": "The minus sign is there because pressure **up** means volume **down**; it makes K positive. **Compressibility is 1/K.**",
-        "mnemonic": "**K_water = 2.1 GPa — treat water as incompressible EXCEPT for water hammer.** There the finite K is everything: **c = √(K/ρ) = 1440 m/s**, and Joukowsky gives Δp = ρcΔV. Assume true incompressibility and the wave speed is infinite and the analysis collapses."
+        "mnemonic": "**K_water = 2.1 GPa — treat water as incompressible EXCEPT for water hammer.** There the finite K is everything: **c = √(K/ρ) = 1440 m/s**, and Joukowsky gives Δp = ρcΔV. Assume true incompressibility and the wave speed is infinite and the analysis collapses.",
+        "trap": "**Option A is the RECIPROCAL and carries no minus sign.** Bulk modulus must be positive and must have the units of pressure, which rules out the density options."
       }
     },
     {
@@ -247,7 +249,8 @@
       },
       "examTip": {
         "trick": "A Bingham plastic will not move at all until the stress exceeds **τ_y** — which is why concrete holds its shape after the slump cone lifts and can be placed on a slope.",
-        "mnemonic": "**Vibration temporarily destroys the yield stress** — that is exactly how a poker works. And it is why **over-vibration segregates**: remove τ_y and the heavy aggregate sinks through the paste."
+        "mnemonic": "**Vibration temporarily destroys the yield stress** — that is exactly how a poker works. And it is why **over-vibration segregates**: remove τ_y and the heavy aggregate sinks through the paste.",
+        "trap": "**A dilatant fluid also departs from Newton's law**, which makes it the strongest distractor. The distinguishing feature is the yield stress: toothpaste stays in the tube until squeezed."
       }
     },
     {
@@ -277,7 +280,8 @@
       },
       "examTip": {
         "trick": "Check the units: **Pa·s ÷ kg/m³ = m²/s** ✓ — the units of a diffusivity, because ν IS the diffusivity of momentum.",
-        "mnemonic": "**Air is 55× less viscous than water in DYNAMIC terms but 15× MORE in KINEMATIC terms**, because its density is 800× lower. Use **μ** for shear force, **ν** for Reynolds number."
+        "mnemonic": "**Air is 55× less viscous than water in DYNAMIC terms but 15× MORE in KINEMATIC terms**, because its density is 800× lower. Use **μ** for shear force, **ν** for Reynolds number.",
+        "trap": "**Option D is the reciprocal and option A multiplies where it should divide.** Only μ/ρ gives the units m²/s."
       }
     },
     {
@@ -307,7 +311,8 @@
       },
       "examTip": {
         "trick": "Ideal means **no viscosity and constant density** — so no shear stress ever, no boundary layer, and free slip at a wall.",
-        "mnemonic": "**No viscosity, no drag — which is D'Alembert's paradox**, resolved only by real flow SEPARATING. Ideal theory works well in **accelerating (converging)** flow and badly in **decelerating (diverging)** flow — hence a venturi's steep 20° inlet and gentle 6° outlet."
+        "mnemonic": "**No viscosity, no drag — which is D'Alembert's paradox**, resolved only by real flow SEPARATING. Ideal theory works well in **accelerating (converging)** flow and badly in **decelerating (diverging)** flow — hence a venturi's steep 20° inlet and gentle 6° outlet.",
+        "trap": "**'At rest' is a CONDITION, not a kind of fluid**, and a real fluid at rest is still viscous. An ideal fluid is defined by what it lacks."
       }
     },
     {
@@ -399,7 +404,8 @@
       },
       "examTip": {
         "trick": "A bubble is a **film with two surfaces**, inner and outer, so the surface tension force is doubled: **8σ/d** against the droplet's 4σ/d.",
-        "mnemonic": "**Two surfaces, twice the pressure.** Consequence: connect a small bubble to a large one and the **small one empties into the large**, because its pressure is higher. That is why foam coarsens over time."
+        "mnemonic": "**Two surfaces, twice the pressure.** Consequence: connect a small bubble to a large one and the **small one empties into the large**, because its pressure is higher. That is why foam coarsens over time.",
+        "trap": "**4σ/d is the excess pressure in a DROPLET**, which has one surface. A bubble has an inner and an outer film, so the figure doubles."
       }
     },
     {
@@ -461,7 +467,8 @@
       },
       "examTip": {
         "trick": "If a fluid at rest could sustain shear it would flow, and then it would not be at rest. The two conditions are incompatible.",
-        "mnemonic": "**No shear at rest → pressure acts EQUALLY IN ALL DIRECTIONS (Pascal) and PERPENDICULAR to every surface.** From that single fact follow p = γh, the manometer, and the hydrostatic paradox."
+        "mnemonic": "**No shear at rest → pressure acts EQUALLY IN ALL DIRECTIONS (Pascal) and PERPENDICULAR to every surface.** From that single fact follow p = γh, the manometer, and the hydrostatic paradox.",
+        "trap": "**A fluid at rest certainly carries pressure and its own weight**, which rules out two options. What it cannot resist is shear, which is why it takes the shape of its vessel."
       }
     },
     {
@@ -491,7 +498,8 @@
       },
       "examTip": {
         "trick": "1 MPa (100 m of head) compresses water by **0.05%** — far below the precision of any hydraulic calculation.",
-        "mnemonic": "**Incompressible describes the FLOW, not the fluid.** Drop the assumption for **water hammer** and acoustics. And note **air is treated as incompressible too** below M = 0.3 (about 100 m/s), which covers all civil engineering wind loading."
+        "mnemonic": "**Incompressible describes the FLOW, not the fluid.** Drop the assumption for **water hammer** and acoustics. And note **air is treated as incompressible too** below M = 0.3 (about 100 m/s), which covers all civil engineering wind loading.",
+        "trap": "**'It has no mass' and 'it cannot exert pressure' are both plainly false.** Incompressibility follows from a bulk modulus so large that the volume change is negligible."
       }
     },
     {
@@ -552,7 +560,8 @@
       },
       "examTip": {
         "trick": "**p = γh = 9810 × 5 = 49.05 kPa.** The 50 kPa option comes from g = 10, which is a fine approximation until an exact option is on the list.",
-        "mnemonic": "**10 m of water ≈ 1 bar ≈ 1 atmosphere** — the single most useful number in hydraulics. Use **gauge** pressure for structural design (atmosphere cancels on both faces) and **absolute** for cavitation."
+        "mnemonic": "**10 m of water ≈ 1 bar ≈ 1 atmosphere** — the single most useful number in hydraulics. Use **gauge** pressure for structural design (atmosphere cancels on both faces) and **absolute** for cavitation.",
+        "trap": "**Three options are powers of ten of the depth itself**, which catches a candidate who multiplies by 10 rather than by ρg. The exact figure uses 9.81, not 10."
       }
     },
     {
@@ -613,7 +622,8 @@
       },
       "examTip": {
         "trick": "**h_cp = h̄ + I_G/(Ah̄)**, and the correction term is a positive quantity divided by two positive quantities — so it can never be negative.",
-        "mnemonic": "**Pressure grows with depth, so the resultant is dragged downward.** As the plate is submerged deeper the pressure becomes nearly uniform and the centre of pressure **converges on the centroid**. For a surface-piercing rectangle it sits at **H/3 above the base** — the number every dam calculation uses."
+        "mnemonic": "**Pressure grows with depth, so the resultant is dragged downward.** As the plate is submerged deeper the pressure becomes nearly uniform and the centre of pressure **converges on the centroid**. For a surface-piercing rectangle it sits at **H/3 above the base** — the number every dam calculation uses.",
+        "trap": "**'At the centroid' is where the pressure would act if it were UNIFORM**, and it is the commonest error. Pressure grows with depth, so the resultant is dragged downward."
       }
     },
     {
@@ -643,7 +653,8 @@
       },
       "examTip": {
         "trick": "The whole method is one sign rule: walk from a known pressure to the datum, **ADD γh going DOWN, SUBTRACT going UP**, then equate the two walks.",
-        "mnemonic": "**Down adds, up subtracts.** Choose the datum in **continuous manometer fluid**, usually at the lower of the two mercury surfaces."
+        "mnemonic": "**Down adds, up subtracts.** Choose the datum in **continuous manometer fluid**, usually at the lower of the two mercury surfaces.",
+        "trap": "**Three options describe measuring something other than pressure.** A manometer is read by following the fluid across a level where the pressure must be the same on both sides."
       }
     },
     {
@@ -705,7 +716,8 @@
       },
       "examTip": {
         "trick": "It is just the net vertical pressure force: the bottom is deeper than the top, so it feels more pressure, and the difference integrates to the displaced weight.",
-        "mnemonic": "**Buoyant force acts through the centroid of the DISPLACED VOLUME, not of the body.** Civil application: an **empty basement or tank below the water table will FLOAT** — check uplift with the structure complete but unloaded."
+        "mnemonic": "**Buoyant force acts through the centroid of the DISPLACED VOLUME, not of the body.** Civil application: an **empty basement or tank below the water table will FLOAT** — check uplift with the structure complete but unloaded.",
+        "trap": "**'Weight of the body' is true only when the body FLOATS**, and it is the most-picked wrong answer. Submerged or floating, the buoyancy equals the weight of fluid displaced."
       }
     },
     {
@@ -766,7 +778,8 @@
       },
       "examTip": {
         "trick": "A fully submerged body's displaced volume **cannot change shape**, so B stays fixed in the body and BM = I/V = 0. The metacentre collapses onto B, and the criterion reduces to B above G.",
-        "mnemonic": "**Submerged: B above G. Floating: M above G.** A submarine keeps its batteries in the keel for exactly this reason. The dangerous case is the transition — an **immersed tube tunnel element** being sunk passes through minimum GM precisely when it is least controllable."
+        "mnemonic": "**Submerged: B above G. Floating: M above G.** A submarine keeps its batteries in the keel for exactly this reason. The dangerous case is the transition — an **immersed tube tunnel element** being sunk passes through minimum GM precisely when it is least controllable.",
+        "trap": "**For a FLOATING body the metacentre governs and B may be below G**, which is why this feels wrong. Fully submerged, there is no metacentre and B must be above G."
       }
     },
     {
@@ -827,7 +840,8 @@
       },
       "examTip": {
         "trick": "**Mechanical advantage = area ratio = 500/10 = 50**, so 100 N lifts 5000 N.",
-        "mnemonic": "**Force multiplied, distance divided — work unchanged.** To raise the load 1 mm the small piston travels 50 mm. Practical corollary: **air in the system ruins it**, because air's bulk modulus is 20 000× lower than oil's, so the whole stroke is absorbed squashing the bubble. That is a spongy brake pedal."
+        "mnemonic": "**Force multiplied, distance divided — work unchanged.** To raise the load 1 mm the small piston travels 50 mm. Practical corollary: **air in the system ruins it**, because air's bulk modulus is 20 000× lower than oil's, so the whole stroke is absorbed squashing the bubble. That is a spongy brake pedal.",
+        "trap": "**The ratio of areas is 50, not 5**, so a candidate dividing by 100 instead of 10 lands on 500 N. Pressure is the same on both pistons."
       }
     },
     {
@@ -889,7 +903,8 @@
       },
       "examTip": {
         "trick": "p = γz is **linear in depth**, so the diagram must be a triangle: zero at the surface, γH at the base.",
-        "mnemonic": "**P = ½γH² acting at H/3 above the base.** Note **P ∝ H²** and the **moment ∝ H³** — doubling the depth quadruples the thrust and multiplies the overturning moment eightfold. That is why dam sections grow so fast with height, and why **UPLIFT** (relieved by a drainage gallery) is the force most often underestimated."
+        "mnemonic": "**P = ½γH² acting at H/3 above the base.** Note **P ∝ H²** and the **moment ∝ H³** — doubling the depth quadruples the thrust and multiplies the overturning moment eightfold. That is why dam sections grow so fast with height, and why **UPLIFT** (relieved by a drainage gallery) is the force most often underestimated.",
+        "trap": "**'Uniform at γH' is what the pressure would be if the whole face were at the base.** Hydrostatic pressure grows linearly from the surface, which is a triangle."
       }
     },
     {
@@ -919,7 +934,8 @@
       },
       "examTip": {
         "trick": "The free surface must be **perpendicular to the resultant body force** — the vector sum of g downward and a backward. Hence **tan θ = a/g**.",
-        "mnemonic": "**Water piles up at the BACK when you accelerate.** Companion results: **vertical** acceleration gives p = ρ(g ± a)h — so in **free fall the pressure is zero everywhere**. **Rotation** gives a paraboloid, with the rim rising exactly as much as the centre falls."
+        "mnemonic": "**Water piles up at the BACK when you accelerate.** Companion results: **vertical** acceleration gives p = ρ(g ± a)h — so in **free fall the pressure is zero everywhere**. **Rotation** gives a paraboloid, with the rim rising exactly as much as the centre falls.",
+        "trap": "**Option B is the reciprocal** and would give a near-vertical surface for a small acceleration. The surface tilts just enough for gravity to supply the horizontal force."
       }
     },
     {
@@ -949,7 +965,8 @@
       },
       "examTip": {
         "trick": "Hoop from a diametral cut: pressure force **pDL** resisted by **two** wall thicknesses **2tL**, so **σ = pD/2t**. Longitudinal from an end cut gives **pD/4t** — exactly half.",
-        "mnemonic": "**Hoop is twice longitudinal — so a pipe SPLITS LENGTHWISE.** A **sphere** is pD/4t in every direction, needing **half** a cylinder's thickness, which is why gas storage vessels are spherical. Always design a penstock for static head **plus water hammer**, which often exceeds it."
+        "mnemonic": "**Hoop is twice longitudinal — so a pipe SPLITS LENGTHWISE.** A **sphere** is pD/4t in every direction, needing **half** a cylinder's thickness, which is why gas storage vessels are spherical. Always design a penstock for static head **plus water hammer**, which often exceeds it.",
+        "trap": "**pD is the force on the DIAMETRAL plane**, shared by two walls, which is where the factor of two comes from. Option C confuses the hoop with the longitudinal stress."
       }
     },
     {
@@ -979,7 +996,8 @@
       },
       "examTip": {
         "trick": "**Loss of weight = buoyant force = 200 N; V = 200/9810 = 0.0204 m³.** Shortcut for the specific gravity: **S = W_air/(W_air − W_water) = 500/200 = 2.5** — no volume needed.",
-        "mnemonic": "**S = 2.5 means concrete or stone** — a sanity check on the arithmetic. This is exactly the IS 2386 method for aggregate specific gravity; brush the bubbles off the specimen or the result reads low."
+        "mnemonic": "**S = 2.5 means concrete or stone** — a sanity check on the arithmetic. This is exactly the IS 2386 method for aggregate specific gravity; brush the bubbles off the specimen or the result reads low.",
+        "trap": "**The apparent loss of weight is the buoyancy, 200 N**, not the 300 N or the 500 N. Dividing the wrong figure by ρg gives two of the other options exactly."
       }
     },
     {
@@ -1072,7 +1090,8 @@
       },
       "examTip": {
         "trick": "It is conservation of mass. For constant density it reduces to a purely **volumetric** statement, so the flow rate through every section is the same.",
-        "mnemonic": "**V ∝ 1/A, and for a pipe V₂/V₁ = (D₁/D₂)² — halve the diameter and the velocity QUADRUPLES.** Continuity gives velocities, Bernoulli gives pressures; a varying-section problem needs both."
+        "mnemonic": "**V ∝ 1/A, and for a pipe V₂/V₁ = (D₁/D₂)² — halve the diameter and the velocity QUADRUPLES.** Continuity gives velocities, Bernoulli gives pressures; a varying-section problem needs both.",
+        "trap": "**Options C and D assert that nothing changes**, which would make a varying section pointless. Continuity says the product stays constant, not either factor."
       }
     },
     {
@@ -1165,7 +1184,8 @@
       },
       "examTip": {
         "trick": "Every term is a **length**, which is what lets the equation be drawn as the **HGL and EGL**. The EGL always falls (friction); the HGL may **rise** where the pipe expands.",
-        "mnemonic": "**Use ENERGY where losses are small or known; use MOMENTUM where they are large or unknown.** So Bernoulli fails across a sudden expansion or a hydraulic jump — use momentum there instead."
+        "mnemonic": "**Use ENERGY where losses are small or known; use MOMENTUM where they are large or unknown.** So Bernoulli fails across a sudden expansion or a hydraulic jump — use momentum there instead.",
+        "trap": "**'Every fluid flow without exception' ignores viscosity**, which is what the equation leaves out. Each wrong option drops one of the three conditions."
       }
     },
     {
@@ -1195,7 +1215,8 @@
       },
       "examTip": {
         "trick": "**V²/2g = 16/19.62 = 0.82 m.** Mental shortcut: **V²/20** gets you close enough to pick the option instantly.",
-        "mnemonic": "**1 m/s → 0.05 m; 4 m/s → 0.82 m; 10 m/s → 5.1 m.** The quadratic growth is why design velocities are capped: water mains 0.6–2.0 m/s, sewers minimum 0.6–0.75 for self-cleansing. In an open channel add **α**, which reaches **2.0 on a river with a flood plain**."
+        "mnemonic": "**1 m/s → 0.05 m; 4 m/s → 0.82 m; 10 m/s → 5.1 m.** The quadratic growth is why design velocities are capped: water mains 0.6–2.0 m/s, sewers minimum 0.6–0.75 for self-cleansing. In an open channel add **α**, which reaches **2.0 on a river with a flood plain**.",
+        "trap": "**V²/2g with V = 4 gives 16/19.62.** Forgetting to square, or dividing by g rather than 2g, lands on the neighbouring options."
       }
     },
     {
@@ -1257,7 +1278,8 @@
       },
       "examTip": {
         "trick": "**Re = VD/ν** compares inertia with viscosity. Below 2000 viscosity damps every disturbance; above 4000 disturbances grow.",
-        "mnemonic": "**Almost all civil water flow is turbulent** — 1 m/s in a 100 mm pipe is already Re = 100 000. Laminar flow matters for **groundwater seepage** (which is exactly why **Darcy's law is LINEAR**) and for oil. Note the open-channel critical value is **500**, because R = D/4."
+        "mnemonic": "**Almost all civil water flow is turbulent** — 1 m/s in a 100 mm pipe is already Re = 100 000. Laminar flow matters for **groundwater seepage** (which is exactly why **Darcy's law is LINEAR**) and for oil. Note the open-channel critical value is **500**, because R = D/4.",
+        "trap": "**The options span two orders of magnitude.** The transition from laminar to turbulent in a pipe begins around 2000 and is complete by about 4000."
       }
     },
     {
@@ -1288,7 +1310,8 @@
       },
       "examTip": {
         "trick": "Actual discharge = actual **velocity** × actual **area**, so the two corrections **multiply**. C_v ≈ 0.98 (little friction in a short accelerating flow) and **C_c ≈ 0.62**, so C_d ≈ 0.62 — the contraction does nearly all the damage.",
-        "mnemonic": "**Rounding the entry raises C_d from 0.62 to 0.98** — a 58% capacity gain for nothing but a radius. That is why intakes, culvert entries and pump suction bells are always belled."
+        "mnemonic": "**Rounding the entry raises C_d from 0.62 to 0.98** — a 58% capacity gain for nothing but a radius. That is why intakes, culvert entries and pump suction bells are always belled.",
+        "trap": "**Adding or subtracting two dimensionless coefficients** would allow C_d to exceed one, which is impossible. The jet is both slowed and contracted, so the effects multiply."
       }
     },
     {
@@ -1318,7 +1341,8 @@
       },
       "examTip": {
         "trick": "A tube facing the flow brings it to rest, converting the velocity head into pressure head. The **difference** between stagnation and static is therefore **V²/2g** exactly.",
-        "mnemonic": "**A Pitot tube measures a POINT velocity, not a discharge** — you must traverse the section and integrate. It is also poor below about 1 m/s, since Δh ∝ V². In river gauging the same logic gives the **0.6-depth rule**: a logarithmic profile has its mean at 0.6 of the depth."
+        "mnemonic": "**A Pitot tube measures a POINT velocity, not a discharge** — you must traverse the section and integrate. It is also poor below about 1 m/s, since Δh ∝ V². In river gauging the same logic gives the **0.6-depth rule**: a logarithmic profile has its mean at 0.6 of the depth.",
+        "trap": "**Option C describes a VENTURIMETER**, which measures discharge from a contraction. A Pitot tube brings the flow to rest at its nose and compares that with the static pressure."
       }
     },
     {
@@ -1381,7 +1405,8 @@
       },
       "examTip": {
         "trick": "The laminar profile is **parabolic**, and integrating a paraboloid over the section gives exactly half the peak.",
-        "mnemonic": "**Laminar 0.5, turbulent 0.82.** Turbulent mixing flattens the profile — but makes it **steeper right at the wall**, which is why turbulent friction is higher. Using the wrong factor to convert a centreline Pitot reading into a discharge gives a 64% error."
+        "mnemonic": "**Laminar 0.5, turbulent 0.82.** Turbulent mixing flattens the profile — but makes it **steeper right at the wall**, which is why turbulent friction is higher. Using the wrong factor to convert a centreline Pitot reading into a discharge gives a 64% error.",
+        "trap": "**0.82 is the ratio for TURBULENT flow**, where the profile is much flatter, and it is offered. The laminar parabola averages exactly half its peak."
       }
     },
     {
@@ -1411,7 +1436,8 @@
       },
       "examTip": {
         "trick": "This is one of the few loss coefficients that can be **derived** rather than measured — by combining the momentum and energy equations across the expansion.",
-        "mnemonic": "**Exit into a tank (V₂ → 0) loses the ENTIRE velocity head.** That is the largest single minor loss in most systems and is unavoidable. Note \"minor\" losses are **not minor in short pipework** — they dominate in a pump house."
+        "mnemonic": "**Exit into a tank (V₂ → 0) loses the ENTIRE velocity head.** That is the largest single minor loss in most systems and is unavoidable. Note \"minor\" losses are **not minor in short pipework** — they dominate in a pump house.",
+        "trap": "**Option D subtracts the squares instead of squaring the difference**, which is a different and smaller quantity. The loss is the velocity head of the velocity that was lost."
       }
     },
     {
@@ -1442,7 +1468,8 @@
       },
       "examTip": {
         "trick": "**V = √(2gh) = √98.1 = 9.9 m/s.** Shortcut: **V ≈ 4.43√h**, since √(2g) = 4.43.",
-        "mnemonic": "**Torricelli gives exactly the free-fall speed from height h** — all the potential energy of the head becomes kinetic. **Square root**, so quadrupling the head only doubles the velocity. Time to empty a tank is **twice** what the initial rate suggests."
+        "mnemonic": "**Torricelli gives exactly the free-fall speed from height h** — all the potential energy of the head becomes kinetic. **Square root**, so quadrupling the head only doubles the velocity. Time to empty a tank is **twice** what the initial rate suggests.",
+        "trap": "**√(2gH) with H = 5 gives about 9.9.** Forgetting the 2, or forgetting the square root, produces the other options exactly."
       }
     },
     {
@@ -1473,7 +1500,8 @@
       },
       "examTip": {
         "trick": "Boundary-layer fluid has already been slowed by friction and has little momentum left. An adverse gradient pushes back against it, it stops, and it reverses.",
-        "mnemonic": "**Accelerating flow NEVER separates; decelerating flow may.** That single rule explains the venturi's asymmetry — a steep **20°** inlet and a gentle **6°** diffuser. It also explains why a **golf ball is dimpled**: a turbulent layer carries more momentum near the wall and separates later, giving a narrower wake and less drag."
+        "mnemonic": "**Accelerating flow NEVER separates; decelerating flow may.** That single rule explains the venturi's asymmetry — a steep **20°** inlet and a gentle **6°** diffuser. It also explains why a **golf ball is dimpled**: a turbulent layer carries more momentum near the wall and separates later, giving a narrower wake and less drag.",
+        "trap": "**A FAVOURABLE gradient accelerates the boundary layer and keeps it attached**, which is the opposite case. Separation needs the pressure to be rising in the flow direction."
       }
     },
     {
@@ -1504,7 +1532,8 @@
       },
       "examTip": {
         "trick": "Continuity says the throat is faster; Bernoulli says faster means lower pressure. The two together are the whole principle of differential-pressure flow measurement.",
-        "mnemonic": "**Throat = fast = low pressure.** Which is also why the throat is where **cavitation** starts, and that sets a lower limit on throat size. Venturi C_d ≈ 0.98 with only ~10% permanent loss; an orifice plate is 0.62 with 50–70% loss — cheap to buy, expensive to run."
+        "mnemonic": "**Throat = fast = low pressure.** Which is also why the throat is where **cavitation** starts, and that sets a lower limit on throat size. Venturi C_d ≈ 0.98 with only ~10% permanent loss; an orifice plate is 0.62 with 50–70% loss — cheap to buy, expensive to run.",
+        "trap": "**The throat is where the velocity is HIGHEST**, and Bernoulli trades velocity against pressure. A candidate thinking of the constriction as a squeeze expects the pressure to rise."
       }
     },
     {
@@ -1567,7 +1596,8 @@
       },
       "examTip": {
         "trick": "Velocity is **tangential** to a streamline and **normal** to an equipotential, so the two families must cross at right angles. The square mesh is the check that the net is drawn correctly.",
-        "mnemonic": "**q = kH(N_f/N_d), and COUNT THE SPACES, NOT THE LINES.** The shape factor depends only on geometry, so one net serves any k and any head. Its safety-critical output is the **exit gradient**, checked against i_c ≈ 1 with a factor of **4 to 7** — high, because piping is sudden and self-accelerating."
+        "mnemonic": "**q = kH(N_f/N_d), and COUNT THE SPACES, NOT THE LINES.** The shape factor depends only on geometry, so one net serves any k and any head. Its safety-critical output is the **exit gradient**, checked against i_c ≈ 1 with a factor of **4 to 7** — high, because piping is sudden and self-accelerating.",
+        "trap": "**'Never intersect' is true of streamlines among THEMSELVES**, which is what makes it tempting. The two families cross each other everywhere, and always at right angles."
       }
     },
     {
@@ -1662,7 +1692,8 @@
       },
       "examTip": {
         "trick": "Both pipes join the **same two points**, and each point has one value of head — so the difference, which is the head loss, must be the same for either route.",
-        "mnemonic": "**Series: same Q, add the losses. Parallel: same loss, add the Qs.** Exactly like resistors — except hydraulic resistance is **non-linear** (h ∝ Q²), which is why networks need iteration. Note **Q ∝ D^2.5**, so a half-diameter parallel pipe adds only about 18% capacity."
+        "mnemonic": "**Series: same Q, add the losses. Parallel: same loss, add the Qs.** Exactly like resistors — except hydraulic resistance is **non-linear** (h ∝ Q²), which is why networks need iteration. Note **Q ∝ D^2.5**, so a half-diameter parallel pipe adds only about 18% capacity.",
+        "trap": "**Discharge is what is shared in SERIES**, and the two cases are routinely swapped. Parallel pipes join the same two points, so they must suffer the same head loss."
       }
     },
     {
@@ -1725,7 +1756,8 @@
       },
       "examTip": {
         "trick": "A surge tank **converts a pressure problem into a level problem** — it gives the decelerating water column a free surface to rise into instead of a closed pipe to compress.",
-        "mnemonic": "**It protects only what is UPSTREAM of it**, so put it as close to the turbine as topography allows; the short penstock below still takes the full water hammer and is built strong enough. Thoma's criterion sets the minimum area — too small a tank and the oscillations **grow** instead of damping."
+        "mnemonic": "**It protects only what is UPSTREAM of it**, so put it as close to the turbine as topography allows; the short penstock below still takes the full water hammer and is built strong enough. Thoma's criterion sets the minimum area — too small a tank and the oscillations **grow** instead of damping.",
+        "trap": "**Each wrong option names a real need on the waterway** — head, filtration, storage — and each is met by something else. The surge tank exists for the transient."
       }
     },
     {
@@ -1756,7 +1788,8 @@
       },
       "examTip": {
         "trick": "The **discharge** depends on the difference between the two reservoir levels; the **summit pressure** depends on the summit's height above the supply. Only the second causes trouble.",
-        "mnemonic": "**AIR RELEASE, not cavitation, is usually the practical limit** — dissolved air comes out of solution, collects at the crown, and the siphon slowly strangles itself. Hence an **air valve at every summit**. Practical maximum about 6–7 m at sea level, **5.5 m at Kathmandu**."
+        "mnemonic": "**AIR RELEASE, not cavitation, is usually the practical limit** — dissolved air comes out of solution, collects at the crown, and the siphon slowly strangles itself. Hence an **air valve at every summit**. Practical maximum about 6–7 m at sea level, **5.5 m at Kathmandu**.",
+        "trap": "**The inlet and outlet are both near atmospheric pressure.** Only at the summit is the water lifted above the hydraulic grade line, which is where the pressure can reach vapour pressure."
       }
     },
     {
@@ -1787,7 +1820,8 @@
       },
       "examTip": {
         "trick": "Differentiate **P = γQ(H − kQ²)** and set dP/dQ = 0. You get **kQ² = H/3**, so h_f = H/3.",
-        "mnemonic": "**Maximum POWER occurs at only 66.7% EFFICIENCY** — the two objectives conflict, and you must choose. **Hydropower designs for EFFICIENCY** (penstock loss kept to 5–10%), because the water is a valuable resource. Quick output estimate: **P ≈ 9.81 Q H η kW**."
+        "mnemonic": "**Maximum POWER occurs at only 66.7% EFFICIENCY** — the two objectives conflict, and you must choose. **Hydropower designs for EFFICIENCY** (penstock loss kept to 5–10%), because the water is a valuable resource. Quick output estimate: **P ≈ 9.81 Q H η kW**.",
+        "trap": "**Losing half the head feels like the natural optimum**, which is why that option tempts. Maximising V(H − h_f) with h_f proportional to V² puts the loss at a third."
       }
     },
     {
@@ -1818,7 +1852,8 @@
       },
       "examTip": {
         "trick": "The HGL plots **p/γ + z**. If it lies below the pipe's centreline elevation z, then p/γ must be negative.",
-        "mnemonic": "**The serious risk is CONTAMINATION** — a main at negative pressure passing through polluted ground **draws it IN** through any joint. A positive pressure leaks harmlessly outward; a negative one imports pathogens. Hence codes require a **minimum positive residual head** everywhere, at all times."
+        "mnemonic": "**The serious risk is CONTAMINATION** — a main at negative pressure passing through polluted ground **draws it IN** through any joint. A positive pressure leaks harmlessly outward; a negative one imports pathogens. Hence codes require a **minimum positive residual head** everywhere, at all times.",
+        "trap": "**'Equal to the velocity head' confuses the HGL with the energy line**, which differ by exactly that amount. Below the pipe axis means the gauge pressure is negative."
       }
     },
     {
@@ -1849,7 +1884,8 @@
       },
       "examTip": {
         "trick": "Two independent routes should agree: **fLV²/(2gD)** with V = 1.59 m/s, and **0.0826 fLQ²/D⁵**. Both give **8.07 m** ✓ — computing it twice is the fastest way to catch a slip.",
-        "mnemonic": "**Memorise the constant 0.0826** and work straight from Q, since a specification gives discharge, not velocity. Then sanity-check: 1.59 m/s sits in the 0.6–2.0 m/s design band, and the gradient of 1.6% is reasonable for a main."
+        "mnemonic": "**Memorise the constant 0.0826** and work straight from Q, since a specification gives discharge, not velocity. Then sanity-check: 1.59 m/s sits in the 0.6–2.0 m/s design band, and the gradient of 1.6% is reasonable for a main.",
+        "trap": "**Darcy's loss carries V squared and D to the fifth**, so the diameter must be converted carefully. Using the discharge in place of the velocity is the usual slip."
       }
     },
     {
@@ -1880,7 +1916,8 @@
       },
       "examTip": {
         "trick": "The two conditions are Kirchhoff's laws for pipes: **ΣQ = 0 at every junction** and **Σh_f = 0 round every loop**.",
-        "mnemonic": "**Apply the correction ΔQ to EVERY pipe in the loop** — that keeps continuity satisfied exactly at each iteration, so only the loop condition has to converge. That is the elegance of the method. The **fire-flow case** is the one most often omitted and is frequently what governs."
+        "mnemonic": "**Apply the correction ΔQ to EVERY pipe in the loop** — that keeps continuity satisfied exactly at each iteration, so only the loop condition has to converge. That is the elegance of the method. The **fire-flow case** is the one most often omitted and is frequently what governs.",
+        "trap": "**'Constant pressure throughout' would mean no flow at all.** Hardy Cross balances mass at the junctions and energy around the loops, and iterates until both close."
       }
     },
     {
@@ -1911,7 +1948,8 @@
       },
       "examTip": {
         "trick": "**Δp = ρcΔV** contains **no length term** — the pipe's length does not affect the magnitude, only the **timing**.",
-        "mnemonic": "**Compare the closure time against 2L/c**, the wave's round trip. Faster than that gives the FULL rise however fast you actually go; slower reduces it roughly in proportion. **Plastic pipe has c of 200–500 m/s against steel's 1200**, so it is far more tolerant of surge."
+        "mnemonic": "**Compare the closure time against 2L/c**, the wave's round trip. Faster than that gives the FULL rise however fast you actually go; slower reduces it roughly in proportion. **Plastic pipe has c of 200–500 m/s against steel's 1200**, so it is far more tolerant of surge.",
+        "trap": "**Each wrong option is a real hydraulic expression** — static head, velocity head, friction loss. Water hammer brings in the wave speed, which none of the others contains."
       }
     },
     {
@@ -1942,7 +1980,8 @@
       },
       "examTip": {
         "trick": "Start by **assuming H_J equals the middle reservoir's level** — that is not a guess but a **test**. If Q_in exceeds Q_out, H_J must be higher and the middle reservoir receives; if less, it supplies.",
-        "mnemonic": "**A service reservoir does BOTH, twice a day** — filling at night when the junction head is high, supplying at peak when it falls. So both conditions must be checked, not just one."
+        "mnemonic": "**A service reservoir does BOTH, twice a day** — filling at night when the junction head is high, supplying at peak when it falls. So both conditions must be checked, not just one.",
+        "trap": "**Diameters and lengths fix the RESISTANCE of each branch**, not the direction of flow in any of them. Only the junction head decides whether the middle reservoir fills or empties."
       }
     },
     {
@@ -1973,7 +2012,8 @@
       },
       "examTip": {
         "trick": "Capital cost rises roughly as **D^1.2**; pumping cost falls as **1/D⁵**. The steep second term pushes the optimum to a **larger diameter and lower velocity** than intuition suggests.",
-        "mnemonic": "**Engineers under capital pressure habitually UNDERSIZE rising mains**, and the penalty is paid in electricity every day for fifty years. Typical economic velocity **0.9–1.5 m/s** — but a **sewage** rising main must still reach 0.75 m/s to stay self-cleansing, which pulls the other way."
+        "mnemonic": "**Engineers under capital pressure habitually UNDERSIZE rising mains**, and the penalty is paid in electricity every day for fifty years. Typical economic velocity **0.9–1.5 m/s** — but a **sewage** rising main must still reach 0.75 m/s to stay self-cleansing, which pulls the other way.",
+        "trap": "**'Friction loss reduced to zero' would need an infinite pipe**, which cannot be economical. The optimum balances the pipe's cost against the energy it costs to pump through it."
       }
     },
     {
@@ -2004,7 +2044,8 @@
       },
       "examTip": {
         "trick": "Resistance goes as **1/D⁵**, so in series the **smallest pipe dominates the total** — half the length at two-thirds the diameter can contribute nearly 90% of the resistance.",
-        "mnemonic": "**In series, the smallest pipe controls.** Useful diagnostic: when an existing main underperforms, look for the short small section or the **half-closed valve** (K ≈ 5, worth hundreds of metres of pipe) before considering replacement."
+        "mnemonic": "**In series, the smallest pipe controls.** Useful diagnostic: when an existing main underperforms, look for the short small section or the **half-closed valve** (K ≈ 5, worth hundreds of metres of pipe) before considering replacement.",
+        "trap": "**Replacing part of the larger pipe with a smaller one can only add resistance.** A candidate averaging the two diameters expects the same flow."
       }
     },
     {
@@ -2035,7 +2076,8 @@
       },
       "examTip": {
         "trick": "The equation is **implicit in f**, which is why the Moody diagram survives. It reduces correctly to the two limits: smooth (Re only) and fully rough (k/D only).",
-        "mnemonic": "**\"Smooth\" and \"rough\" describe the FLOW as much as the PIPE** — as Re rises the viscous sublayer thins until the roughness projects through it. That is why the Moody curves go **horizontal** at high Re. Also: a **large pipe is hydraulically smoother** than a small one of the same material, since k/D is smaller."
+        "mnemonic": "**\"Smooth\" and \"rough\" describe the FLOW as much as the PIPE** — as Re rises the viscous sublayer thins until the roughness projects through it. That is why the Moody curves go **horizontal** at high Re. Also: a **large pipe is hydraulically smoother** than a small one of the same material, since k/D is smaller.",
+        "trap": "**The two single-variable options are each true in a LIMITING case** — smooth pipes depend on Re alone, fully rough ones on roughness alone. Colebrook–White spans the transition between them."
       }
     },
     {
@@ -2066,7 +2108,8 @@
       },
       "examTip": {
         "trick": "Compare **f(L/D)** with **ΣK**. At L/D = 1000 and f = 0.02 the friction term is 20, against a typical total K of 2–5 — so the fittings are then under a quarter of the loss and falling.",
-        "mnemonic": "**\"Minor\" is a name, not a promise.** In a pump house or a domestic installation the fittings are MOST of the loss. And on a **pump SUCTION line** they subtract directly from the NPSH, where 1.5 m may be the entire margin against cavitation."
+        "mnemonic": "**\"Minor\" is a name, not a promise.** In a pump house or a domestic installation the fittings are MOST of the loss. And on a **pump SUCTION line** they subtract directly from the NPSH, where 1.5 m may be the entire margin against cavitation.",
+        "trap": "**The options climb by factors of ten**, so the order of magnitude is the question. Minor losses are a few velocity heads, which is negligible only against a very long pipe."
       }
     },
     {
@@ -2097,7 +2140,8 @@
       },
       "examTip": {
         "trick": "Two duties needing two orifice sizes: a **small** one to bleed air against full working pressure, and a **large** one to admit air fast when the main drains.",
-        "mnemonic": "**Air valves at the HIGH points, washouts at the LOW points** — air rises, sediment settles. The large orifice prevents the pipe **COLLAPSING** under external pressure while draining, which is a real failure mode during maintenance. Air valves are also the most neglected fitting on any main."
+        "mnemonic": "**Air valves at the HIGH points, washouts at the LOW points** — air rises, sediment settles. The large orifice prevents the pipe **COLLAPSING** under external pressure while draining, which is a real failure mode during maintenance. Air valves are also the most neglected fitting on any main.",
+        "trap": "**The valve works in BOTH directions**, which is what makes the full answer longer than the others. Letting air back in stops the main collapsing as it empties."
       }
     },
     {
@@ -2160,7 +2204,8 @@
       },
       "examTip": {
         "trick": "**R = A/P = (πD²/4)/(πD) = D/4.**",
-        "mnemonic": "**A pipe running HALF FULL has the SAME R as one running full** — so it carries exactly **half the discharge at the same velocity**. And the discharge maximum is at **94% depth**, not 100%, because beyond that the perimeter grows faster than the area."
+        "mnemonic": "**A pipe running HALF FULL has the SAME R as one running full** — so it carries exactly **half the discharge at the same velocity**. And the discharge maximum is at **94% depth**, not 100%, because beyond that the perimeter grows faster than the area.",
+        "trap": "**D/2 is the RADIUS, which is the most-picked wrong answer.** Hydraulic radius is area over wetted perimeter, and for a full circle that is πD²/4 divided by πD."
       }
     },
     {
@@ -2191,7 +2236,8 @@
       },
       "examTip": {
         "trick": "Most economical means **minimum wetted perimeter** for a given area. Minimising P = A/y + 2y gives **b = 2y**, and then **R = y/2**.",
-        "mnemonic": "**R = y/2 is the signature of EVERY economical section** — rectangle, trapezoid and semicircle alike. The unifying geometry: a semicircle centred on the water surface is tangential to the wetted boundary. Use it as a check on any such answer."
+        "mnemonic": "**R = y/2 is the signature of EVERY economical section** — rectangle, trapezoid and semicircle alike. The unifying geometry: a semicircle centred on the water surface is tangential to the wetted boundary. Use it as a check on any such answer.",
+        "trap": "**'Equal to the depth' is the reflex answer for a square-looking section.** The most economical rectangle is half a square, so the width is twice the depth."
       }
     },
     {
@@ -2222,7 +2268,8 @@
       },
       "examTip": {
         "trick": "**Fr = V/√(gy)** compares the flow speed with the speed of a surface wave. Above 1, the flow outruns its own disturbances.",
-        "mnemonic": "**Subcritical is controlled from DOWNSTREAM; supercritical from UPSTREAM.** That decides where a backwater computation must START — get it backwards and the profile diverges instead of converging. Also: **supercritical → subcritical needs a JUMP** (energy is lost); the reverse happens smoothly."
+        "mnemonic": "**Subcritical is controlled from DOWNSTREAM; supercritical from UPSTREAM.** That decides where a backwater computation must START — get it backwards and the profile diverges instead of converging. Also: **supercritical → subcritical needs a JUMP** (energy is lost); the reverse happens smoothly.",
+        "trap": "**Froude of exactly one is CRITICAL, not supercritical**, and it is offered. Above one the flow is fast and shallow and cannot be influenced from downstream."
       }
     },
     {
@@ -2253,7 +2300,8 @@
       },
       "examTip": {
         "trick": "Set **dE/dy = 0** for E = y + q²/(2gy²) and you get y_c³ = q²/g directly.",
-        "mnemonic": "**y_c depends ONLY on q — not on slope, not on roughness.** That independence is exactly what makes critical flow useful for measurement: a broad-crested weir or flume gives a discharge that does not drift as the channel silts or grows weed. Also **E_c = 1.5 y_c**."
+        "mnemonic": "**y_c depends ONLY on q — not on slope, not on roughness.** That independence is exactly what makes critical flow useful for measurement: a broad-crested weir or flume gives a discharge that does not drift as the channel silts or grows weed. Also **E_c = 1.5 y_c**.",
+        "trap": "**Each option takes a different root or power of the same group.** Check the dimensions of the critical depth: q squared over g has units of length cubed, so the cube root is what is wanted."
       }
     },
     {
@@ -2284,7 +2332,8 @@
       },
       "examTip": {
         "trick": "The direction is fixed by thermodynamics: a jump **dissipates** energy, which is allowed. The reverse would have to **create** it, which is not — so the downward transition happens smoothly and only the upward one is a jump.",
-        "mnemonic": "**Use MOMENTUM, not energy, across a jump** — the loss is large and unknown in advance, but the external forces are small. Avoid designing a stilling basin in the **oscillating range Fr 2.5–4.5**: it throws waves far downstream. Aim for the **steady range 4.5–9**."
+        "mnemonic": "**Use MOMENTUM, not energy, across a jump** — the loss is large and unknown in advance, but the external forces are small. Avoid designing a stilling basin in the **oscillating range Fr 2.5–4.5**: it throws waves far downstream. Aim for the **steady range 4.5–9**.",
+        "trap": "**A jump goes from fast and shallow to slow and deep.** Starting subcritical there is nothing to jump from, which rules out the first option."
       }
     },
     {
@@ -2347,7 +2396,8 @@
       },
       "examTip": {
         "trick": "Integrating √(2gh) over the depth gives h^(3/2) — the velocity varies as √h and the area as h.",
-        "mnemonic": "**Rectangular 3/2, V-notch 5/2.** The V-notch's higher exponent is exactly why it suits **SMALL flows**: a small discharge still produces a readable head. Two practical requirements: the nappe must be **AERATED** (a clinging nappe reads 10% high) and the head at least **30 mm** (below that, surface tension distorts it)."
+        "mnemonic": "**Rectangular 3/2, V-notch 5/2.** The V-notch's higher exponent is exactly why it suits **SMALL flows**: a small discharge still produces a readable head. Two practical requirements: the nappe must be **AERATED** (a clinging nappe reads 10% high) and the head at least **30 mm** (below that, surface tension distorts it).",
+        "trap": "**2.5 is the exponent for a TRIANGULAR notch**, which is offered and belongs to a different weir. The rectangular weir's width does not change with head, so it keeps the 1.5."
       }
     },
     {
@@ -2378,7 +2428,8 @@
       },
       "examTip": {
         "trick": "**q = 6/3 = 2; y_c = (4/9.81)^⅓ = 0.742 m.** Verify instantly with **V_c = √(g y_c)**: 2/0.742 = 2.70 and √(9.81 × 0.742) = 2.70 ✓",
-        "mnemonic": "**Cross-check every critical-depth answer with V_c = √(gy_c).** If the two routes disagree, the cube root went wrong. Flow **near** critical is unstable and wavy, which is why channels are designed away from Fr = 1."
+        "mnemonic": "**Cross-check every critical-depth answer with V_c = √(gy_c).** If the two routes disagree, the cube root went wrong. Flow **near** critical is unstable and wavy, which is why channels are designed away from Fr = 1.",
+        "trap": "**q must be the discharge PER UNIT WIDTH, which is 2, not 6.** Using the total discharge gives a depth well above the answer."
       }
     },
     {
@@ -2409,7 +2460,8 @@
       },
       "examTip": {
         "trick": "Equate Chezy and Manning and R^(1/2) cancels down to **C = R^(1/6)/n**. Note n is in the **denominator** — rougher means lower C.",
-        "mnemonic": "**Manning replaced Chezy because n depends on the SURFACE ALONE, while C also depends on R** — so C must be recomputed every time the depth changes. Behind both lies **τ₀ = γRS**, which is the basis of tractive-force channel design and riprap sizing."
+        "mnemonic": "**Manning replaced Chezy because n depends on the SURFACE ALONE, while C also depends on R** — so C must be recomputed every time the depth changes. Behind both lies **τ₀ = γRS**, which is the basis of tractive-force channel design and riprap sizing.",
+        "trap": "**Option C inverts the relation** and option D drops the radius entirely. Chezy's C must grow as the channel gets larger, which only one option does."
       }
     },
     {
@@ -2504,7 +2556,8 @@
       },
       "examTip": {
         "trick": "Name it from the two comparisons: slope **M**ild (y_n > y_c), and zone **3** (y below both). Zone 3 profiles **increase** downstream, so the depth rises until it reaches the conjugate of the tailwater and jumps.",
-        "mnemonic": "**GVF theory is SINGULAR at y_c** (the denominator 1 − Fr² vanishes), which is precisely why nature needs a discontinuity — the hydraulic jump. The design risk is the jump **SWEEPING OUT** of the paved basin when the tailwater is too low, which undermines the apron."
+        "mnemonic": "**GVF theory is SINGULAR at y_c** (the denominator 1 − Fr² vanishes), which is precisely why nature needs a discontinuity — the hydraulic jump. The design risk is the jump **SWEEPING OUT** of the paved basin when the tailwater is too low, which undermines the apron.",
+        "trap": "**M1 and M2 are the other mild-slope profiles** and S1 belongs to a steep slope. Below a gate the flow is supercritical, which puts the depth below both normal and critical."
       }
     },
     {
@@ -2535,7 +2588,8 @@
       },
       "examTip": {
         "trick": "Two advantages that both matter in irrigation: **low head loss** (head is the scarcest commodity on flat land) and **self-cleansing** (the throat accelerates the flow and flushes silt through).",
-        "mnemonic": "**A weir creates a stilling pool that SILTS UP; a flume does not.** In Nepal's silt-laden rivers that is decisive. A flume also tolerates up to **70% submergence**, where a weir's calibration is destroyed by any submergence at all."
+        "mnemonic": "**A weir creates a stilling pool that SILTS UP; a flume does not.** In Nepal's silt-laden rivers that is decisive. A flume also tolerates up to **70% submergence**, where a weir's calibration is destroyed by any submergence at all.",
+        "trap": "**'Measures more precisely at all heads' overstates it** and 'requires no head measurement' is simply false. The flume's virtue is that it does not pond the channel or trap silt."
       }
     },
     {
@@ -2599,7 +2653,8 @@
       },
       "examTip": {
         "trick": "The best trapezoid is **half a regular hexagon**, which is the closest a straight-sided section can come to the true optimum, a semicircle. And it too gives **R = y/2**.",
-        "mnemonic": "**60° is the theoretical answer but almost never what is built** — an earth channel's side slope is set by **SOIL STABILITY** (1:1 in firm earth, 2:1 in loose sand). The real procedure is: fix the slope from the soil, then optimise within that constraint — which still yields R = y/2."
+        "mnemonic": "**60° is the theoretical answer but almost never what is built** — an earth channel's side slope is set by **SOIL STABILITY** (1:1 in firm earth, 2:1 in loose sand). The real procedure is: fix the slope from the soil, then optimise within that constraint — which still yields R = y/2.",
+        "trap": "**45° looks like the natural compromise** and 90° would be a vertical wall. The most economical trapezoid is half a regular hexagon, whose sides stand at 60°."
       }
     },
     {
@@ -2630,7 +2685,8 @@
       },
       "examTip": {
         "trick": "The denominator **1 − Fr²** vanishes at Fr = 1, so dy/dx → ∞ — a vertical water surface, which is impossible. The theory has broken down because the depth is no longer changing *gradually*.",
-        "mnemonic": "**Reading the SIGNS of numerator and denominator generates all thirteen profiles** — no memorisation needed. Two rules follow: the profile approaches **y_n asymptotically** but crosses **y_c vertically**. Start every computation at a **control** and work in the direction the flow carries information."
+        "mnemonic": "**Reading the SIGNS of numerator and denominator generates all thirteen profiles** — no memorisation needed. Two rules follow: the profile approaches **y_n asymptotically** but crosses **y_c vertically**. Start every computation at a **control** and work in the direction the flow carries information.",
+        "trap": "**Options B and C make the NUMERATOR vanish**, which gives a horizontal water surface rather than a singularity. The denominator is what blows up, at Froude one."
       }
     },
     {
@@ -2661,7 +2717,8 @@
       },
       "examTip": {
         "trick": "Evaporation is from **water and soil surfaces**; transpiration is through **plants**. They are lumped as **evapotranspiration** because they cannot be separated in the field.",
-        "mnemonic": "**P = R + ET + ΔS + G**, and over a year ΔS ≈ 0. Keep **PET** (the climatic demand, if water were freely available) apart from **AET** (what actually happens, limited by soil moisture) — **AET ≤ PET always**, and the gap is what irrigation must supply."
+        "mnemonic": "**P = R + ET + ΔS + G**, and over a year ΔS ≈ 0. Keep **PET** (the climatic demand, if water were freely available) apart from **AET** (what actually happens, limited by soil moisture) — **AET ≤ PET always**, and the gap is what irrigation must supply.",
+        "trap": "**Evaporation is from a free water or soil surface**, which is the companion process and is offered first. Transpiration is specifically through the plant."
       }
     },
     {
@@ -2692,7 +2749,8 @@
       },
       "examTip": {
         "trick": "Perpendicular bisectors between gauges enclose the area nearer to each. It is purely **geometric** — the polygons know nothing about terrain.",
-        "mnemonic": "**Arithmetic mean (crude) → Thiessen (weights gauge SPACING) → Isohyetal (weights spacing AND TERRAIN, most accurate).** In Nepal, orographic effects are enormous — Pokhara 4000 mm against Jomsom 250 mm — so a purely geometric weighting is weak and isohyets drawn by someone who knows the hills are far better. Thiessen's compensating advantage: the weights are computed **once** and reused for every storm."
+        "mnemonic": "**Arithmetic mean (crude) → Thiessen (weights gauge SPACING) → Isohyetal (weights spacing AND TERRAIN, most accurate).** In Nepal, orographic effects are enormous — Pokhara 4000 mm against Jomsom 250 mm — so a purely geometric weighting is weak and isohyets drawn by someone who knows the hills are far better. Thiessen's compensating advantage: the weights are computed **once** and reused for every storm.",
+        "trap": "**Option C describes the ISOHYETAL method** and option B the arithmetic mean — both are real alternatives in the same clause. Thiessen weights by area of influence."
       }
     },
     {
@@ -2723,7 +2781,8 @@
       },
       "examTip": {
         "trick": "Only after **t_c** is the **whole catchment contributing at once**. A shorter storm is more intense but drains a smaller effective area; a longer one covers the area at a lower intensity. The peak is at duration = t_c exactly.",
-        "mnemonic": "**Read I off the IDF curve AT t_c** — using a one-hour or 24-hour intensity instead is the commonest misuse of the formula. Also respect the limit: the rational method is for catchments **under about 25–50 km²** only."
+        "mnemonic": "**Read I off the IDF curve AT t_c** — using a one-hour or 24-hour intensity instead is the commonest misuse of the formula. Also respect the limit: the rational method is for catchments **under about 25–50 km²** only.",
+        "trap": "**'Duration of the design storm' sounds right but is circular.** Only when the storm lasts as long as the time of concentration does the whole catchment contribute at once."
       }
     },
     {
@@ -2818,7 +2877,8 @@
       },
       "examTip": {
         "trick": "**f = f_c + (f₀ − f_c)e^(−kt)** — high at first on dry soil, decaying to the saturated permeability as the pores fill, the clay swells and raindrop impact seals the surface.",
-        "mnemonic": "**Actual infiltration is the LESSER of the capacity and the rainfall intensity** — runoff is the excess. Which is why a short intense burst on dry ground produces **more** runoff than a gentle rain of the same total depth."
+        "mnemonic": "**Actual infiltration is the LESSER of the capacity and the rainfall intensity** — runoff is the excess. Which is why a short intense burst on dry ground produces **more** runoff than a gentle rain of the same total depth.",
+        "trap": "**Infiltration capacity FALLS as the soil wets up**, so the two increasing options have the trend backwards. It decays towards a constant final rate, not to zero."
       }
     },
     {
@@ -2882,7 +2942,8 @@
       },
       "examTip": {
         "trick": "All routing is continuity: **I − O = dS/dt**. What differs is what storage depends on — **outflow alone** for a level-pool reservoir, but **both inflow and outflow** for a river reach, because of the **wedge** under the advancing flood wave.",
-        "mnemonic": "**x = 0 behaves like a reservoir (maximum attenuation); x = 0.5 gives NO attenuation. Natural rivers are 0.2–0.3.** Practical consequence: **straightening or embanking a river removes storage**, so the flood arrives downstream sooner and higher — local works transfer the problem."
+        "mnemonic": "**x = 0 behaves like a reservoir (maximum attenuation); x = 0.5 gives NO attenuation. Natural rivers are 0.2–0.3.** Practical consequence: **straightening or embanking a river removes storage**, so the flood arrives downstream sooner and higher — local works transfer the problem.",
+        "trap": "**Each wrong option names a real hydrological computation.** Muskingum is specifically about how a flood wave changes shape as it travels down a reach."
       }
     },
     {
@@ -2914,7 +2975,8 @@
       },
       "examTip": {
         "trick": "Stage is recorded **continuously and cheaply**; discharge is measured **occasionally and expensively**. The rating curve is what converts one into the other — so its validity is the validity of all the published flow data.",
-        "mnemonic": "**Nepali rivers carry heavy sediment and rework their beds every monsoon**, so a curve more than a season old deserves suspicion. Watch also for the **LOOP rating**: the rising limb carries more discharge at a given stage than the falling limb."
+        "mnemonic": "**Nepali rivers carry heavy sediment and rework their beds every monsoon**, so a curve more than a season old deserves suspicion. Watch also for the **LOOP rating**: the rising limb carries more discharge at a given stage than the falling limb.",
+        "trap": "**'Discharge cannot be measured directly' is false** — it is gauged, which is how the curve is built. The curve shifts because the channel itself changes between floods."
       }
     },
     {
@@ -2945,7 +3007,8 @@
       },
       "examTip": {
         "trick": "**v = ki is LINEAR**, and linear resistance is the signature of laminar flow. Validity is roughly **Re = vd/ν < 1**.",
-        "mnemonic": "**Darcy FAILS in coarse gravel and rockfill**, where the flow turns turbulent — those need a non-linear law. Also remember **v is not the real velocity**: **v_s = v/n**, so water actually travels **2–3× faster**. Use the seepage velocity for contaminant travel times or you will overestimate the time by that factor."
+        "mnemonic": "**Darcy FAILS in coarse gravel and rockfill**, where the flow turns turbulent — those need a non-linear law. Also remember **v is not the real velocity**: **v_s = v/n**, so water actually travels **2–3× faster**. Use the seepage velocity for contaminant travel times or you will overestimate the time by that factor.",
+        "trap": "**'Supercritical' and 'unsteady' belong to open channel flow**, not to seepage. Darcy's linear relation fails once the pore velocity becomes turbulent."
       }
     },
     {
@@ -2977,7 +3040,8 @@
       },
       "examTip": {
         "trick": "For a large dam the consequences of failure are so severe that **no annual probability is acceptable** — so the design abandons statistics and asks what is **physically possible** instead.",
-        "mnemonic": "**Small dam 100-year; intermediate SPF; large dam PMF.** Overtopping is the leading cause of **embankment** dam failure — an earth dam breaches within hours, while a concrete dam tolerates it. In Nepal, **GLOFs** are a separate hazard that flood frequency analysis cannot address at all."
+        "mnemonic": "**Small dam 100-year; intermediate SPF; large dam PMF.** Overtopping is the leading cause of **embankment** dam failure — an earth dam breaches within hours, while a concrete dam tolerates it. In Nepal, **GLOFs** are a separate hazard that flood frequency analysis cannot address at all.",
+        "trap": "**The return-period floods are used for structures whose failure is tolerable.** Where failure would kill, the design flood is not a return period at all but the largest flood physically possible."
       }
     },
     {
@@ -3008,7 +3072,8 @@
       },
       "examTip": {
         "trick": "Split by speed: **overland flow** (hours), **interflow** (intermediate), **base flow** (weeks to months). Direct runoff is the first two; base flow is what keeps a perennial river alive between storms.",
-        "mnemonic": "**The recession limb is shaped by the CATCHMENT, not by the storm** — which is why it is reproducible and why the recession constant is a catchment property. Base flow separation has **no uniquely correct method**; what matters is using the same one to derive a unit hydrograph and to apply it."
+        "mnemonic": "**The recession limb is shaped by the CATCHMENT, not by the storm** — which is why it is reproducible and why the recession constant is a catchment property. Base flow separation has **no uniquely correct method**; what matters is using the same one to derive a unit hydrograph and to apply it.",
+        "trap": "**Overland flow and interflow are both STORM responses**, arriving during or just after the rain. Base flow is what the aquifer releases between storms."
       }
     },
     {
@@ -3039,7 +3104,8 @@
       },
       "examTip": {
         "trick": "**Q = 0.278 C I A = 0.278 × 0.4 × 36 × 25 = 100 m³/s.** Verify from first principles: I = 10⁻⁵ m/s, A = 25 × 10⁶ m², so Q = 0.4 × 250 = 100 ✓",
-        "mnemonic": "**The constant 0.278 is simply 1/3.6** — easier to remember and easier to check. At 25 km² this is at the **upper limit** of the method's validity; beyond about 50 km² use a unit hydrograph or frequency analysis instead."
+        "mnemonic": "**The constant 0.278 is simply 1/3.6** — easier to remember and easier to check. At 25 km² this is at the **upper limit** of the method's validity; beyond about 50 km² use a unit hydrograph or frequency analysis instead.",
+        "trap": "**The rational formula needs consistent units: CIA/3.6 with A in km² and I in mm/h.** Forgetting the 3.6 gives 360, which is offered."
       }
     },
     {
@@ -3070,7 +3136,8 @@
       },
       "examTip": {
         "trick": "A pan **over-reads** because it is small, shallow, metal-sided and exchanges heat through its walls — so the reading is scaled down by about **0.7**.",
-        "mnemonic": "**Pan × 0.7 = lake.** Evaporation is driven by the **vapour pressure DEFICIT** (Dalton), not by temperature alone — so a warm dry windy day evaporates more than a hot humid one. Design lesson: a **deep narrow** reservoir loses far less than a **broad shallow** one of the same volume, because loss scales with surface area."
+        "mnemonic": "**Pan × 0.7 = lake.** Evaporation is driven by the **vapour pressure DEFICIT** (Dalton), not by temperature alone — so a warm dry windy day evaporates more than a hot humid one. Design lesson: a **deep narrow** reservoir loses far less than a **broad shallow** one of the same volume, because loss scales with surface area.",
+        "trap": "**A rain gauge measures what arrives and a current meter the flow velocity.** Only the evaporation pan measures water leaving a free surface."
       }
     },
     {
@@ -3101,7 +3168,8 @@
       },
       "examTip": {
         "trick": "Plot the suspect gauge's cumulative rainfall against the cumulative mean of its neighbours. A **change of slope** marks the year the record became inconsistent — the gauge moved, or trees grew around it.",
-        "mnemonic": "**Correct the EARLIER record to the CURRENT slope**, since the present regime is the one that continues. Crucially, a common **climatic** shift affects both axes and leaves the plot straight — which is exactly what lets the method separate an instrumental artefact from a real trend. Always test homogeneity before claiming a climate trend."
+        "mnemonic": "**Correct the EARLIER record to the CURRENT slope**, since the present regime is the one that continues. Crucially, a common **climatic** shift affects both axes and leaves the plot straight — which is exactly what lets the method separate an instrumental artefact from a real trend. Always test homogeneity before claiming a climate trend.",
+        "trap": "**Each wrong option is a real hydrological procedure.** The double mass curve checks whether a gauge has drifted relative to its neighbours."
       }
     },
     {
@@ -3133,7 +3201,8 @@
       },
       "examTip": {
         "trick": "One cause, two opposite-looking effects: **paving reduces infiltration**, so more water runs off faster (higher, earlier peak) and less reaches the groundwater (lower base flow).",
-        "mnemonic": "**Worse floods AND worse dry-season flows, from the same cause.** That double penalty is why simply enlarging drains makes things worse downstream — it **transfers** the peak rather than reducing it. SUDS (soakaways, permeable paving, detention ponds) restore infiltration instead, addressing both ends at once."
+        "mnemonic": "**Worse floods AND worse dry-season flows, from the same cause.** That double penalty is why simply enlarging drains makes things worse downstream — it **transfers** the peak rather than reducing it. SUDS (soakaways, permeable paving, detention ponds) restore infiltration instead, addressing both ends at once.",
+        "trap": "**Option D keeps the base flow high**, which urbanisation destroys by sealing the infiltrating surface. Less infiltration means more and faster surface runoff."
       }
     },
     {
@@ -3164,7 +3233,8 @@
       },
       "examTip": {
         "trick": "**X_T = X̄ + Kσ** is Chow's general form and works for **every** distribution — only the expression for K changes. For Gumbel, K comes from the reduced variate and the sample size.",
-        "mnemonic": "**Extrapolating a 30-year record to the 100-year flood is already a stretch; to the 1000-year it is speculation.** Confidence intervals widen sharply beyond about twice the record length and are rarely quoted. Two further cautions: **GLOFs are a different population** and must not be pooled with rainfall floods, and **regional (index-flood) analysis** is the best remedy for short records."
+        "mnemonic": "**Extrapolating a 30-year record to the 100-year flood is already a stretch; to the 1000-year it is speculation.** Confidence intervals widen sharply beyond about twice the record length and are rarely quoted. Two further cautions: **GLOFs are a different population** and must not be pooled with rainfall floods, and **regional (index-flood) analysis** is the best remedy for short records.",
+        "trap": "**Options B and C ignore the return period entirely**, which is what the question turns on. Gumbel scales the standard deviation by a factor that grows with the return period."
       }
     }
   ]
