@@ -26,7 +26,7 @@
   {
     "id": "QR-ACiE05-004",
     "chapter": "ACiE05",
-    "fact": "Due to self - weight is permanent action according to the classification of actions by the IS code.",
+    "fact": "Due to self-weight is permanent action according to the classification of actions by the IS code.",
     "verification": {
       "status": "verified"
     }
@@ -82,7 +82,7 @@
   {
     "id": "QR-ACiE05-011",
     "chapter": "ACiE05",
-    "fact": "Panel wall is not a type of load - bearing wall.",
+    "fact": "Panel wall is not a type of load-bearing wall.",
     "verification": {
       "status": "verified"
     }
@@ -210,7 +210,7 @@
   {
     "id": "QR-ACiE05-027",
     "chapter": "ACiE05",
-    "fact": "For masonry built in 1:1: 6 cement - lime - sand mix mortar or equivalent, the horizontal shear stress permissible on the area of a mortar bed joint is 0.15 MPa.",
+    "fact": "For masonry built in 1:1: 6 cement-lime-sand mix mortar or equivalent, the horizontal shear stress permissible on the area of a mortar bed joint is 0.15 MPa.",
     "verification": {
       "status": "verified"
     }
@@ -226,7 +226,7 @@
   {
     "id": "QR-ACiE05-029",
     "chapter": "ACiE05",
-    "fact": "The strength of concrete mainly depends on water - cement ratio.",
+    "fact": "The strength of concrete mainly depends on water-cement ratio.",
     "verification": {
       "status": "verified"
     }
@@ -434,7 +434,7 @@
   {
     "id": "QR-ACiE05-055",
     "chapter": "ACiE05",
-    "fact": "Permissible load in circular column shouldn't exceed the permitted load in square column if equivalent cross - sectional area.",
+    "fact": "Permissible load in circular column shouldn't exceed the permitted load in square column if equivalent cross-sectional area.",
     "verification": {
       "status": "verified"
     }
@@ -458,7 +458,7 @@
   {
     "id": "QR-ACiE05-058",
     "chapter": "ACiE05",
-    "fact": "The minimum cube strength of concrete used for a pre - stressed member, is 350 kg/cm².",
+    "fact": "The minimum cube strength of concrete used for a pre-stressed member, is 350 kg/cm².",
     "verification": {
       "status": "verified"
     }
@@ -498,7 +498,7 @@
   {
     "id": "QR-ACiE05-063",
     "chapter": "ACiE05",
-    "fact": "The purpose of reinforcement in pre - stresssed concrete is to impart initial compressive stress in concrete.",
+    "fact": "The purpose of reinforcement in pre-stresssed concrete is to impart initial compressive stress in concrete.",
     "verification": {
       "status": "verified"
     }
@@ -682,7 +682,7 @@
   {
     "id": "QR-ACiE05-086",
     "chapter": "ACiE05",
-    "fact": "In non - parallel system of seismic design, 100% design seismic force of one direction and X% design seismic force of orthogonal direction is considered. The value of X is 30.",
+    "fact": "In non-parallel system of seismic design, 100% design seismic force of one direction and X% design seismic force of orthogonal direction is considered. The value of X is 30.",
     "verification": {
       "status": "verified"
     }
@@ -1010,7 +1010,7 @@
   {
     "id": "QR-ACiE05-127",
     "chapter": "ACiE05",
-    "fact": "Crushing failure occurs in over - reinforced section",
+    "fact": "Crushing failure occurs in over-reinforced section",
     "verification": {
       "status": "verified"
     }
@@ -1074,7 +1074,7 @@
   {
     "id": "QR-ACiE05-135",
     "chapter": "ACiE05",
-    "fact": "The effect of temperature on a load - carrying three - hinged arch produced no stress.",
+    "fact": "The effect of temperature on a load-carrying three-hinged arch produced no stress.",
     "verification": {
       "status": "verified"
     }
@@ -1122,7 +1122,7 @@
   {
     "id": "QR-ACiE05-141",
     "chapter": "ACiE05",
-    "fact": "The short - term static modulus of elasticity (E) for M25 grade concrete as per IS 456:2000 is 25,000 N/mm².",
+    "fact": "The short-term static modulus of elasticity (E) for M25 grade concrete as per IS 456:2000 is 25,000 N/mm².",
     "verification": {
       "status": "verified"
     }

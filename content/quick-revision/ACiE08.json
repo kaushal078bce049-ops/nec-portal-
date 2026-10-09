@@ -346,7 +346,7 @@
   {
     "id": "QR-ACiE08-044",
     "chapter": "ACiE08",
-    "fact": "The applicability of middle third rule used in the design of structures under combined direct and bending stresses is feasible to rectangular cross - sections.",
+    "fact": "The applicability of middle third rule used in the design of structures under combined direct and bending stresses is feasible to rectangular cross-sections.",
     "verification": {
       "status": "verified"
     }
@@ -354,7 +354,7 @@
   {
     "id": "QR-ACiE08-045",
     "chapter": "ACiE08",
-    "fact": "On the basis of hydraulic design, dam is classified as overflow and non - overflow dam.",
+    "fact": "On the basis of hydraulic design, dam is classified as overflow and non-overflow dam.",
     "verification": {
       "status": "verified"
     }
@@ -570,7 +570,7 @@
   {
     "id": "QR-ACiE08-072",
     "chapter": "ACiE08",
-    "fact": "Pressure at the inlet and outlet of the draft tube shouldn't be less than one - third of atmospheric pressure.",
+    "fact": "Pressure at the inlet and outlet of the draft tube shouldn't be less than one-third of atmospheric pressure.",
     "verification": {
       "status": "verified"
     }
@@ -602,7 +602,7 @@
   {
     "id": "QR-ACiE08-076",
     "chapter": "ACiE08",
-    "fact": "The power output from a hydro - electric power plant depends on three parameters head, discharge, and efficiency of the system.",
+    "fact": "The power output from a hydro-electric power plant depends on three parameters head, discharge, and efficiency of the system.",
     "verification": {
       "status": "verified"
     }
@@ -922,7 +922,7 @@
   {
     "id": "QR-ACiE08-116",
     "chapter": "ACiE08",
-    "fact": "The under - sluice and spillway gates used in the barrage of the Sunkoshi Hydropower Project are radial gates.",
+    "fact": "The under-sluice and spillway gates used in the barrage of the Sunkoshi Hydropower Project are radial gates.",
     "verification": {
       "status": "verified"
     }

@@ -58,7 +58,7 @@
   {
     "id": "QR-ACiE07-008",
     "chapter": "ACiE07",
-    "fact": "Water available for plants is FC - PWP.",
+    "fact": "Water available for plants is FC-PWP.",
     "verification": {
       "status": "verified"
     }
@@ -314,7 +314,7 @@
   {
     "id": "QR-ACiE07-040",
     "chapter": "ACiE07",
-    "fact": "For the design of non - scouring channels in coarse alluviums, the shield's entrainment function should be 0.056.",
+    "fact": "For the design of non-scouring channels in coarse alluviums, the shield's entrainment function should be 0.056.",
     "verification": {
       "status": "verified"
     }
@@ -370,7 +370,7 @@
   {
     "id": "QR-ACiE07-047",
     "chapter": "ACiE07",
-    "fact": "According to the Khosla theory, the exit gradient in the absence of downstream cut - off is infinity.",
+    "fact": "According to the Khosla theory, the exit gradient in the absence of downstream cut-off is infinity.",
     "verification": {
       "status": "verified"
     }
@@ -490,7 +490,7 @@
   {
     "id": "QR-ACiE07-062",
     "chapter": "ACiE07",
-    "fact": "Canal bund is not considered as river - training structure.",
+    "fact": "Canal bund is not considered as river-training structure.",
     "verification": {
       "status": "verified"
     }
@@ -618,7 +618,7 @@
   {
     "id": "QR-ACiE07-078",
     "chapter": "ACiE07",
-    "fact": "In a super - passage, the full supply level (FSL) of a canal is below the drain flood level.",
+    "fact": "In a super-passage, the full supply level (FSL) of a canal is below the drain flood level.",
     "verification": {
       "status": "verified"
     }
@@ -698,7 +698,7 @@
   {
     "id": "QR-ACiE07-088",
     "chapter": "ACiE07",
-    "fact": "The spacing of tile drains to relieve water - logged land is directly proportional to the coefficient of permeability of the soil to be drained.",
+    "fact": "The spacing of tile drains to relieve water-logged land is directly proportional to the coefficient of permeability of the soil to be drained.",
     "verification": {
       "status": "verified"
     }
@@ -1002,7 +1002,7 @@
   {
     "id": "QR-ACiE07-126",
     "chapter": "ACiE07",
-    "fact": "Discharge is NOT considered a geometric cross - sectional parameter of a canal.",
+    "fact": "Discharge is NOT considered a geometric cross-sectional parameter of a canal.",
     "verification": {
       "status": "verified"
     }

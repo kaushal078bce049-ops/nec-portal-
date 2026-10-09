@@ -34,7 +34,7 @@
   {
     "id": "QR-ACiE02-005",
     "chapter": "ACiE02",
-    "fact": "The type of soil which have PI below A - line are organic, high plasticity and low plasticity.",
+    "fact": "The type of soil which have PI below A-line are organic, high plasticity and low plasticity.",
     "verification": {
       "status": "verified"
     }
@@ -66,7 +66,7 @@
   {
     "id": "QR-ACiE02-009",
     "chapter": "ACiE02",
-    "fact": "The sieve size in mm for a soil grain to be a fine - grained soil if it retains on it 75 microns.",
+    "fact": "The sieve size in mm for a soil grain to be a fine-grained soil if it retains on it 75 microns.",
     "verification": {
       "status": "verified"
     }
@@ -82,7 +82,7 @@
   {
     "id": "QR-ACiE02-011",
     "chapter": "ACiE02",
-    "fact": "The valueof the coefficient of uniformity for well - graded sand is greater than 6.",
+    "fact": "The value of the coefficient of uniformity for well-graded sand is greater than 6.",
     "verification": {
       "status": "verified"
     }
@@ -122,7 +122,7 @@
   {
     "id": "QR-ACiE02-016",
     "chapter": "ACiE02",
-    "fact": "Core cutter method is used to measure in - situ density.",
+    "fact": "Core cutter method is used to measure in-situ density.",
     "verification": {
       "status": "verified"
     }
@@ -370,7 +370,7 @@
   {
     "id": "QR-ACiE02-047",
     "chapter": "ACiE02",
-    "fact": "Effective stress failure envelope cannot be obtained by using un - drained test.",
+    "fact": "Effective stress failure envelope cannot be obtained by using un-drained test.",
     "verification": {
       "status": "verified"
     }
@@ -1090,7 +1090,7 @@
   {
     "id": "QR-ACiE02-137",
     "chapter": "ACiE02",
-    "fact": "When the soil is over - consolidated, it results in less settlement.",
+    "fact": "When the soil is over-consolidated, it results in less settlement.",
     "verification": {
       "status": "verified"
     }

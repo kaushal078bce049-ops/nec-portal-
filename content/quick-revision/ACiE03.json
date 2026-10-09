@@ -66,7 +66,7 @@
   {
     "id": "QR-ACiE03-009",
     "chapter": "ACiE03",
-    "fact": "A non - Newtonian fluid is one which doesn't follow Newton's law of viscosity.",
+    "fact": "A non-Newtonian fluid is one which doesn't follow Newton's law of viscosity.",
     "verification": {
       "status": "verified"
     }
@@ -74,7 +74,7 @@
   {
     "id": "QR-ACiE03-010",
     "chapter": "ACiE03",
-    "fact": "Peanut butter is an example of a non - Newtonian fluid.",
+    "fact": "Peanut butter is an example of a non-Newtonian fluid.",
     "verification": {
       "status": "verified"
     }
@@ -250,7 +250,7 @@
   {
     "id": "QR-ACiE03-032",
     "chapter": "ACiE03",
-    "fact": "The incompressibility condition in Navier - stokes equation is ∇ ⋅ u = 0",
+    "fact": "The incompressibility condition in Navier-stokes equation is ∇ ⋅ u = 0",
     "verification": {
       "status": "verified"
     }
@@ -458,7 +458,7 @@
   {
     "id": "QR-ACiE03-058",
     "chapter": "ACiE03",
-    "fact": "The Darcy - Weisbach formula for head loss (hf) due to friction is given by f l v²/(2gd).",
+    "fact": "The Darcy-Weisbach formula for head loss (hf) due to friction is given by f l v²/(2gd).",
     "verification": {
       "status": "verified"
     }
@@ -594,7 +594,7 @@
   {
     "id": "QR-ACiE03-075",
     "chapter": "ACiE03",
-    "fact": "Pitot - static tubes measures velocity at a point of fluid in a stream.",
+    "fact": "Pitot-static tubes measures velocity at a point of fluid in a stream.",
     "verification": {
       "status": "verified"
     }
@@ -642,7 +642,7 @@
   {
     "id": "QR-ACiE03-081",
     "chapter": "ACiE03",
-    "fact": "When the flow in an open channel is gradually varied, the flow is said to be steady non - uniform flow.",
+    "fact": "When the flow in an open channel is gradually varied, the flow is said to be steady non-uniform flow.",
     "verification": {
       "status": "verified"
     }
@@ -738,7 +738,7 @@
   {
     "id": "QR-ACiE03-093",
     "chapter": "ACiE03",
-    "fact": "Discharge - stage relationship is known as rating curve.",
+    "fact": "Discharge-stage relationship is known as rating curve.",
     "verification": {
       "status": "verified"
     }
@@ -746,7 +746,7 @@
   {
     "id": "QR-ACiE03-094",
     "chapter": "ACiE03",
-    "fact": "Precipitation falling during the growing period of a crop that is available to meet the evapo - transpiration needs of the crop is known as effective rainfall.",
+    "fact": "Precipitation falling during the growing period of a crop that is available to meet the evapo-transpiration needs of the crop is known as effective rainfall.",
     "verification": {
       "status": "verified"
     }
@@ -866,7 +866,7 @@
   {
     "id": "QR-ACiE03-109",
     "chapter": "ACiE03",
-    "fact": "The instrument used to measure the gas pressure on the pipe is U - tube manometer.",
+    "fact": "The instrument used to measure the gas pressure on the pipe is U-tube manometer.",
     "verification": {
       "status": "verified"
     }
@@ -970,7 +970,7 @@
   {
     "id": "QR-ACiE03-122",
     "chapter": "ACiE03",
-    "fact": "When water is flowing through a frustum of a cone at a constant rate, the flow is non - uniform and steady.",
+    "fact": "When water is flowing through a frustum of a cone at a constant rate, the flow is non-uniform and steady.",
     "verification": {
       "status": "verified"
     }
@@ -1138,7 +1138,7 @@
   {
     "id": "QR-ACiE03-143",
     "chapter": "ACiE03",
-    "fact": "Water flows steadily down in a vertical pipe of constant cross - section. Neglecting friction according to Bernoulli's equation, pressure decreases with height.",
+    "fact": "Water flows steadily down in a vertical pipe of constant cross-section. Neglecting friction according to Bernoulli's equation, pressure decreases with height.",
     "verification": {
       "status": "verified"
     }

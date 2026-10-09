@@ -418,7 +418,7 @@
   {
     "id": "QR-ACiE04-053",
     "chapter": "ACiE04",
-    "fact": "In a two - hinged arch, the moment will be zero under when the thrust axis and the hinge axis coincide.",
+    "fact": "In a two-hinged arch, the moment will be zero under when the thrust axis and the hinge axis coincide.",
     "verification": {
       "status": "verified"
     }
@@ -682,7 +682,7 @@
   {
     "id": "QR-ACiE04-086",
     "chapter": "ACiE04",
-    "fact": "Self - weight refers to the permanent static load of a structure",
+    "fact": "Self-weight refers to the permanent static load of a structure",
     "verification": {
       "status": "verified"
     }
@@ -730,7 +730,7 @@
   {
     "id": "QR-ACiE04-092",
     "chapter": "ACiE04",
-    "fact": "When a uniformly distributed load, longer than the span of the girder, moves from left to right, then the maximum bending moment at mid - section of span occurs when the uniformly distributed load occupies whole span.",
+    "fact": "When a uniformly distributed load, longer than the span of the girder, moves from left to right, then the maximum bending moment at mid-section of span occurs when the uniformly distributed load occupies whole span.",
     "verification": {
       "status": "verified"
     }
@@ -754,7 +754,7 @@
   {
     "id": "QR-ACiE04-095",
     "chapter": "ACiE04",
-    "fact": "The correct sequence of stress - strain curve is as PL, EL, YP, Breaking Point.",
+    "fact": "The correct sequence of stress-strain curve is as PL, EL, YP, Breaking Point.",
     "verification": {
       "status": "verified"
     }
@@ -882,7 +882,7 @@
   {
     "id": "QR-ACiE04-111",
     "chapter": "ACiE04",
-    "fact": "The shape of idealized stress - strain curve for prestressed concrete as prescribed by IS 456 – 1978 is rectangular parabolic.",
+    "fact": "The shape of idealized stress-strain curve for prestressed concrete as prescribed by IS 456 – 1978 is rectangular parabolic.",
     "verification": {
       "status": "verified"
     }
@@ -890,7 +890,7 @@
   {
     "id": "QR-ACiE04-112",
     "chapter": "ACiE04",
-    "fact": "A rigid - jointed plane frame is stable and statically determinate is 3m + r = 3j.",
+    "fact": "A rigid-jointed plane frame is stable and statically determinate is 3m + r = 3j.",
     "verification": {
       "status": "verified"
     }
@@ -906,7 +906,7 @@
   {
     "id": "QR-ACiE04-114",
     "chapter": "ACiE04",
-    "fact": "A three - hinged arch is hinged at supports end anywhere in arch.",
+    "fact": "A three-hinged arch is hinged at supports end anywhere in arch.",
     "verification": {
       "status": "verified"
     }

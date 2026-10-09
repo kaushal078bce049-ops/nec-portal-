@@ -322,7 +322,7 @@
   {
     "id": "QR-ACiE01-041",
     "chapter": "ACiE01",
-    "fact": "Soundness of cement is done by the apparatus of Le - Chatelier.",
+    "fact": "Soundness of cement is done by the apparatus of Le-Chatelier.",
     "verification": {
       "status": "verified"
     }
@@ -546,7 +546,7 @@
   {
     "id": "QR-ACiE01-069",
     "chapter": "ACiE01",
-    "fact": "The radius of gyration of are ctangular section is proportional to square root of the moment of inertia, square root of the inverse of the area or square root of the moment of inertia divided by area of the section.",
+    "fact": "The radius of gyration of a rectangular section is proportional to square root of the moment of inertia, square root of the inverse of the area or square root of the moment of inertia divided by area of the section.",
     "verification": {
       "status": "verified"
     }
@@ -642,7 +642,7 @@
   {
     "id": "QR-ACiE01-081",
     "chapter": "ACiE01",
-    "fact": "If level is located at mid - point then Cc and Cr error is eliminated. [Cc = Curvature correction and Cr = Refraction correction]",
+    "fact": "If level is located at mid-point then Cc and Cr error is eliminated. [Cc = Curvature correction and Cr = Refraction correction]",
     "verification": {
       "status": "verified"
     }
@@ -1018,7 +1018,7 @@
   {
     "id": "QR-ACiE01-128",
     "chapter": "ACiE01",
-    "fact": "The primary purpose of curing is to reduce the heat loss of concrete that is freshly placed to the atmosphere and reduce the temperature gradient across the cross - section of the concrete.",
+    "fact": "The primary purpose of curing is to reduce the heat loss of concrete that is freshly placed to the atmosphere and reduce the temperature gradient across the cross-section of the concrete.",
     "verification": {
       "status": "verified"
     }
@@ -1146,7 +1146,7 @@
   {
     "id": "QR-ACiE01-144",
     "chapter": "ACiE01",
-    "fact": "Co - ordinate method is the accurate method of plotting traverse area.",
+    "fact": "Co-ordinate method is the accurate method of plotting traverse area.",
     "verification": {
       "status": "verified"
     }
