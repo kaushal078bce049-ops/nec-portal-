@@ -449,7 +449,8 @@
       },
       "examTip": {
         "trick": "This one relation solves most phase problems. Check it at saturation: with **S = 1** it reduces to **e = wG**, which is the standard saturated-soil shortcut.",
-        "mnemonic": "**\"See Sw-GEE\" — eS = wG.** Learn this and the whole phase diagram opens up; almost every other relation can be derived from it plus the definitions."
+        "mnemonic": "**\"See Sw-GEE\" — eS = wG.** Learn this and the whole phase diagram opens up; almost every other relation can be derived from it plus the definitions.",
+        "trap": "**All four options are the same four symbols rearranged.** Check it with a saturated soil: S = 1 gives e = wG, which only one option satisfies."
       }
     },
     {
@@ -510,7 +511,8 @@
       },
       "examTip": {
         "trick": "The full specification matters: a **13 mm groove closure at 25 blows**, with the cup falling **10 mm** each time. Since hitting exactly 25 is luck, the test is run at several water contents and the value read off the **flow curve** at 25.",
-        "mnemonic": "**25 blows, 13 mm closure.** The plastic limit is the quite different 3 mm thread test."
+        "mnemonic": "**25 blows, 13 mm closure.** The plastic limit is the quite different 3 mm thread test.",
+        "trap": "**The options are plausible blow counts and the test uses a range of them.** The liquid limit is defined at exactly 25 blows, which is why the flow curve is plotted."
       }
     },
     {
@@ -602,7 +604,8 @@
       },
       "examTip": {
         "trick": "Check the units: **Pa·s ÷ kg/m³ = m²/s** ✓ — the units of a diffusivity, because ν IS the diffusivity of momentum.",
-        "mnemonic": "**Air is 55× less viscous than water in DYNAMIC terms but 15× MORE in KINEMATIC terms**, because its density is 800× lower. Use **μ** for shear force, **ν** for Reynolds number."
+        "mnemonic": "**Air is 55× less viscous than water in DYNAMIC terms but 15× MORE in KINEMATIC terms**, because its density is 800× lower. Use **μ** for shear force, **ν** for Reynolds number.",
+        "trap": "**Option C is the reciprocal** and option A multiplies where it should divide. Kinematic viscosity has the units m²/s, which no product of μ and ρ can give."
       }
     },
     {
@@ -632,7 +635,8 @@
       },
       "examTip": {
         "trick": "Ideal means **no viscosity and constant density** — so no shear stress ever, no boundary layer, and free slip at a wall.",
-        "mnemonic": "**No viscosity, no drag — which is D'Alembert's paradox**, resolved only by real flow SEPARATING. Ideal theory works well in **accelerating (converging)** flow and badly in **decelerating (diverging)** flow — hence a venturi's steep 20° inlet and gentle 6° outlet."
+        "mnemonic": "**No viscosity, no drag — which is D'Alembert's paradox**, resolved only by real flow SEPARATING. Ideal theory works well in **accelerating (converging)** flow and badly in **decelerating (diverging)** flow — hence a venturi's steep 20° inlet and gentle 6° outlet.",
+        "trap": "**'At rest' describes a CONDITION, not a kind of fluid**, and a real fluid at rest is still viscous. An ideal fluid is defined by lacking viscosity and compressibility."
       }
     },
     {
@@ -786,7 +790,8 @@
       },
       "examTip": {
         "trick": "If a fluid at rest could sustain shear it would flow, and then it would not be at rest. The two conditions are incompatible.",
-        "mnemonic": "**No shear at rest → pressure acts EQUALLY IN ALL DIRECTIONS (Pascal) and PERPENDICULAR to every surface.** From that single fact follow p = γh, the manometer, and the hydrostatic paradox."
+        "mnemonic": "**No shear at rest → pressure acts EQUALLY IN ALL DIRECTIONS (Pascal) and PERPENDICULAR to every surface.** From that single fact follow p = γh, the manometer, and the hydrostatic paradox.",
+        "trap": "**A fluid at rest certainly sustains pressure and its own weight**, which rules out two options. What it cannot resist is shear, which is why it takes the shape of its vessel."
       }
     },
     {
@@ -816,7 +821,8 @@
       },
       "examTip": {
         "trick": "1 MPa (100 m of head) compresses water by **0.05%** — far below the precision of any hydraulic calculation.",
-        "mnemonic": "**Incompressible describes the FLOW, not the fluid.** Drop the assumption for **water hammer** and acoustics. And note **air is treated as incompressible too** below M = 0.3 (about 100 m/s), which covers all civil engineering wind loading."
+        "mnemonic": "**Incompressible describes the FLOW, not the fluid.** Drop the assumption for **water hammer** and acoustics. And note **air is treated as incompressible too** below M = 0.3 (about 100 m/s), which covers all civil engineering wind loading.",
+        "trap": "**'It has no mass' and 'it cannot exert pressure' are both plainly false**, which leaves two real properties. Incompressibility follows from a bulk modulus so large that the volume change is negligible."
       }
     },
     {

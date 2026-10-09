@@ -733,7 +733,8 @@
       },
       "examTip": {
         "trick": "**h = 4σcosθ/(γd) = 4(0.073)/(9810 × 0.001) ≈ 0.030 m.** The relation is **h ∝ 1/d**, so a ten-times finer tube gives ten times the rise.",
-        "mnemonic": "**Fine pores, big rise.** In soils: sand 0.1–2 m, **silt 1–10 m**, clay 10 m+. Silt's combination of high rise and workable permeability is exactly what makes it the most **frost-susceptible** soil."
+        "mnemonic": "**Fine pores, big rise.** In soils: sand 0.1–2 m, **silt 1–10 m**, clay 10 m+. Silt's combination of high rise and workable permeability is exactly what makes it the most **frost-susceptible** soil.",
+        "trap": "**Every option is the same figure shifted by a power of ten.** Capillary rise is 4σ/(ρgd), and the error is almost always in converting the millimetre diameter to metres."
       }
     },
     {
@@ -763,7 +764,8 @@
       },
       "examTip": {
         "trick": "The minus sign is there because pressure **up** means volume **down**; it makes K positive. **Compressibility is 1/K.**",
-        "mnemonic": "**K_water = 2.1 GPa — treat water as incompressible EXCEPT for water hammer.** There the finite K is everything: **c = √(K/ρ) = 1440 m/s**, and Joukowsky gives Δp = ρcΔV. Assume true incompressibility and the wave speed is infinite and the analysis collapses."
+        "mnemonic": "**K_water = 2.1 GPa — treat water as incompressible EXCEPT for water hammer.** There the finite K is everything: **c = √(K/ρ) = 1440 m/s**, and Joukowsky gives Δp = ρcΔV. Assume true incompressibility and the wave speed is infinite and the analysis collapses.",
+        "trap": "**Option A is the RECIPROCAL and carries the wrong sign convention.** Bulk modulus must be positive and must have the units of pressure, which rules out the density options."
       }
     },
     {
