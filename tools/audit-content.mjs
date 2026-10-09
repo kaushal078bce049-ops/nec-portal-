@@ -102,13 +102,37 @@ const CATCH_ALL = /^(all|none|both)\b|\b(of (the )?(above|these)|of them)\b/i;
 const isCatchAll = (o) => CATCH_ALL.test(String(o).replace(/\*\*/g, '').trim());
 
 /** Text that did not survive extraction from a source PDF. */
+/*
+ * Two earlier rules here were measuring the wrong thing and are gone.
+ *
+ * Matching "of" or "to" followed by a letter flagged 436 questions, nearly all
+ * of them the word "off". The damage this was meant to find is specifically a
+ * sentence running into the single-letter symbol that began a formula -- "isi",
+ * "isa", "isk" -- so the rule now requires exactly that shape and excludes the
+ * handful of real three-letter words it would otherwise hit.
+ *
+ * And a double space is not damage: solutions are Markdown, where two trailing
+ * spaces are a line break and column padding inside a table is ordinary.
+ */
+const REAL_THREE = new Set([
+  'ism', 'its', 'ise', 'ash', 'asp', 'ass', 'ask', 'ate', 'are', 'ore', 'ors',
+  'toe', 'ton', 'top', 'tot', 'tow', 'toy', 'tor', 'too', 'tod', 'tog',
+  'off', 'oft', 'bye', 'iso', 'ions',
+]);
+
 function damageIn(text) {
   const out = [];
   const t = String(text);
   if (/[-]/.test(t)) out.push('symbol-font glyph never decoded');
-  if (/\b(?:is|are|of|by|to|as)[a-z](?=\s|\()/.test(t)) out.push('word fused to what followed it');
+  // Lower case only. "ISD" and "Iso" are abbreviations, not a fused "is";
+  // matching case-insensitively flagged eighty-nine of them.
+  for (const m of t.match(/\b(?:is|as|of|to|by)[a-z]\b/g) ?? []) {
+    if (!REAL_THREE.has(m)) {
+      out.push('word fused to the symbol that followed it');
+      break;
+    }
+  }
   if (/[A-Za-z]{2,} - [A-Za-z]{2,}/.test(t)) out.push('spaced hyphen');
-  if (/\s{2,}/.test(t)) out.push('double space');
   if (/\b[A-Za-z]\s+\d{1,2}\s+[A-Za-z]\s+\d{1,2}\b/.test(t)) out.push('division bar lost between subscripts');
   return out;
 }
@@ -206,10 +230,20 @@ for (const q of allQuestions) {
       add('GUESSABLE', 'key-only-catchall', where, 'the key is the only "all/none of the above" option', key);
     }
 
-    // An option so long that it reads as an explanation rather than an answer.
+    /*
+     * An option so long it is unreadable under exam conditions.
+     *
+     * The threshold is high and deliberately not a proxy for the giveaway. What
+     * makes a long option a defect is being long WHILE THE OTHERS ARE SHORT,
+     * which `key-longest` above already measures. Flagging every option over a
+     * modest length punishes the correct fix for that defect -- writing
+     * distractors at the same level of detail as the key -- and this check was
+     * doing exactly that, rising by ten every time fourteen questions were
+     * repaired.
+     */
     opts.forEach((o, i) => {
       const n = String(o).replace(/\*\*/g, '').length;
-      if (n > 95) add('GUESSABLE', 'option-too-long', where, `option ${'ABCD'[i]} runs to ${n} characters`, o);
+      if (n > 170) add('GUESSABLE', 'option-unreadable', where, `option ${'ABCD'[i]} runs to ${n} characters`, o);
     });
   }
 
