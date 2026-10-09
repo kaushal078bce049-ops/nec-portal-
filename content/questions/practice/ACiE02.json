@@ -215,7 +215,8 @@
       },
       "examTip": {
         "trick": "The A-line is drawn as **PI = 0.73(LL − 20)**. Above it the soil is a **clay**; below it a **silt or organic soil**.",
-        "mnemonic": "**Above the A-line is Clay** — and the letters help: C above, M (silt) below. The second letter then comes from the LL: **L below 35, I from 35 to 50, H above 50.**"
+        "mnemonic": "**Above the A-line is Clay** — and the letters help: C above, M (silt) below. The second letter then comes from the LL: **L below 35, I from 35 to 50, H above 50.**",
+        "trap": "**Silt and organic soils plot BELOW the A-line**, which is exactly what the line separates. Peat is not plotted on the chart at all."
       }
     },
     {
@@ -245,7 +246,8 @@
       },
       "examTip": {
         "trick": "The modified test delivers about **4.5 times** the compactive energy of the standard. More energy always pushes the curve **up and to the left**.",
-        "mnemonic": "**More energy: higher and drier.** Every compaction curve behaves this way, which is why the OMC falls as the roller gets heavier."
+        "mnemonic": "**More energy: higher and drier.** Every compaction curve behaves this way, which is why the OMC falls as the roller gets heavier.",
+        "trap": "**Options B and D each get one half right.** More compaction energy drives the soil to a denser state at a drier moisture content, so the two move in opposite directions."
       }
     },
     {
@@ -275,7 +277,8 @@
       },
       "examTip": {
         "trick": "The core cutter has to be **driven in**, so it fails in anything containing gravel or in stiff, dry ground. The sand replacement method only needs a hole, so it works in both.",
-        "mnemonic": "**Core cutter for soft and fine; sand replacement for hard and stony.**"
+        "mnemonic": "**Core cutter for soft and fine; sand replacement for hard and stony.**",
+        "trap": "**Soft fine-grained soil and saturated clay are exactly where the CORE CUTTER works best.** The sand replacement method is for ground a cutter cannot be driven into."
       }
     },
     {
@@ -305,7 +308,8 @@
       },
       "examTip": {
         "trick": "Activity separates clays by **mineralogy**, not merely by how much clay they contain: **inactive below 0.75** (kaolinite), **normal 0.75–1.25** (illite), **active above 1.25** (montmorillonite).",
-        "mnemonic": "**High activity means montmorillonite means trouble** — that is the swelling clay behind black cotton soil and heave damage."
+        "mnemonic": "**High activity means montmorillonite means trouble** — that is the swelling clay behind black cotton soil and heave damage.",
+        "trap": "**Three options are water contents or limits**, which would make activity a ratio of two moisture figures. Activity relates plasticity to how much clay-size material is actually there."
       }
     },
     {
@@ -335,7 +339,8 @@
       },
       "examTip": {
         "trick": "The form guarantees the scale: at the loosest state e = e_max and I_D = 0; at the densest e = e_min and I_D = 1. Any option that fails those two checks is wrong.",
-        "mnemonic": "**Relative density applies only to COHESIONLESS soil.** For clays it is meaningless — use consistency and the liquidity index instead. Bands: 0–15% very loose, 15–35 loose, 35–65 medium, 65–85 dense, 85–100 very dense."
+        "mnemonic": "**Relative density applies only to COHESIONLESS soil.** For clays it is meaningless — use consistency and the liquidity index instead. Bands: 0–15% very loose, 15–35 loose, 35–65 medium, 65–85 dense, 85–100 very dense.",
+        "trap": "**Option A is the complement** and gives zero for the loosest state instead of the densest. Relative density must be 1 when e = e_min."
       }
     },
     {
@@ -365,7 +370,8 @@
       },
       "examTip": {
         "trick": "The pycnometer works by displacement: weigh it with soil and water, then with water alone, and the difference gives the volume the solids occupy. **G is then computed, never read off a dial.**",
-        "mnemonic": "**G for most soils is 2.65–2.75** — quartz sand about 2.65, clays a little higher. A result outside that band means an error, not an exotic soil."
+        "mnemonic": "**G for most soils is 2.65–2.75** — quartz sand about 2.65, clays a little higher. A result outside that band means an error, not an exotic soil.",
+        "trap": "**Casagrande's apparatus gives the liquid limit and the hydrometer the fine grading** — both are soil tests on the same bench. Specific gravity needs a vessel of known volume."
       }
     },
     {
@@ -395,7 +401,8 @@
       },
       "examTip": {
         "trick": "Two sieve sizes anchor the whole classification: **4.75 mm** separates gravel from sand, and **75 micron** separates sand from silt and clay.",
-        "mnemonic": "**4.75 mm and 75 micron.** A soil is coarse-grained if **more than 50%** is retained on the 75 micron sieve."
+        "mnemonic": "**4.75 mm and 75 micron.** A soil is coarse-grained if **more than 50%** is retained on the 75 micron sieve.",
+        "trap": "**4.75 mm separates gravel from sand and 425 micron is the liquid limit sieve** — both are real IS sizes. 75 micron is where the naked eye stops distinguishing grains."
       }
     },
     {
@@ -425,7 +432,8 @@
       },
       "examTip": {
         "trick": "Remoulding destroys the clay's natural structure. The scale runs **1–4 low, 4–8 medium, 8–16 sensitive, above 16 quick**.",
-        "mnemonic": "**Sensitive clay loses its strength when disturbed and slowly gets it back — that recovery is THIXOTROPY.** It is why a driven pile's capacity rises for weeks after driving, and why testing too early understates it."
+        "mnemonic": "**Sensitive clay loses its strength when disturbed and slowly gets it back — that recovery is THIXOTROPY.** It is why a driven pile's capacity rises for weeks after driving, and why testing too early understates it.",
+        "trap": "**Option B is the reciprocal** and would give a sensitivity below one for every clay. Remoulding destroys structure, so the undisturbed value must be on top."
       }
     },
     {
@@ -455,7 +463,8 @@
       },
       "examTip": {
         "trick": "Below 75 micron, sieving is impossible, so the analysis switches to **settling velocity** and Stokes' law. Larger particles fall faster, and the hydrometer reads the changing suspension density.",
-        "mnemonic": "**Sieve the coarse, settle the fine.** The two curves are then joined at 75 micron to make one continuous grading."
+        "mnemonic": "**Sieve the coarse, settle the fine.** The two curves are then joined at 75 micron to make one continuous grading.",
+        "trap": "**Wet sieving WASHES the fines through** but does not grade them, which makes it the strongest distractor. Below 75 micron the sizes are found from settling velocity."
       }
     },
     {
@@ -516,7 +525,8 @@
       },
       "examTip": {
         "trick": "**A_r = (D_o² − D_i²)/D_i² × 100.** Keeping it below 10% limits the soil displaced by the sampler wall, and so limits the disturbance.",
-        "mnemonic": "**Under 10% for undisturbed sampling.** A thick-walled split spoon is around 100% — which is exactly why an SPT sample is a disturbed sample and can never be used for a strength test."
+        "mnemonic": "**Under 10% for undisturbed sampling.** A thick-walled split spoon is around 100% — which is exactly why an SPT sample is a disturbed sample and can never be used for a strength test.",
+        "trap": "**20 and 30 per cent are real limits for other sampling purposes.** Below 10 per cent the tube displaces little enough soil that the sample can be called undisturbed."
       }
     },
     {
@@ -577,7 +587,8 @@
       },
       "examTip": {
         "trick": "Darcy's v is a **fictitious** velocity spread over the whole area; the water actually squeezes through the voids only, so it moves faster by 1/n.",
-        "mnemonic": "**Real water moves 2 to 3 times faster than Darcy says**, since n is typically 0.3–0.5. Use **seepage velocity for contaminant travel times** — using v instead overestimates the time by that factor."
+        "mnemonic": "**Real water moves 2 to 3 times faster than Darcy says**, since n is typically 0.3–0.5. Use **seepage velocity for contaminant travel times** — using v instead overestimates the time by that factor.",
+        "trap": "**Porosity is less than one, so dividing INCREASES the velocity** — which is right, since the water must squeeze through the voids alone. Multiplying gives the slower, wrong answer."
       }
     },
     {
@@ -607,7 +618,8 @@
       },
       "examTip": {
         "trick": "Reason it physically rather than memorising: **parallel to the layers**, water takes the **easiest** path, so the most permeable layer dominates and the average is **arithmetic**. **Perpendicular**, it must cross **every** layer, so the least permeable controls and the average is **harmonic**.",
-        "mnemonic": "**Along the layers, the best one wins (arithmetic). Across them, the worst one wins (harmonic).** Hence k_horizontal is always ≥ k_vertical."
+        "mnemonic": "**Along the layers, the best one wins (arithmetic). Across them, the worst one wins (harmonic).** Hence k_horizontal is always ≥ k_vertical.",
+        "trap": "**The harmonic mean belongs to flow PERPENDICULAR to the layers**, where each layer is a barrier in series. Parallel flow lets the most permeable layer carry most of the water."
       }
     },
     {
@@ -637,7 +649,8 @@
       },
       "examTip": {
         "trick": "In a fine soil the flow through a constant head apparatus would be a few drops an hour — unmeasurable. The falling head test instead measures the **time for the head to drop**, which is long and easy to time precisely.",
-        "mnemonic": "**Constant head for coarse and fast; falling head for fine and slow.** Below about 10⁻⁷ m/s, get k from the consolidation test instead."
+        "mnemonic": "**Constant head for coarse and fast; falling head for fine and slow.** Below about 10⁻⁷ m/s, get k from the consolidation test instead.",
+        "trap": "**Gravel, coarse sand and rockfill all pass water too fast** for a falling head to be timed accurately. The falling head test suits soils where the drop takes minutes or hours."
       }
     },
     {
@@ -698,7 +711,8 @@
       },
       "examTip": {
         "trick": "Derive it: **i_c = (G − 1)/(1 + e)**. With G = 2.65 and e = 0.65 that is 1.65/1.65 = **1.0** — which is why the value is so easy to remember.",
-        "mnemonic": "**Critical gradient ≈ 1.** At that point the upward seepage force equals the submerged weight, σ′ drops to zero, and the sand has no strength at all. Design with a factor of safety of **4 to 7** — high, because piping is sudden and self-accelerating."
+        "mnemonic": "**Critical gradient ≈ 1.** At that point the upward seepage force equals the submerged weight, σ′ drops to zero, and the sand has no strength at all. Design with a factor of safety of **4 to 7** — high, because piping is sudden and self-accelerating.",
+        "trap": "**Option D confuses the critical gradient with the specific gravity that appears in its formula.** With G around 2.65 and e around 0.65, (G − 1)/(1 + e) comes to about one."
       }
     },
     {
@@ -729,7 +743,8 @@
       },
       "examTip": {
         "trick": "Khosla replaced Bligh's crude creep theory with a proper potential-flow solution. The practical outcomes are that the **exit gradient** governs safety and that a **downstream cut-off** is far more effective than a longer horizontal floor.",
-        "mnemonic": "**Bligh counted length; Khosla solved the flow.** Bligh treated vertical and horizontal creep as equally effective — they are not, and structures designed on that basis failed."
+        "mnemonic": "**Bligh counted length; Khosla solved the flow.** Bligh treated vertical and horizontal creep as equally effective — they are not, and structures designed on that basis failed.",
+        "trap": "**Total and weighted creep length are BLIGH's and LANE's criteria** respectively, which Khosla's work superseded. Khosla showed the exit gradient is what actually governs."
       }
     },
     {
@@ -759,7 +774,8 @@
       },
       "examTip": {
         "trick": "Water is essentially incompressible and cannot escape instantly, so at **t = 0** the whole load increment goes into pore pressure: **Δu = Δσ**. As drainage proceeds it transfers to the skeleton, and at **t = ∞**, **Δσ′ = Δσ**.",
-        "mnemonic": "**Load goes to water first, soil last.** That transfer IS consolidation, and settlement is its visible consequence."
+        "mnemonic": "**Load goes to water first, soil last.** That transfer IS consolidation, and settlement is its visible consequence.",
+        "trap": "**'Both equally' is the compromise answer** and is wrong at the instant of loading. Water is far stiffer than the skeleton, so it takes essentially all of it until it can drain."
       }
     },
     {
@@ -789,7 +805,8 @@
       },
       "examTip": {
         "trick": "**t ∝ d²**, where d is the **longest drainage path**. Draining both faces halves d, and halving a squared term divides the time by **four**.",
-        "mnemonic": "**Double drainage, quarter the time.** The same square law is why **vertical drains** work so dramatically — cutting the path from 10 m to 1 m cuts the time by a hundred."
+        "mnemonic": "**Double drainage, quarter the time.** The same square law is why **vertical drains** work so dramatically — cutting the path from 10 m to 1 m cuts the time by a hundred.",
+        "trap": "**'Twice as fast' is the intuitive answer for two drainage faces.** Time varies with the square of the drainage path, so halving the path quarters the time."
       }
     },
     {
@@ -819,7 +836,8 @@
       },
       "examTip": {
         "trick": "OCR = σ′_c/σ′_0. **OCR = 1 normally consolidated; OCR > 1 over-consolidated.** Causes include erosion of overburden, past glaciation, and desiccation.",
-        "mnemonic": "**Over-consolidated clay has been squeezed harder before, so it settles far less now** — it follows the flat **recompression** line until the past maximum is exceeded. Using C_c instead of C_r for an OC clay overestimates settlement several-fold."
+        "mnemonic": "**Over-consolidated clay has been squeezed harder before, so it settles far less now** — it follows the flat **recompression** line until the past maximum is exceeded. Using C_c instead of C_r for an OC clay overestimates settlement several-fold.",
+        "trap": "**Normally consolidated means the two pressures are EQUAL**, and under-consolidated means the present pressure is the greater. Only over-consolidated has the past exceeding the present."
       }
     },
     {
@@ -849,7 +867,8 @@
       },
       "examTip": {
         "trick": "The conventional cut-off is where the added stress falls to about **10–20%** of the applied pressure — below that it contributes little settlement.",
-        "mnemonic": "**Investigate to 1.5–2 B below the footing.** For a pile group the bulb is far deeper, which is why a group settles much more than a single test pile suggests."
+        "mnemonic": "**Investigate to 1.5–2 B below the footing.** For a pile group the bulb is far deeper, which is why a group settles much more than a single test pile suggests.",
+        "trap": "**The options span a factor of twenty.** The usual rule takes the significant depth to where the added stress has fallen to about a tenth of the applied pressure."
       }
     },
     {
@@ -880,7 +899,8 @@
       },
       "examTip": {
         "trick": "The phreatic line is the **top streamline**, and on it the **pore pressure is atmospheric** — so pressure head is zero and the total head equals the elevation. That boundary condition is what makes the flow net solvable.",
-        "mnemonic": "**Keep the phreatic line inside the dam.** If it emerges on the downstream face, the face saturates and sloughs — which is why a downstream filter drain is provided to draw it back down."
+        "mnemonic": "**Keep the phreatic line inside the dam.** If it emerges on the downstream face, the face saturates and sloughs — which is why a downstream filter drain is provided to draw it back down.",
+        "trap": "**The hydraulic grade line and the energy line are PIPE FLOW terms**, and an equipotential line runs across the seepage. The phreatic line is the top of the saturated zone."
       }
     },
     {
@@ -910,7 +930,8 @@
       },
       "examTip": {
         "trick": "Primary consolidation is driven by **pore pressure dissipating**; secondary compression is **creep of the soil skeleton** and continues after the excess pore pressure has gone.",
-        "mnemonic": "**Primary = water leaving. Secondary = the skeleton slowly rearranging.** Usually minor in inorganic clay, but it can **dominate in PEAT and organic soils** — which is why building on peat is treated as a special problem."
+        "mnemonic": "**Primary = water leaving. Secondary = the skeleton slowly rearranging.** Usually minor in inorganic clay, but it can **dominate in PEAT and organic soils** — which is why building on peat is treated as a special problem.",
+        "trap": "**Option D confuses secondary compression with the expulsion of AIR**, which belongs to compaction. Secondary creep happens with the effective stress no longer changing at all."
       }
     },
     {
@@ -971,7 +992,8 @@
       },
       "examTip": {
         "trick": "Read it off the formula: **T_v = c_v t/d²**, and T_v is dimensionless, so c_v must be **d²/t** — length squared over time, that is **m²/year**.",
-        "mnemonic": "**c_v says how FAST; m_v and C_c say how MUCH.** Keeping those two questions apart is the organising idea of consolidation — a clay can be very compressible yet drain quickly, or barely compressible yet take decades."
+        "mnemonic": "**c_v says how FAST; m_v and C_c say how MUCH.** Keeping those two questions apart is the organising idea of consolidation — a clay can be very compressible yet drain quickly, or barely compressible yet take decades.",
+        "trap": "**Option A would make c_v a velocity**, which is the permeability's dimension. The time factor T = c_v t/d² requires c_v to carry length squared over time."
       }
     },
     {
@@ -1001,7 +1023,8 @@
       },
       "examTip": {
         "trick": "Water above the table is held in **tension** by the menisci, so u is negative. Since **σ′ = σ − u**, a negative u makes **σ′ greater than σ**.",
-        "mnemonic": "**Suction makes soil stronger — until it is wetted.** That is exactly the apparent cohesion holding a sandcastle or a trench face in damp sand, and it vanishes completely on saturation. Many trench collapses follow rain for this reason."
+        "mnemonic": "**Suction makes soil stronger — until it is wetted.** That is exactly the apparent cohesion holding a sandcastle or a trench face in damp sand, and it vanishes completely on saturation. Many trench collapses follow rain for this reason.",
+        "trap": "**Option D gets the sign right and the consequence wrong**, which makes it the strongest distractor. Negative pore pressure means effective stress is total stress MINUS a negative, so it rises."
       }
     },
     {
@@ -1031,7 +1054,8 @@
       },
       "examTip": {
         "trick": "It is true by construction — the net is drawn so each field is a curvilinear square, which forces equal head drops. Each drop is **Δh = H/N_d**.",
-        "mnemonic": "**Equal drops, equal flows.** Where the fields get **small**, the gradient is **steep** — which is why the smallest field at the downstream exit is where piping is checked."
+        "mnemonic": "**Equal drops, equal flows.** Where the fields get **small**, the gradient is **steep** — which is why the smallest field at the downstream exit is where piping is checked.",
+        "trap": "**'Greatest near the upstream face' confuses head loss with the SPACING of the lines.** A flow net is drawn so that each drop is equal; the spacing varies instead."
       }
     },
     {
@@ -1061,7 +1085,8 @@
       },
       "examTip": {
         "trick": "Under undrained loading a saturated clay cannot change volume, so the extra confining pressure goes **entirely into pore pressure**. The effective stress is unchanged, so the strength is unchanged — the Mohr envelope is **horizontal**.",
-        "mnemonic": "**φ_u = 0 for saturated clay, undrained.** All Mohr circles have the same diameter, and **c_u = q_u/2**. Note this is a property of the TEST, not of the clay — the same clay has a real φ′ of 20–30° in drained terms."
+        "mnemonic": "**φ_u = 0 for saturated clay, undrained.** All Mohr circles have the same diameter, and **c_u = q_u/2**. Note this is a property of the TEST, not of the clay — the same clay has a real φ′ of 20–30° in drained terms.",
+        "trap": "**'Equal to the effective angle of friction' is what the DRAINED test gives**, and the two are routinely conflated. Under undrained conditions the Mohr circles all have the same diameter."
       }
     },
     {
@@ -1122,7 +1147,8 @@
       },
       "examTip": {
         "trick": "Match the test to the drainage history of the real problem. **UU** = load applied fast on a soil that has not consolidated (end of construction). **CU** = soil consolidated under one condition, then loaded fast (drawdown, staged construction). **CD** = everything slow (long-term slope stability).",
-        "mnemonic": "**Sudden drawdown: the dam has consolidated under the full reservoir, then the water disappears in hours.** Consolidated, then undrained — CU exactly."
+        "mnemonic": "**Sudden drawdown: the dam has consolidated under the full reservoir, then the water disappears in hours.** Consolidated, then undrained — CU exactly.",
+        "trap": "**Option A is the UU test case and option B the CD test case.** Sudden drawdown consolidates the dam under the reservoir and then removes the water quickly, which is exactly CU."
       }
     },
     {
@@ -1152,7 +1178,8 @@
       },
       "examTip": {
         "trick": "In the unconfined test the cell pressure is zero, so σ₃ = 0 and σ₁ = q_u. With **φ_u = 0** the Mohr circle's radius is c_u, and the radius is q_u/2.",
-        "mnemonic": "**c_u = q_u/2 — halve it.** Consistency bands: very soft below 25 kPa, soft 25–50, medium 50–100, stiff 100–200, very stiff above 200."
+        "mnemonic": "**c_u = q_u/2 — halve it.** Consistency bands: very soft below 25 kPa, soft 25–50, medium 50–100, stiff 100–200, very stiff above 200.",
+        "trap": "**The unconfined test has zero confining pressure**, so the Mohr circle runs from 0 to q_u and its radius is the cohesion. Taking q_u as c_u directly is the commonest error."
       }
     },
     {
@@ -1182,7 +1209,8 @@
       },
       "examTip": {
         "trick": "For an infinite slope in dry sand, **F = tan φ/tan β** — the height cancels out entirely and the depth of the slip surface is irrelevant.",
-        "mnemonic": "**Dry sand stands at its angle of repose, whatever its height.** A sand slope is stable if β < φ and unstable if β > φ, full stop. Add seepage parallel to the slope and F is roughly **halved** — which is why sand slopes fail in the monsoon."
+        "mnemonic": "**Dry sand stands at its angle of repose, whatever its height.** A sand slope is stable if β < φ and unstable if β > φ, full stop. Add seepage parallel to the slope and F is roughly **halved** — which is why sand slopes fail in the monsoon.",
+        "trap": "**Three options bring in height or unit weight**, which both cancel out of the analysis for a dry cohesionless slope. The factor of safety reduces to tan φ over tan i."
       }
     },
     {
@@ -1212,7 +1240,8 @@
       },
       "examTip": {
         "trick": "**H_c = 4c/γ**, which is exactly **twice** the depth of the tension crack, 2c/γ. Deriving it from the Rankine active pressure diagram is one line: the negative and positive areas balance at that depth.",
-        "mnemonic": "**4c over gamma — and halve it for the tension crack.** In practice a factor of safety is applied, so an unsupported cut is limited to about **H_c/2**."
+        "mnemonic": "**4c over gamma — and halve it for the tension crack.** In practice a factor of safety is applied, so an unsupported cut is limited to about **H_c/2**.",
+        "trap": "**2c/γ is the depth of the TENSION CRACK**, which is exactly half the critical height, and it is offered. The two are routinely swapped."
       }
     },
     {
@@ -1242,7 +1271,8 @@
       },
       "examTip": {
         "trick": "The ordinary (Fellenius) method ignores the interslice forces entirely and is **conservative by 10–20%**. Bishop satisfies vertical equilibrium of each slice, which recovers most of that.",
-        "mnemonic": "**Fellenius is simple and pessimistic; Bishop is iterative and closer to the truth.** Bishop needs iteration because F appears on both sides of its equation."
+        "mnemonic": "**Fellenius is simple and pessimistic; Bishop is iterative and closer to the truth.** Bishop needs iteration because F appears on both sides of its equation.",
+        "trap": "**'Gives a lower factor of safety' is the wrong way round** — Bishop's method generally gives a higher and more realistic value. Its improvement is satisfying vertical equilibrium slice by slice."
       }
     },
     {
@@ -1273,7 +1303,8 @@
       },
       "examTip": {
         "trick": "Four conditions must coincide: **loose**, **saturated**, **fine sand** (or non-plastic silt), and **cyclic** loading. Remove any one and liquefaction does not occur.",
-        "mnemonic": "**Loose sand CONTRACTS on shearing, so pore pressure RISES until σ′ = 0.** Dense sand dilates and generates *negative* pore pressure, which is why it is safe. This is a live concern for the Kathmandu Valley's saturated silty sands."
+        "mnemonic": "**Loose sand CONTRACTS on shearing, so pore pressure RISES until σ′ = 0.** Dense sand dilates and generates *negative* pore pressure, which is why it is safe. This is a live concern for the Kathmandu Valley's saturated silty sands.",
+        "trap": "**'Dry sand at any density' cannot liquefy at all**, since liquefaction needs pore water to take the load. Dense and over-consolidated soils tend to dilate rather than collapse."
       }
     },
     {
@@ -1303,7 +1334,8 @@
       },
       "examTip": {
         "trick": "The box has to split along its own horizontal plane, which may not be the weakest plane in the soil, and there is no way to seal it — so pore pressure can be neither measured nor controlled.",
-        "mnemonic": "**Shear box: cheap, quick, and blind.** Fine for a drained sand test; use the **triaxial** whenever pore pressure matters, which is whenever clay is involved."
+        "mnemonic": "**Shear box: cheap, quick, and blind.** Fine for a drained sand test; use the **triaxial** whenever pore pressure matters, which is whenever clay is involved.",
+        "trap": "**The shear box works perfectly well on cohesionless soil**, so option A is simply false. Its real faults are the forced failure plane and the inability to control drainage."
       }
     },
     {
@@ -1333,7 +1365,8 @@
       },
       "examTip": {
         "trick": "**Δu = B[Δσ₃ + A(Δσ₁ − Δσ₃)]**. B measures how completely the pore water carries an all-round pressure change; if the voids hold no air, it carries all of it.",
-        "mnemonic": "**B = 1 means fully saturated — and checking B is the standard way to CONFIRM saturation before a triaxial test.** The A parameter varies with soil type: about 1 for soft NC clay, and **negative for dense sand**, which dilates."
+        "mnemonic": "**B = 1 means fully saturated — and checking B is the standard way to CONFIRM saturation before a triaxial test.** The A parameter varies with soil type: about 1 for soft NC clay, and **negative for dense sand**, which dilates.",
+        "trap": "**B measures how much of an all-round stress goes into the pore water.** In a fully saturated soil all of it does, so the value is one; a dry soil would give zero."
       }
     },
     {
@@ -1363,7 +1396,8 @@
       },
       "examTip": {
         "trick": "Water is almost always the culprit, and **σ′ = σ − u** says why: lowering u raises σ′ and therefore raises the shear strength everywhere on the slip surface at once.",
-        "mnemonic": "**Drain it first.** Cheaper than regrading, far cheaper than a retaining structure, and it treats the cause rather than resisting the effect. Surface drains stop infiltration; subsurface drains lower the water table."
+        "mnemonic": "**Drain it first.** Cheaper than regrading, far cheaper than a retaining structure, and it treats the cause rather than resisting the effect. Surface drains stop infiltration; subsurface drains lower the water table.",
+        "trap": "**Walls, grouting and nailing are all real stabilisation measures** and all are expensive. Water is usually what triggered the instability, so removing it is both the cheapest and the most effective."
       }
     },
     {
@@ -1393,7 +1427,8 @@
       },
       "examTip": {
         "trick": "The vane is pushed into the ground and turned, so the clay is **never sampled, transported or trimmed** — which is the whole point for a sensitive clay that would lose most of its strength on handling.",
-        "mnemonic": "**Vane test = strength in place.** Turning the vane further after failure also gives the **remoulded** strength, so a single test yields the **sensitivity** directly."
+        "mnemonic": "**Vane test = strength in place.** Turning the vane further after failure also gives the **remoulded** strength, so a single test yields the **sensitivity** directly.",
+        "trap": "**The vane needs soil soft enough for it to be pushed in and sheared.** Gravel, compacted fill and rock would all shear the vane instead."
       }
     },
     {
@@ -1424,7 +1459,8 @@
       },
       "examTip": {
         "trick": "Dense grains are interlocked and must **ride up over one another** to shear, so the sample tries to expand. Undrained, it cannot — so the pore pressure goes **negative**, σ′ rises, and the sand gets stronger.",
-        "mnemonic": "**Dense dilates and strengthens; loose contracts and liquefies.** This single contrast explains why liquefaction affects loose deposits and never dense ones."
+        "mnemonic": "**Dense dilates and strengthens; loose contracts and liquefies.** This single contrast explains why liquefaction affects loose deposits and never dense ones.",
+        "trap": "**Two options pair dilation with POSITIVE pore pressure or contraction with negative**, which inverts the mechanism. Dense sand must ride up over its own grains to shear, which sucks water in."
       }
     },
     {
@@ -1454,7 +1490,8 @@
       },
       "examTip": {
         "trick": "S_n is **dimensionless** — c, γ and H combine to cancel — which is what lets one chart serve every slope of a given angle and φ.",
-        "mnemonic": "**Taylor's charts give the number from the slope angle and φ; the formula then gives the safe height.** Note H is inversely proportional to S_n, so a small stability number means a tall safe slope."
+        "mnemonic": "**Taylor's charts give the number from the slope angle and φ; the formula then gives the safe height.** Note H is inversely proportional to S_n, so a small stability number means a tall safe slope.",
+        "trap": "**Option C is the reciprocal and would grow as the slope got safer.** The factor of safety belongs in the denominator with the mobilising terms, not with the cohesion."
       }
     },
     {
@@ -1484,7 +1521,8 @@
       },
       "examTip": {
         "trick": "Three named cases, distinguished by where the surface emerges: **face** failure (above the toe), **toe** failure (through the toe — the commonest), **base** failure (below the toe, through the foundation).",
-        "mnemonic": "**Base failure needs a weak layer under the slope**, typically soft clay, and it is favoured by a flat slope on a deep soft stratum. If a hard layer lies close beneath, the surface cannot get down there and toe failure results."
+        "mnemonic": "**Base failure needs a weak layer under the slope**, typically soft clay, and it is favoured by a flat slope on a deep soft stratum. If a hard layer lies close beneath, the surface cannot get down there and toe failure results.",
+        "trap": "**Toe failure passes THROUGH the toe and face failure above it** — the three are distinguished only by where the surface emerges. Base failure goes below the toe entirely."
       }
     },
     {
@@ -1514,7 +1552,8 @@
       },
       "examTip": {
         "trick": "**τ = c + σ tan φ** is the equation of a straight line: **c is the intercept** and **tan φ the slope**. The intercept is by definition the strength when σ = 0.",
-        "mnemonic": "**c is the strength at zero normal stress; φ supplies the strength that grows with confinement.** Pure sand has c = 0 through the origin; saturated clay tested undrained has φ = 0 and a horizontal line."
+        "mnemonic": "**c is the strength at zero normal stress; φ supplies the strength that grows with confinement.** Pure sand has c = 0 through the origin; saturated clay tested undrained has φ = 0 and a horizontal line.",
+        "trap": "**The σ tan φ term is the part proportional to normal stress**, and it is the other half of the same equation. Cohesion is the intercept, present at zero normal stress."
       }
     },
     {
@@ -1544,7 +1583,8 @@
       },
       "examTip": {
         "trick": "Decide by the **timescale of drainage** against the timescale of loading. Permanent works are long-term, so the excess pore pressures have dissipated and the drained parameters apply.",
-        "mnemonic": "**Short term → total stress (c_u, φ_u = 0). Long term → effective stress (c′, φ′).** And note which is critical: for a **CUTTING** the long term is worse (pore pressures rise back to equilibrium after unloading), while for an **EMBANKMENT** the short term is worse. Getting that pairing the wrong way round is a real design error."
+        "mnemonic": "**Short term → total stress (c_u, φ_u = 0). Long term → effective stress (c′, φ′).** And note which is critical: for a **CUTTING** the long term is worse (pore pressures rise back to equilibrium after unloading), while for an **EMBANKMENT** the short term is worse. Getting that pairing the wrong way round is a real design error.",
+        "trap": "**The undrained parameters are for the SHORT term**, when the clay has not yet drained, and they are offered first. Over years the pore pressures equalise, so effective stress governs."
       }
     },
     {
@@ -1605,7 +1645,8 @@
       },
       "examTip": {
         "trick": "The test fails at both ends of the scale. In **gravel** a single stone jams the shoe and gives an absurdly high N; in **very soft clay** the spoon sinks under its own weight and N is meaningless.",
-        "mnemonic": "**Too coarse or too soft and the SPT lies.** Two corrections always apply: **overburden** (N₁) and **dilatancy** in saturated fine sand, where N above 15 is corrected to 15 + ½(N − 15)."
+        "mnemonic": "**Too coarse or too soft and the SPT lies.** Two corrections always apply: **overburden** (N₁) and **dilatancy** in saturated fine sand, where N above 15 is corrected to 15 + ½(N − 15).",
+        "trap": "**The SPT is a standard test in sands and stiff clays**, which is where three of the options sit. Gravel jams the spoon and very soft clay gives almost no blow count at all."
       }
     },
     {
@@ -1635,7 +1676,8 @@
       },
       "examTip": {
         "trick": "It is the same 1.5–2 B as the significant stress depth — the two questions are the same physics. Explore as deep as the footing stresses the ground.",
-        "mnemonic": "**Explore the pressure bulb.** For a pile group, measure from the pile TIPS, not from ground level — and for a raft, B is the whole raft width, which can mean very deep boreholes."
+        "mnemonic": "**Explore the pressure bulb.** For a pile group, measure from the pile TIPS, not from ground level — and for a raft, B is the whole raft width, which can mean very deep boreholes.",
+        "trap": "**The options span a factor of ten.** Exploration must reach the depth at which the added stress has become negligible, which is one and a half to two widths."
       }
     },
     {
@@ -1696,7 +1738,8 @@
       },
       "examTip": {
         "trick": "Two ways to check you have it the right way up: **K_a < 1 < K_p**, and **K_p = 1/K_a**. If your expression gives a number above 1 you have written K_p.",
-        "mnemonic": "**Active has (1 − sin φ) on TOP.** For φ = 30° the numbers are clean: **K_a = 1/3, K_p = 3.** Also **K_a = tan²(45 − φ/2).**"
+        "mnemonic": "**Active has (1 − sin φ) on TOP.** For φ = 30° the numbers are clean: **K_a = 1/3, K_p = 3.** Also **K_a = tan²(45 − φ/2).**",
+        "trap": "**Option B is the PASSIVE coefficient and option D the passive form written as a tangent.** Active pressure is always less than one, which settles it."
       }
     },
     {
@@ -1726,7 +1769,8 @@
       },
       "examTip": {
         "trick": "The pressure diagram is a **triangle** (pressure grows linearly with depth), and a triangle's centroid is at one third of its height from the base.",
-        "mnemonic": "**Triangular pressure → resultant at H/3.** With **P_a = ½K_aγH²**, the overturning moment about the base is P_a × H/3. Note P_a goes as **H²**, so doubling the wall height quadruples the thrust and increases the moment eightfold."
+        "mnemonic": "**Triangular pressure → resultant at H/3.** With **P_a = ½K_aγH²**, the overturning moment about the base is P_a × H/3. Note P_a goes as **H²**, so doubling the wall height quadruples the thrust and increases the moment eightfold.",
+        "trap": "**H/2 would be right for a UNIFORM pressure**, and 2H/3 is the centroid measured from the top. Active pressure grows linearly with depth, so its resultant sits a third up from the base."
       }
     },
     {
@@ -1756,7 +1800,8 @@
       },
       "examTip": {
         "trick": "Set the Rankine active pressure to zero: **σ_a = γzK_a − 2c√K_a = 0** gives **z = 2c/(γ√K_a)** ✓",
-        "mnemonic": "**Tension crack depth is HALF the critical unsupported height (4c/γ√K_a... for φ=0, 2c/γ and 4c/γ).** Soil cannot pull, so the negative block is ignored — and the crack **fills with water**, which is why the design must add a water thrust that is often larger than the earth pressure it replaced."
+        "mnemonic": "**Tension crack depth is HALF the critical unsupported height (4c/γ√K_a... for φ=0, 2c/γ and 4c/γ).** Soil cannot pull, so the negative block is ignored — and the crack **fills with water**, which is why the design must add a water thrust that is often larger than the earth pressure it replaced.",
+        "trap": "**4c/(γ√K_a) is the CRITICAL HEIGHT of an unsupported cut**, exactly twice the crack depth, and it is offered. The two are routinely transposed."
       }
     },
     {
@@ -1786,7 +1831,8 @@
       },
       "examTip": {
         "trick": "Rankine is simpler but assumes a **smooth vertical wall** and a plane backfill surface. Coulomb allows **wall friction δ**, an **inclined back**, and a **sloping surface** — so it is the general theory and Rankine a special case of it.",
-        "mnemonic": "**Rankine: smooth and vertical. Coulomb: rough and any shape.** Wall friction *reduces* the active thrust, so ignoring it is conservative — one reason Rankine survives despite being less general."
+        "mnemonic": "**Rankine: smooth and vertical. Coulomb: rough and any shape.** Wall friction *reduces* the active thrust, so ignoring it is conservative — one reason Rankine survives despite being less general.",
+        "trap": "**Coulomb assumes a PLANE failure surface, not a curved one**, which is option A's error and one of the theory's known limitations. Its advantage is admitting wall friction."
       }
     },
     {
@@ -1816,7 +1862,8 @@
       },
       "examTip": {
         "trick": "Three checks are local to the wall; the fourth looks at the **whole hillside**. A wall can pass every internal check and still ride down the slope on a deeper failure surface that passes underneath it.",
-        "mnemonic": "**Overturning 2.0, sliding 1.5, bearing 3.0, overall slope 1.5.** The overall check is the one most often skipped, and on a Nepali hillside it is frequently the one that governs."
+        "mnemonic": "**Overturning 2.0, sliding 1.5, bearing 3.0, overall slope 1.5.** The overall check is the one most often skipped, and on a Nepali hillside it is frequently the one that governs.",
+        "trap": "**Buckling, fatigue and thermal movement are real failure modes for other members**, not for a gravity retaining wall. Deep-seated slope failure is the one routinely forgotten."
       }
     },
     {
@@ -1877,7 +1924,8 @@
       },
       "examTip": {
         "trick": "The three states depend entirely on **movement**: away from the soil gives **active** (minimum), toward it gives **passive** (maximum), **no movement** gives **at rest** (in between).",
-        "mnemonic": "**No movement, no active state.** **K₀ = 1 − sin φ** for normally consolidated soil — roughly **0.5**, against K_a of about 0.33. Designing a restrained basement wall for active pressure under-designs it by about half."
+        "mnemonic": "**No movement, no active state.** **K₀ = 1 − sin φ** for normally consolidated soil — roughly **0.5**, against K_a of about 0.33. Designing a restrained basement wall for active pressure under-designs it by about half.",
+        "trap": "**Active pressure requires the wall to MOVE AWAY from the soil**, which the floor slabs prevent. A wall that cannot yield attracts the full at-rest pressure."
       }
     },
     {
@@ -1908,7 +1956,8 @@
       },
       "examTip": {
         "trick": "Every property suits the terrain: **flexible** so it tolerates the differential settlement normal on hill ground without cracking; **permeable** so no water pressure can build behind it; **local boulders** so no cement or aggregate has to be hauled up the road.",
-        "mnemonic": "**A gabion bends instead of breaking.** A rigid concrete wall on the same ground cracks at the first settlement, and then fails at the crack."
+        "mnemonic": "**A gabion bends instead of breaking.** A rigid concrete wall on the same ground cracks at the first settlement, and then fails at the crack.",
+        "trap": "**'Permanent and maintenance free' is the opposite of a gabion's character** — the wire mesh corrodes and needs attention. Flexibility and free drainage are what suit it to moving hillsides."
       }
     },
     {
@@ -1938,7 +1987,8 @@
       },
       "examTip": {
         "trick": "The asymmetry is large: the **active** state needs a wall movement of about **0.1–0.4% of H** to mobilise, but the **passive** state needs **2–5% of H** — ten times more, which is far beyond the tolerable movement of a real wall.",
-        "mnemonic": "**Passive resistance arrives too late to help.** And the soil in front is exactly the soil that gets excavated for a service trench. Ignoring it is prudence, not conservatism."
+        "mnemonic": "**Passive resistance arrives too late to help.** And the soil in front is exactly the soil that gets excavated for a service trench. Ignoring it is prudence, not conservatism.",
+        "trap": "**'It cannot be calculated' is false** — passive pressure has a perfectly good theory. It is ignored because the movement needed to mobilise it is more than the structure can tolerate."
       }
     },
     {
@@ -1999,7 +2049,8 @@
       },
       "examTip": {
         "trick": "Seismic refraction and electrical resistivity cover ground **fast and cheaply** and find the shape of the bedrock surface — but they measure a **physical property**, not the soil itself.",
-        "mnemonic": "**Geophysics maps between the boreholes; it never replaces them.** Use it to decide where to drill, then calibrate the interpretation against what the drilling actually finds."
+        "mnemonic": "**Geophysics maps between the boreholes; it never replaces them.** Use it to decide where to drill, then calibrate the interpretation against what the drilling actually finds.",
+        "trap": "**'More accurate than direct sampling' is the opposite of the truth**, and 'a complete replacement for boreholes' overstates it. Geophysics covers ground quickly and must be calibrated against boreholes."
       }
     },
     {
@@ -2029,7 +2080,8 @@
       },
       "examTip": {
         "trick": "The key forces the sliding surface **down into undisturbed soil** instead of along the smooth concrete–soil interface, and it mobilises **passive resistance** on its own face.",
-        "mnemonic": "**A shear key buys sliding resistance, not overturning resistance.** Cast it **monolithically** with the base — a key cast later has a construction joint exactly where the shear must cross."
+        "mnemonic": "**A shear key buys sliding resistance, not overturning resistance.** Cast it **monolithically** with the base — a key cast later has a construction joint exactly where the shear must cross.",
+        "trap": "**A shear key does nothing for bearing pressure or overturning**, which depend on the base width and the weight. It projects into the soil to engage passive resistance against sliding."
       }
     },
     {
@@ -2121,7 +2173,8 @@
       },
       "examTip": {
         "trick": "Note the **K_a is SQUARED** — that is what separates the right option from the plausible ones.",
-        "mnemonic": "**D = (q/γ)K_a².** But in practice this formula rarely governs: **SCOUR** almost always demands a greater depth near any watercourse, and seasonal moisture change governs in expansive soil. Compute it, then check what really controls."
+        "mnemonic": "**D = (q/γ)K_a².** But in practice this formula rarely governs: **SCOUR** almost always demands a greater depth near any watercourse, and seasonal moisture change governs in expansive soil. Compute it, then check what really controls.",
+        "trap": "**Option B inverts the coefficient**, which would give a depth growing with the friction angle — the wrong way round. The bracket is K_a, and it is squared."
       }
     },
     {
@@ -2151,7 +2204,8 @@
       },
       "examTip": {
         "trick": "The ratio is a proxy for the **load transfer mechanism**: a shallow foundation delivers load through its **base**; a deep one adds **shaft friction**, which only becomes significant over many diameters.",
-        "mnemonic": "**D_f/B ≤ 1 is shallow.** Below that ratio the side friction over a depth less than the width contributes almost nothing, so ignoring it is reasonable."
+        "mnemonic": "**D_f/B ≤ 1 is shallow.** Below that ratio the side friction over a depth less than the width contributes almost nothing, so ignoring it is reasonable.",
+        "trap": "**The larger ratios describe DEEP foundations**, which is the classification being distinguished from. Terzaghi's shallow case is depth not greater than width."
       }
     },
     {
@@ -2181,7 +2235,8 @@
       },
       "examTip": {
         "trick": "Once separate footings nearly touch, the separate excavations, formwork and awkward gaps cost more than one continuous slab — which is also structurally better.",
-        "mnemonic": "**Half the plan area is the tipping point.** The raft's second and often decisive benefit is that it **ties the structure together**, cutting *differential* settlement — and it is differential settlement, not total, that cracks buildings."
+        "mnemonic": "**Half the plan area is the tipping point.** The raft's second and often decisive benefit is that it **ties the structure together**, cutting *differential* settlement — and it is differential settlement, not total, that cracks buildings.",
+        "trap": "**The options span most of the range from a tenth to three quarters.** Once the footings would cover about half the site it becomes cheaper to pour one slab than many."
       }
     },
     {
@@ -2241,7 +2296,8 @@
       },
       "examTip": {
         "trick": "Too close and the stress zones overlap so the piles compete for the same soil; too far and the pile cap becomes huge. Practice lands at **3d for friction piles, 2.5d for end bearing** (which deliver load at the tip, so their zones overlap less).",
-        "mnemonic": "**3d friction, 2.5d end bearing, minimum 750 mm.** Group efficiency is **below 1 in clay** (block action) but can **exceed 1 in loose sand**, because driving densifies the soil between the piles."
+        "mnemonic": "**3d friction, 2.5d end bearing, minimum 750 mm.** Group efficiency is **below 1 in clay** (block action) but can **exceed 1 in loose sand**, because driving densifies the soil between the piles.",
+        "trap": "**Spacing closer than about 2.5 diameters makes the group behave as a block** and lose efficiency. The larger spacing offered would waste the pile cap."
       }
     },
     {
@@ -2271,7 +2327,8 @@
       },
       "examTip": {
         "trick": "The name says it: a floating pile reaches nothing solid and is held by the friction of the soil it passes through, as a nail is held in wood.",
-        "mnemonic": "**No firm stratum in reach → float.** Watch the **critical depth** in sand: beyond about **15–20 diameters** the unit tip and shaft resistances stop increasing, so σ′_v N_q applied at great depth grossly overestimates capacity."
+        "mnemonic": "**No firm stratum in reach → float.** Watch the **critical depth** in sand: beyond about **15–20 diameters** the unit tip and shaft resistances stop increasing, so σ′_v N_q applied at great depth grossly overestimates capacity.",
+        "trap": "**'Rock at 3 m depth' is exactly when an END BEARING pile should be used.** A friction pile is the answer when there is nothing firm to reach."
       }
     },
     {
@@ -2301,7 +2358,8 @@
       },
       "examTip": {
         "trick": "The safe load is the **lesser** of two criteria — two thirds of the load at 12 mm settlement, and half the load at a settlement of 10% of the diameter.",
-        "mnemonic": "**12 mm total, 6 mm net (residual).** Both are checked because total settlement includes recoverable elastic shortening of the shaft; only the **net** movement shows the soil has been overstressed. Test too early in sensitive clay and you understate the capacity — thixotropic set-up can double it in weeks."
+        "mnemonic": "**12 mm total, 6 mm net (residual).** Both are checked because total settlement includes recoverable elastic shortening of the shaft; only the **net** movement shows the soil has been overstressed. Test too early in sensitive clay and you understate the capacity — thixotropic set-up can double it in weeks.",
+        "trap": "**The settlement criterion is far tighter than most candidates expect**, which is why the larger figures tempt. The safe load is whichever of the two criteria gives the smaller value."
       }
     },
     {
@@ -2331,7 +2389,8 @@
       },
       "examTip": {
         "trick": "Expansive clay **swells on wetting** and drags a plain shaft **upward**. The bulb anchors the pile by requiring the swelling force to lift the cone of soil above it as well — which it cannot.",
-        "mnemonic": "**The bulb must sit BELOW the active zone** (the depth over which moisture changes seasonally, typically 1.5–3.5 m). Bulb diameter 2–2.5 × shaft; pile spacing 2 × the BULB diameter, not the shaft."
+        "mnemonic": "**The bulb must sit BELOW the active zone** (the depth over which moisture changes seasonally, typically 1.5–3.5 m). Bulb diameter 2–2.5 × shaft; pile spacing 2 × the BULB diameter, not the shaft.",
+        "trap": "**Rock, marine work and deep water are all plausible-sounding pile applications**, and none needs a bulb. The under-ream anchors the pile below the zone where the clay swells and shrinks."
       }
     },
     {
@@ -2394,7 +2453,8 @@
       },
       "examTip": {
         "trick": "The decisive factor is usually the **neighbours**, not the soil. Kathmandu's building stock is largely old unreinforced masonry on shallow foundations, built to the boundary — and driving vibration cracks it.",
-        "mnemonic": "**Bored piles for crowded ground; driven piles for open sites and loose sand** (where driving densifies and helps). Bored piles have their own risks, all of workmanship: **necking, soft toe, and washed-out concrete** — hence casing or bentonite, a cleaned base, and **tremie** placement with the pipe kept buried."
+        "mnemonic": "**Bored piles for crowded ground; driven piles for open sites and loose sand** (where driving densifies and helps). Bored piles have their own risks, all of workmanship: **necking, soft toe, and washed-out concrete** — hence casing or bentonite, a cleaned base, and **tremie** placement with the pipe kept buried.",
+        "trap": "**'Always cheaper' and 'require no reinforcement' are both false.** What recommends boring in a built-up area is that nothing is hammered, so neighbouring buildings are not shaken."
       }
     },
     {
@@ -2424,7 +2484,8 @@
       },
       "examTip": {
         "trick": "A footing bears uniformly **only** when the resultant passes through the centroid of the bearing area. Every combined, strap and trapezoidal footing is a device for arranging exactly that.",
-        "mnemonic": "**Trapezoidal when space is tight at both ends** — put the wide end under the heavier column. And note the structural surprise: a combined footing spans as a beam **loaded upward by the soil**, so the main steel between the columns goes in the **TOP**, opposite to an isolated footing."
+        "mnemonic": "**Trapezoidal when space is tight at both ends** — put the wide end under the heavier column. And note the structural surprise: a combined footing spans as a beam **loaded upward by the soil**, so the main steel between the columns goes in the **TOP**, opposite to an isolated footing.",
+        "trap": "**Making the footing rectangular regardless** would put the centroid off the resultant and tilt the footing. The shape is chosen so the bearing pressure comes out uniform."
       }
     },
     {
@@ -2454,7 +2515,8 @@
       },
       "examTip": {
         "trick": "Excavating removes weight. If the weight removed equals the weight added, the soil below sees **no net increase in pressure** — so a heavy building can sit on ground that could not otherwise carry it.",
-        "mnemonic": "**Dig out as much as you put back.** The check that catches people is **FLOTATION**: an empty basement below the water table will float. Swimming pools and sewage tanks have done exactly that."
+        "mnemonic": "**Dig out as much as you put back.** The check that catches people is **FLOTATION**: an empty basement below the water table will float. Swimming pools and sewage tanks have done exactly that.",
+        "trap": "**Option B describes a PILED foundation**, which transfers rather than compensates. Full compensation means the ground feels no net change of load at all."
       }
     },
     {
@@ -2515,7 +2577,8 @@
       },
       "examTip": {
         "trick": "Every other option names a different pile *function* — end bearing, tension, sheet. Compaction piles are **ground improvement**, not load transfer; the structure may then sit on a shallow foundation on the improved ground.",
-        "mnemonic": "**Granular soil → DENSIFY. Soft clay → CONSOLIDATE or REINFORCE.** Vibro-compaction on clay achieves nothing, because clay cannot be densified by vibration. **Stone columns** are the liquefaction remedy of choice — they densify, drain and reinforce at once."
+        "mnemonic": "**Granular soil → DENSIFY. Soft clay → CONSOLIDATE or REINFORCE.** Vibro-compaction on clay achieves nothing, because clay cannot be densified by vibration. **Stone columns** are the liquefaction remedy of choice — they densify, drain and reinforce at once.",
+        "trap": "**Carrying load to depth and resisting uplift are what OTHER piles do**, and both are offered. A compaction pile improves the soil; the pile itself is incidental."
       }
     },
     {
@@ -2576,7 +2639,8 @@
       },
       "examTip": {
         "trick": "Both mechanisms must be checked because either can govern: **n × individual capacity**, or the **block** (perimeter shear plus base bearing of the whole group as one pier). For a close group in soft clay the block value is usually smaller.",
-        "mnemonic": "**Individual capacity grows with n; block perimeter grows only with √area.** So the bigger the group, the more likely the block governs. Separately, remember a **group SETTLES far more than a single test pile** — its stress bulb reaches much deeper (equivalent raft at ⅔ the pile length)."
+        "mnemonic": "**Individual capacity grows with n; block perimeter grows only with √area.** So the bigger the group, the more likely the block governs. Separately, remember a **group SETTLES far more than a single test pile** — its stress bulb reaches much deeper (equivalent raft at ⅔ the pile length).",
+        "trap": "**'The block capacity only, always' overstates it** — for widely spaced piles the individual sum governs. The design must take whichever is smaller."
       }
     },
     {
@@ -2606,7 +2670,8 @@
       },
       "examTip": {
         "trick": "Read the three terms by what each depends on: **c** (cohesion), **D_f** (depth/surcharge), **B** (width/self-weight of the wedge).",
-        "mnemonic": "**For pure clay N_γ = 0, so bearing capacity is INDEPENDENT of footing width.** Widening a footing on clay carries more total load but not more pressure. On sand the width term is everything."
+        "mnemonic": "**For pure clay N_γ = 0, so bearing capacity is INDEPENDENT of footing width.** Widening a footing on clay carries more total load but not more pressure. On sand the width term is everything.",
+        "trap": "**Each term is offered as the subject of another option**, so the equation has to be read term by term. The B in the third term is the footing width, which brings in the wedge's own weight."
       }
     },
     {
@@ -2636,7 +2701,8 @@
       },
       "examTip": {
         "trick": "Three modes by density: **general** (dense — sudden, clear peak, visible heave), **local** (medium), **punching** (very loose/soft — no heave, no peak at all).",
-        "mnemonic": "**General shear gives warning; punching gives none.** Where punching applies there is no identifiable ultimate load, so the design criterion becomes **SETTLEMENT**, not capacity."
+        "mnemonic": "**General shear gives warning; punching gives none.** Where punching applies there is no identifiable ultimate load, so the design criterion becomes **SETTLEMENT**, not capacity.",
+        "trap": "**Option C describes PUNCHING shear**, which is the failure mode of loose soil, and option B local shear. General shear is the one with a clear surface and visible heave."
       }
     },
     {
@@ -2728,7 +2794,8 @@
       },
       "examTip": {
         "trick": "Sand's capacity depends entirely on γ, and below the water table the **effective** unit weight applies: **γ′ ≈ 10 against 18–20 kN/m³** — about half.",
-        "mnemonic": "**Water halves a sand's bearing capacity, and barely touches a clay's** (undrained c_u does not care about the water table in the short term). Design on the **worst credible** water table, not the one found on the day of the survey — in Nepal the seasonal swing is large."
+        "mnemonic": "**Water halves a sand's bearing capacity, and barely touches a clay's** (undrained c_u does not care about the water table in the short term). Design on the **worst credible** water table, not the one found on the day of the survey — in Nepal the seasonal swing is large.",
+        "trap": "**'No reduction occurs' ignores that the effective unit weight is roughly halved** when the soil becomes submerged. Both the surcharge and the width terms fall with it."
       }
     },
     {
