@@ -32,7 +32,8 @@
       },
       "examTip": {
         "trick": "**COD is ALWAYS greater than BOD** — chemical oxidation attacks everything, while biological oxidation reaches only the biodegradable fraction. So the ratio must exceed 1, which kills any option below it.",
-        "mnemonic": "**Domestic sewage 1.25–1.5; industrial effluent much higher** (2–5 or more, because of non-biodegradable organics). A **rising COD/BOD ratio is itself a warning** that industrial waste is entering a domestic sewer."
+        "mnemonic": "**Domestic sewage 1.25–1.5; industrial effluent much higher** (2–5 or more, because of non-biodegradable organics). A **rising COD/BOD ratio is itself a warning** that industrial waste is entering a domestic sewer.",
+        "trap": "**2.5 to 5 is the ratio for an INDUSTRIAL effluent**, where much of the load resists biological attack. Domestic sewage is largely biodegradable, so the two figures stay close."
       }
     },
     {
@@ -61,7 +62,8 @@
       },
       "examTip": {
         "trick": "Timber's slenderness is checked on **S/d** (length over least dimension), not on L/r as for steel. Solid columns are limited to **50**, and box or built-up columns to 40.",
-        "mnemonic": "**Timber 50, and it is checked on the LEAST lateral dimension.** Beyond that limit the column is treated as unusable rather than merely derated — timber's variability makes very slender members unreliable."
+        "mnemonic": "**Timber 50, and it is checked on the LEAST lateral dimension.** Beyond that limit the column is treated as unusable rather than merely derated — timber's variability makes very slender members unreliable.",
+        "trap": "**50 is for a SOLID column; a built-up one is allowed more.** The options run in even 25s, so the figure has to be recalled rather than reasoned."
       }
     },
     {
@@ -120,7 +122,8 @@
       },
       "examTip": {
         "trick": "The general Froude number is **V/√(gD)** where **D = A/T** is the **hydraulic depth**, not the maximum depth. For a triangle, A = zy² and T = 2zy, so **D = y/2**.",
-        "mnemonic": "**Fr uses A/T, the HYDRAULIC depth.** For a wide rectangular channel A/T = y, which is why the simple V/√(gy) form works there — and why it fails for a triangle or a trapezoid."
+        "mnemonic": "**Fr uses A/T, the HYDRAULIC depth.** For a wide rectangular channel A/T = y, which is why the simple V/√(gy) form works there — and why it fails for a triangle or a trapezoid.",
+        "trap": "**The hydraulic depth of a triangle is half its flow depth**, not the whole of it and not a quarter. Using y alone gives the rectangular-channel answer at option C."
       }
     },
     {
@@ -149,7 +152,8 @@
       },
       "examTip": {
         "trick": "Catchment **shape** controls the hydrograph. A **fan-shaped** catchment delivers all its tributaries to the outlet at once, giving a **high, early peak**. A **fern-shaped (elongated)** one has a longer main stream and staggered arrivals, giving a **lower, later, broader** peak.",
-        "mnemonic": "**Fan = flashy; fern = flat.** The quantitative measure is the **form factor** (A/L²) or the **compactness coefficient** — and the difference in peak discharge between the two shapes can be a factor of two."
+        "mnemonic": "**Fan = flashy; fern = flat.** The quantitative measure is the **form factor** (A/L²) or the **compactness coefficient** — and the difference in peak discharge between the two shapes can be a factor of two.",
+        "trap": "**A fan shaped catchment concentrates flow and gives the higher PEAK**, which is the fact more often remembered. The question asks about stream length, where the elongated fern wins."
       }
     },
     {
@@ -178,7 +182,8 @@
       },
       "examTip": {
         "trick": "**Methaemoglobinaemia** — nitrate is reduced to nitrite in an infant's gut, which converts haemoglobin to methaemoglobin and blocks oxygen transport, turning the skin blue.",
-        "mnemonic": "**Nitrate → blue baby. Fluoride → fluorosis (mottled teeth above 1.5 mg/l, skeletal above 3). Arsenic → skin lesions and cancer.** Arsenic is the serious groundwater problem in Nepal's **Terai**, with a national standard of 50 µg/l against the WHO's 10."
+        "mnemonic": "**Nitrate → blue baby. Fluoride → fluorosis (mottled teeth above 1.5 mg/l, skeletal above 3). Arsenic → skin lesions and cancer.** Arsenic is the serious groundwater problem in Nepal's **Terai**, with a national standard of 50 µg/l against the WHO's 10.",
+        "trap": "**Nitrite is what actually blocks the haemoglobin** and it is offered right beside the answer. Nitrate is the contaminant in the water; the infant's gut makes the nitrite."
       }
     },
     {
@@ -207,7 +212,8 @@
       },
       "examTip": {
         "trick": "For maximum **shear at a section**, the influence line is two parallel lines with a unit step. You want the loads massed over the **larger-ordinate** side — so the train is positioned with a load right at the section and the rest on the heavier side.",
-        "mnemonic": "**Maximum shear at a support: put the LEADING load at the support and the rest on the span.** Maximum shear at an interior section: load one side only, because the influence line changes sign and loading both partly cancels."
+        "mnemonic": "**Maximum shear at a support: put the LEADING load at the support and the rest on the span.** Maximum shear at an interior section: load one side only, because the influence line changes sign and loading both partly cancels.",
+        "trap": "**'Leading load at A' is the reflex answer**, since the first wheel arriving feels like the critical one. The whole train must be on the span, so the trailing load is placed at the support."
       }
     },
     {
@@ -267,7 +273,8 @@
       },
       "examTip": {
         "trick": "Depth of exploration follows the **stress bulb** — the load, the footing width and the soil profile. **How** you make the hole (auger, wash boring, rotary) is a matter of technique and has nothing to do with how deep you need to go.",
-        "mnemonic": "**Explore to 1.5–2 B below the footing**, and for a **pile group** measure from the pile TIPS, not from ground level. For a large raft, B is the whole raft width — which can mean very deep boreholes."
+        "mnemonic": "**Explore to 1.5–2 B below the footing**, and for a **pile group** measure from the pile TIPS, not from ground level. For a large raft, B is the whole raft width — which can mean very deep boreholes.",
+        "trap": "**Size, type and load all set how deep the stress bulb reaches.** How the hole is made cannot change how deep the structure is felt, which is why it is the odd one out."
       }
     },
     {
@@ -296,7 +303,8 @@
       },
       "examTip": {
         "trick": "With two equal loads P placed symmetrically, each reaction is **P**, and between the loads the shear is **zero** while the moment is **constant** — a region of **pure bending**.",
-        "mnemonic": "**Two symmetric point loads create PURE BENDING between them** — constant moment, zero shear. That is exactly why the **four-point (third-point) loading test** is used for flexural strength: it gives a length of beam in uniform moment, uncontaminated by shear."
+        "mnemonic": "**Two symmetric point loads create PURE BENDING between them** — constant moment, zero shear. That is exactly why the **four-point (third-point) loading test** is used for flexural strength: it gives a length of beam in uniform moment, uncontaminated by shear.",
+        "trap": "**L/6 lies between the support and the first load**, so the shear there is simply the reaction. Adding the load as well gives 2P, which is the commonest error."
       }
     },
     {
@@ -325,7 +333,8 @@
       },
       "examTip": {
         "trick": "In terms of **radius**: **Δp = 4T/R** for a soap bubble. In terms of **diameter** the same thing reads **8T/d**. Both are correct — check which the question uses.",
-        "mnemonic": "**Radius form: droplet 2T/R, bubble 4T/R, jet T/R. Diameter form: 4T/d, 8T/d, 2T/d.** Mixing the two conventions is the trap here, and it costs a factor of two."
+        "mnemonic": "**Radius form: droplet 2T/R, bubble 4T/R, jet T/R. Diameter form: 4T/d, 8T/d, 2T/d.** Mixing the two conventions is the trap here, and it costs a factor of two.",
+        "trap": "**8T/R would be right if the question asked in terms of DIAMETER.** A bubble has two surfaces, so it is 4T/R against 2T/R for a droplet."
       }
     },
     {
@@ -354,7 +363,8 @@
       },
       "examTip": {
         "trick": "A flow duration curve plots discharge against the **percentage of time it is equalled or exceeded**. Combined with the head it gives the **power available for each proportion of the year** — which is the basis of a hydropower yield study.",
-        "mnemonic": "**Q₄₀ is the flow exceeded 40% of the time**, and it is the conventional design flow for a run-of-river scheme in Nepal. The curve's **flatness** matters as much as its height: a flat curve means dependable flow, a steep one means a flashy river with little dry-season yield."
+        "mnemonic": "**Q₄₀ is the flow exceeded 40% of the time**, and it is the conventional design flow for a run-of-river scheme in Nepal. The curve's **flatness** matters as much as its height: a flat curve means dependable flow, a steep one means a flashy river with little dry-season yield.",
+        "trap": "**The AREA under the curve gives the energy**, which is option B and the most-picked wrong answer. An ordinate at a stated head gives the power available."
       }
     },
     {
@@ -383,7 +393,8 @@
       },
       "examTip": {
         "trick": "**60 °C** is chosen to represent the **hottest pavement temperature** a bituminous surface actually reaches in service — the condition in which it is most likely to deform.",
-        "mnemonic": "**Marshall: 60 °C, 75 blows per face for heavy traffic.** The test yields **stability** (load at failure) and **flow** (deformation) — and the design bitumen content is chosen from a set of curves, not from stability alone."
+        "mnemonic": "**Marshall: 60 °C, 75 blows per face for heavy traffic.** The test yields **stability** (load at failure) and **flow** (deformation) — and the design bitumen content is chosen from a set of curves, not from stability alone.",
+        "trap": "**27°C and 25°C are laboratory room temperatures** used in other bitumen tests. Marshall is run at 60°C because that is the hot pavement the mix must survive."
       }
     },
     {
@@ -412,7 +423,8 @@
       },
       "examTip": {
         "trick": "Lining does three things at once, and all of them increase the area that can be served: it **stops seepage losses**, permits a **higher velocity** (hence a smaller section), and **prevents weed growth**.",
-        "mnemonic": "**Less water lost = more land irrigated from the same headworks.** Lining also removes the **waterlogging** that canal seepage causes in adjacent fields — often the decisive benefit, because waterlogging brings salinity with it."
+        "mnemonic": "**Less water lost = more land irrigated from the same headworks.** Lining also removes the **waterlogging** that canal seepage causes in adjacent fields — often the decisive benefit, because waterlogging brings salinity with it.",
+        "trap": "**Lining REDUCES the cross-sectional area needed**, so option B is the wrong way round. Less water lost to seepage means more land can be commanded."
       }
     },
     {
@@ -441,7 +453,8 @@
       },
       "examTip": {
         "trick": "In a **constant cross-section** pipe the velocity cannot change (continuity), so the velocity head is fixed. Bernoulli then requires that as **elevation falls, pressure rises** — so going **up**, pressure decreases.",
-        "mnemonic": "**Constant area means constant velocity, so pressure trades purely against elevation** — exactly as in a static fluid. It is only where the section changes that the velocity head enters the exchange."
+        "mnemonic": "**Constant area means constant velocity, so pressure trades purely against elevation** — exactly as in a static fluid. It is only where the section changes that the velocity head enters the exchange.",
+        "trap": "**The section is constant, so the velocity cannot change** — which rules out option C immediately. With velocity fixed, pressure and elevation must trade against each other."
       }
     },
     {
@@ -470,7 +483,8 @@
       },
       "examTip": {
         "trick": "**Pyramid**: a polygonal base with triangular faces meeting at an apex. A **prism** has two parallel identical faces; a **cone** has a circular base; a **tetrahedron** is the special case of a pyramid with a triangular base and three faces.",
-        "mnemonic": "**Base shape names the pyramid** — triangular base gives a triangular pyramid (a tetrahedron if all four faces are equilateral)."
+        "mnemonic": "**Base shape names the pyramid** — triangular base gives a triangular pyramid (a tetrahedron if all four faces are equilateral).",
+        "trap": "**A prism keeps the same section along its length** and a cone has a circular base. Only the pyramid has a polygonal base with faces meeting at an apex."
       }
     },
     {
@@ -500,7 +514,8 @@
       },
       "examTip": {
         "trick": "For **ungauged** catchments — which is most of Nepal — regional methods derived from the country's own gauged records are far more reliable than formulae transplanted from elsewhere.",
-        "mnemonic": "**Use regional methods calibrated on LOCAL data.** The general principle behind it: where a long **gauged record exists, frequency analysis always beats any rainfall-based estimate**, because it uses the catchment's observed behaviour rather than a chain of assumptions."
+        "mnemonic": "**Use regional methods calibrated on LOCAL data.** The general principle behind it: where a long **gauged record exists, frequency analysis always beats any rainfall-based estimate**, because it uses the catchment's observed behaviour rather than a chain of assumptions.",
+        "trap": "**WECS/DHM 1990 is the method most often quoted**, and it is offered first. The 2004 revision is based on a longer record and is the current one."
       }
     },
     {
@@ -529,7 +544,8 @@
       },
       "examTip": {
         "trick": "Varnishes are named by their **solvent**: **oil** varnish (durable, slow-drying), **spirit** varnish (fast-drying, less durable — lacquer and French polish), **turpentine**, and **water** varnish.",
-        "mnemonic": "**Lacquer dries fast because spirit evaporates fast** — and it is less durable for exactly the same reason. Oil varnish is the choice for exterior and hard-wearing work."
+        "mnemonic": "**Lacquer dries fast because spirit evaporates fast** — and it is less durable for exactly the same reason. Oil varnish is the choice for exterior and hard-wearing work.",
+        "trap": "**An oil paint and an enamel both dry by oxidation of the medium.** Lacquer dries by evaporation of a volatile spirit, which is what puts it with the spirit varnishes."
       }
     },
     {
@@ -559,7 +575,8 @@
       },
       "examTip": {
         "trick": "The chronology: **Gantt (bar) chart, 1910s → CPM and PERT, late 1950s → precedence diagrams and modern software**.",
-        "mnemonic": "**Bar chart came first and is still the best COMMUNICATION tool** — anyone can read it. What it cannot show is **dependency** and hence the **critical path**, which is exactly the gap CPM and PERT were invented to fill. Modern practice uses networks to compute and bar charts to present."
+        "mnemonic": "**Bar chart came first and is still the best COMMUNICATION tool** — anyone can read it. What it cannot show is **dependency** and hence the **critical path**, which is exactly the gap CPM and PERT were invented to fill. Modern practice uses networks to compute and bar charts to present.",
+        "trap": "**CPM and PERT are the sophisticated methods** and feel like the answer to a question about planning. The bar chart came decades earlier and is still the most used."
       }
     },
     {
@@ -588,7 +605,8 @@
       },
       "examTip": {
         "trick": "The NEC's category structure is set by qualification and scope of practice, with **Category A** as the general engineer's registration.",
-        "mnemonic": "**Registration with the NEC is the licensure element of the profession** — it is what makes engineering a regulated profession in Nepal rather than an unrestricted occupation. Practising or signing drawings without it is an offence under the Act."
+        "mnemonic": "**Registration with the NEC is the licensure element of the profession** — it is what makes engineering a regulated profession in Nepal rather than an unrestricted occupation. Practising or signing drawings without it is an offence under the Act.",
+        "trap": "**'Professional Engineer' sounds like the senior category** and is offered second. The Council's category A is the general engineer; the categories run by qualification, not seniority."
       }
     },
     {
@@ -617,7 +635,8 @@
       },
       "examTip": {
         "trick": "Chairman and vice-chairman are both **nominated by the Government**, and both need a bachelor's degree — the difference is the experience required.",
-        "mnemonic": "**Chairman 15 years, vice-chairman 10 years.** Also worth holding: **five engineers nominated by the Government, and TWO nominated by the Council itself** — that last figure is a favourite question."
+        "mnemonic": "**Chairman 15 years, vice-chairman 10 years.** Also worth holding: **five engineers nominated by the Government, and TWO nominated by the Council itself** — that last figure is a favourite question.",
+        "trap": "**Each option swaps either the degree or the years**, so both halves have to be right. A bachelor's degree is the qualifying award, with fifteen years behind it."
       }
     },
     {
@@ -647,7 +666,8 @@
       },
       "examTip": {
         "trick": "The ladder by geographic spread: **endemic** (constantly present in an area), **outbreak** (a sudden local rise), **epidemic** (spreading through a community or region), **pandemic** (crossing countries and continents).",
-        "mnemonic": "**Pan = all, demos = people.** Endemic is about *persistence*; epidemic and pandemic are about *spread*."
+        "mnemonic": "**Pan = all, demos = people.** Endemic is about *persistence*; epidemic and pandemic are about *spread*.",
+        "trap": "**An epidemic is the same disease spreading in one region**, and endemic means it is always present there. Only a pandemic has crossed the globe."
       }
     },
     {
@@ -676,7 +696,8 @@
       },
       "examTip": {
         "trick": "Incremental analysis tests whether each **extra** rupee of investment earns its keep, so you must begin from the **cheapest** alternative and step upward one comparison at a time.",
-        "mnemonic": "**Rank by increasing investment, then test each increment against the minimum attractive rate of return.** Starting from the most expensive option inverts every subsequent comparison and can select the wrong project entirely."
+        "mnemonic": "**Rank by increasing investment, then test each increment against the minimum attractive rate of return.** Starting from the most expensive option inverts every subsequent comparison and can select the wrong project entirely.",
+        "trap": "**The instinct is to start from the best project**, which would be the larger investment. Incremental analysis works upward, so the cheapest defensible alternative is the base."
       }
     },
     {
@@ -705,7 +726,8 @@
       },
       "examTip": {
         "trick": "Match the roller to the soil's mechanism: a **sheepsfoot** roller's feet **knead and remould** cohesive soil, breaking down clods and compacting from the bottom up as it walks out. Vibration does that job for **granular** soil.",
-        "mnemonic": "**Kneading for clay, vibration for sand.** Vibrating a clay achieves little because the water cannot escape quickly — the same compaction-versus-consolidation distinction that runs through soil mechanics."
+        "mnemonic": "**Kneading for clay, vibration for sand.** Vibrating a clay achieves little because the water cannot escape quickly — the same compaction-versus-consolidation distinction that runs through soil mechanics.",
+        "trap": "**A vibratory roller is the answer for GRANULAR soil**, where shaking settles the grains. Clay has no grains to settle, so its lumps must be kneaded together by feet."
       }
     },
     {
@@ -734,7 +756,8 @@
       },
       "examTip": {
         "trick": "**Rutting** is a permanent longitudinal depression in the wheel paths — an **accumulated deformation** failure, not a cracking failure. So its causes are inadequate compaction, excess bitumen, a weak mix, or an under-strength subgrade.",
-        "mnemonic": "**Rutting = deformation (too soft or under-compacted). Cracking = fatigue or ageing (too brittle).** The two failure families need opposite remedies, so diagnosing which one you have is the first step in any pavement investigation."
+        "mnemonic": "**Rutting = deformation (too soft or under-compacted). Cracking = fatigue or ageing (too brittle).** The two failure families need opposite remedies, so diagnosing which one you have is the first step in any pavement investigation.",
+        "trap": "**Stripping and flaky aggregate are both real pavement defects**, which makes them tempting. Rutting is a deformation, and deformation follows from compaction that was never completed."
       }
     },
     {
@@ -763,7 +786,8 @@
       },
       "examTip": {
         "trick": "Speed limits are set at the **85th percentile** speed — the speed below which 85% of drivers travel. It is used because most drivers choose a reasonable speed, and a limit far below it is ignored and unenforceable.",
-        "mnemonic": "**85th percentile sets the speed LIMIT; 15th percentile the MINIMUM; 98th percentile is used for GEOMETRIC DESIGN**, because the road must be safe even for the fastest drivers. Three percentiles, three different purposes."
+        "mnemonic": "**85th percentile sets the speed LIMIT; 15th percentile the MINIMUM; 98th percentile is used for GEOMETRIC DESIGN**, because the road must be safe even for the fastest drivers. Three percentiles, three different purposes.",
+        "trap": "**98th percentile is the figure used for DESIGN CBR** and 50th is the median speed. Speed limits are set at the 85th, where the great majority of drivers already sit."
       }
     },
     {
@@ -792,7 +816,8 @@
       },
       "examTip": {
         "trick": "Bulking is caused by **moisture films holding grains apart**, and the effect depends on the **surface area to volume ratio**. Coarse aggregate has very little surface area per unit volume, so the effect is negligible.",
-        "mnemonic": "**Fine sand bulks 20–30%; coarse aggregate essentially not at all.** Which is why the correction matters for sand batching and not for stone."
+        "mnemonic": "**Fine sand bulks 20–30%; coarse aggregate essentially not at all.** Which is why the correction matters for sand batching and not for stone.",
+        "trap": "**Bulking is a surface-tension effect between fine grains**, so it needs sand to show at all. Coarse aggregate has too little surface area for the films to hold the particles apart."
       }
     },
     {
@@ -821,7 +846,8 @@
       },
       "examTip": {
         "trick": "The horizontal thrust of a two-hinged arch is found by **strain energy**: release the horizontal restraint, and require that the horizontal deflection be zero. Castigliano's ∂U/∂H = 0 gives the ratio of the two integrals.",
-        "mnemonic": "**A two-hinged arch is indeterminate to degree 1; a three-hinged arch is DETERMINATE** — the third hinge supplies the extra equation. That is why three-hinged arches are used where **settlement or temperature movement** is expected: being determinate, they develop no self-stress."
+        "mnemonic": "**A two-hinged arch is indeterminate to degree 1; a three-hinged arch is DETERMINATE** — the third hinge supplies the extra equation. That is why three-hinged arches are used where **settlement or temperature movement** is expected: being determinate, they develop no self-stress.",
+        "trap": "**Three options differ only in the power of y** in one integral or the other. The numerator carries y once and the denominator y squared, which is what makes H dimensionally a force."
       }
     },
     {
@@ -850,7 +876,8 @@
       },
       "examTip": {
         "trick": "Match turbine to head: **Pelton high head/low flow (impulse), Francis medium head (mixed flow reaction), Kaplan low head/high flow (axial flow reaction)**.",
-        "mnemonic": "**Kaplan's blades are ADJUSTABLE**, which is what lets it hold high efficiency across a wide flow range — essential on a low-head river where the discharge varies seasonally. A fixed-blade version of the same machine is a **propeller** turbine."
+        "mnemonic": "**Kaplan's blades are ADJUSTABLE**, which is what lets it hold high efficiency across a wide flow range — essential on a low-head river where the discharge varies seasonally. A fixed-blade version of the same machine is a **propeller** turbine.",
+        "trap": "**'High head mixed flow' describes a FRANCIS turbine**, and the impulse option belongs to the Pelton. The Kaplan is the low-head machine with adjustable blades."
       }
     },
     {
@@ -879,7 +906,8 @@
       },
       "examTip": {
         "trick": "The surge tank gives the decelerating water column a **free surface** to rise into, converting a destructive pressure wave into a slow rise and fall of level.",
-        "mnemonic": "**It protects only what is UPSTREAM of it** — the long tunnel. The short penstock below still takes the full water hammer and is designed for it. It also **supplies water instantly on load acceptance**, before the long tunnel column can accelerate."
+        "mnemonic": "**It protects only what is UPSTREAM of it** — the long tunnel. The short penstock below still takes the full water hammer and is designed for it. It also **supplies water instantly on load acceptance**, before the long tunnel column can accelerate.",
+        "trap": "**'Produce surge in the pipeline' inverts the purpose** and is offered to catch a candidate reading only the name. The tank absorbs the surge rather than creating it."
       }
     },
     {
@@ -908,7 +936,8 @@
       },
       "examTip": {
         "trick": "Dams are classified several ways and the question specifies **hydraulic design** — meaning whether water passes **over** the dam or not.",
-        "mnemonic": "**By hydraulic design: overflow (spillway section) and non-overflow. By material: earth, rockfill, concrete, masonry. By structural action: gravity, arch, buttress, embankment.** Read which classification is being asked for."
+        "mnemonic": "**By hydraulic design: overflow (spillway section) and non-overflow. By material: earth, rockfill, concrete, masonry. By structural action: gravity, arch, buttress, embankment.** Read which classification is being asked for.",
+        "trap": "**Storage, diversion and detention classify by PURPOSE**, and arch and buttress by structure. Only overflow and non-overflow describe how the dam handles water hydraulically."
       }
     },
     {

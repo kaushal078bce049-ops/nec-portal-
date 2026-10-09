@@ -161,7 +161,11 @@ for (const q of allQuestions) {
 
   const stem = String(q.stem ?? '').trim();
   if (!stem) add('STRUCTURE', 'stem-missing', where, 'stem is empty');
-  else if (!/[:?.]$/.test(stem)) add('STRUCTURE', 'stem-punctuation', where, 'stem ends without a colon, question mark or full stop', stem.slice(-60));
+  // A fill-in-the-blank ends in an ellipsis and a worked question ends in a
+  // bracketed instruction such as "(Take C = 1.7)". Both are deliberate.
+  else if (!/[:?.)…]$|…+s*$|.{2,}s*$/.test(stem)) {
+    add('STRUCTURE', 'stem-punctuation', where, 'stem ends without a colon, question mark or full stop', stem.slice(-60));
+  }
 
   /*
    * The solution should begin by naming the option it is defending. Where it
@@ -218,17 +222,32 @@ for (const q of allQuestions) {
     }
 
     const plain = opts.map((o) => String(o).replace(/\*\*/g, '').trim());
-    const caps = plain.map((o) => o.length > 3 && o === o.toUpperCase());
+    // A number, a percentage or an acronym has no lower case to lose, so it
+    // trivially equals its own upper case. Require at least two words of
+    // real letters before calling an option "written in capitals".
+    const caps = plain.map((o) => /[A-Z]{2,}s+[A-Z]{2,}/.test(o) && o === o.toUpperCase());
     if (caps.filter(Boolean).length === 1 && caps[q.answerIndex]) {
       add('GUESSABLE', 'key-only-caps', where, 'the key is the only option in capitals', key);
     }
-    const lower = plain.map((o) => /^[a-z]/.test(o));
+    // A formula legitimately opens lower case -- q_f, d1, c-prime, tan phi.
+    // Only prose counts, so require a lower-case letter followed by more
+    // letters and a space, not a subscript or an operator.
+    const lower = plain.map((o) => /^[a-z]{3,}s/.test(o));
     if (lower.filter(Boolean).length === 1 && lower[q.answerIndex]) {
       add('GUESSABLE', 'key-only-lowercase', where, 'the key is the only option starting lower case', key);
     }
-    if (plain.filter(isCatchAll).length === 1 && isCatchAll(key)) {
-      add('GUESSABLE', 'key-only-catchall', where, 'the key is the only "all/none of the above" option', key);
-    }
+    /*
+     * There was a check here for 'the key is the only all/none-of-the-above
+     * option', and it fired 57 times. It was measuring nothing: a question
+     * normally offers one catch-all, so the check fires whenever that option
+     * happens to be right, which proves only that it is sometimes right.
+     *
+     * What would be a defect is the catch-all being right MORE OFTEN than
+     * chance, since a candidate can then pick it without reading the stem.
+     * Across the bank it is keyed in 62 of the 248 questions that offer it,
+     * which is 25.0 per cent against a chance rate of 25 per cent. The
+     * per-paper version of that test is below and is the one worth keeping.
+     */
 
     /*
      * An option so long it is unreadable under exam conditions.
