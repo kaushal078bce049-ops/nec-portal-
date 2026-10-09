@@ -32,7 +32,8 @@
       },
       "examTip": {
         "trick": "Blended cements (PPC, PSC) replace part of the clinker with **pozzolana or slag**, which reacts **slowly with the Ca(OH)₂** released by cement hydration — so heat and early strength both fall.",
-        "mnemonic": "**Slower early, EQUAL OR BETTER ultimate strength, less heat, better durability.** The lower heat is why blended cements suit **mass concrete**; the slower gain is why they need **longer curing (10–14 days against 7)**. Not a weaker cement — a differently paced one."
+        "mnemonic": "**Slower early, EQUAL OR BETTER ultimate strength, less heat, better durability.** The lower heat is why blended cements suit **mass concrete**; the slower gain is why they need **longer curing (10–14 days against 7)**. Not a weaker cement — a differently paced one.",
+        "trap": "**The two properties move TOGETHER, and three options pair them wrongly.** The pozzolana replaces some cement, so there is less to hydrate: less heat, and slower strength."
       }
     },
     {
@@ -124,7 +125,8 @@
       },
       "examTip": {
         "trick": "Standard consistency is the water content at which the **10 mm Vicat plunger** penetrates to within **5 to 7 mm of the bottom** of the mould — normally about **26–33%** water by weight of cement.",
-        "mnemonic": "**Standard consistency is not an end in itself — it is the REFERENCE paste for the setting time and soundness tests**, so those results are comparable between cements. Vicat uses **needles and plungers**; Le Chatelier uses an **expanding mould**. Different apparatus, different property."
+        "mnemonic": "**Standard consistency is not an end in itself — it is the REFERENCE paste for the setting time and soundness tests**, so those results are comparable between cements. Vicat uses **needles and plungers**; Le Chatelier uses an **expanding mould**. Different apparatus, different property.",
+        "trap": "**'Right down to the bottom' would be a paste with far too much water.** The standard consistency is defined by the plunger stopping a few millimetres short."
       }
     },
     {
@@ -216,7 +218,8 @@
       },
       "examTip": {
         "trick": "By the **perpendicular axis theorem**, **J = I_xx + I_yy = πd⁴/64 + πd⁴/64 = πd⁴/32** — exactly **twice** the diametral value.",
-        "mnemonic": "**64 for a diameter, 32 for polar — halve the denominator, double the value.** Then **τ_max = Tr/J = 16T/πd³**. Note the **fourth power** in J: doubling a shaft's diameter multiplies its torsional stiffness by **sixteen**."
+        "mnemonic": "**64 for a diameter, 32 for polar — halve the denominator, double the value.** Then **τ_max = Tr/J = 16T/πd³**. Note the **fourth power** in J: doubling a shaft's diameter multiplies its torsional stiffness by **sixteen**.",
+        "trap": "**πd⁴/64 is the moment of inertia about a DIAMETER**, and the polar value is twice it. Option D is dimensionally wrong, carrying d cubed instead of d to the fourth."
       }
     },
     {
@@ -277,7 +280,8 @@
       },
       "examTip": {
         "trick": "The **backsight** is the first reading after setting up, taken on a point of **known** elevation — it establishes the height of the instrument. The **foresight** is the last reading before moving.",
-        "mnemonic": "**BS = known point, FS = last reading before shifting, IS = everything in between.** Then **HI = RL + BS** and **RL = HI − FS**. Check: **ΣBS − ΣFS = last RL − first RL** for the height-of-instrument method; the **rise-and-fall** method adds a third leg (ΣRise − ΣFall) and is therefore the better check."
+        "mnemonic": "**BS = known point, FS = last reading before shifting, IS = everything in between.** Then **HI = RL + BS** and **RL = HI − FS**. Check: **ΣBS − ΣFS = last RL − first RL** for the height-of-instrument method; the **rise-and-fall** method adds a third leg (ΣRise − ΣFall) and is therefore the better check.",
+        "trap": "**Option B describes a FORE sight**, the last reading before moving, and the two are mirror images. A back sight is always the first reading from a new setup, onto a known point."
       }
     },
     {
