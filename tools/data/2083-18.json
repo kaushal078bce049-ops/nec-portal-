@@ -166,22 +166,6 @@
     },
     {
       "ch": "ACiE02",
-      "sub": "ACiE0203",
-      "q": "In Taylor's stability number Sn = Cm/(γH), the term Cm is:",
-      "o": [
-        "The mobilised cohesion",
-        "The cohesion at failure",
-        "The compression index",
-        "The coefficient of consolidation"
-      ],
-      "a": 0,
-      "s": "Cm is the cohesion actually required to keep the slope standing — the available cohesion divided by the factor of safety.",
-      "trap": "Cohesion at failure is the *available* value c; the mobilised value is what the slope is calling on.",
-      "trick": "Mobilised means in use, not in reserve.",
-      "mn": "Mobilised = c/F."
-    },
-    {
-      "ch": "ACiE02",
       "sub": "ACiE0206",
       "q": "The allowable bearing capacity of a soil is:",
       "o": [
@@ -341,22 +325,6 @@
       "mn": "Strain 0.0035 is 0.35 per cent."
     },
     {
-      "ch": "ACiE05",
-      "sub": "ACiE0502",
-      "q": "In a reinforced concrete member, steel and concrete act together mainly because:",
-      "o": [
-        "Their coefficients of thermal expansion are nearly equal and bond develops between them",
-        "They have equal strength, so neither fails before the other under load",
-        "They have the same modulus of elasticity and therefore share stress equally",
-        "They have the same density, so the composite member has a uniform weight"
-      ],
-      "a": 0,
-      "s": "Nearly equal thermal expansion (about 12 × 10⁻⁶ /°C) means temperature changes do not break the bond, and the bond makes them strain together.",
-      "trap": "Their moduli differ by a factor of about eight, which is precisely why the modular ratio exists.",
-      "trick": "If the expansions differed, the first hot day would destroy the bond.",
-      "mn": "Same expansion, good bond."
-    },
-    {
       "ch": "ACiE09",
       "sub": "ACiE0903",
       "q": "The aggregate impact value permitted for coarse aggregate used in a pavement wearing course is:",
@@ -483,22 +451,6 @@
       "trap": "The factor multiplies the design force, so the larger number gives a stronger structure, not a lighter one.",
       "trick": "Lifeline buildings are designed one and a half times as hard.",
       "mn": "Ordinary 1.0, lifeline 1.5."
-    },
-    {
-      "ch": "ACiE05",
-      "sub": "ACiE0502",
-      "q": "The relationship between the flexural strength and the characteristic compressive strength of concrete as per IS 456 is:",
-      "o": [
-        "fcr = 0.7√fck",
-        "fcr = 5000√fck",
-        "fcr = 0.35√fck",
-        "fcr = 0.7fck"
-      ],
-      "a": 0,
-      "s": "The modulus of rupture is taken as 0.7√fck in newtons per square millimetre, which is used in the deflection and cracking checks.",
-      "trap": "5000√fck is the modulus of elasticity — the same square root in the same code, but a stiffness rather than a strength.",
-      "trick": "0.7 for rupture, 5000 for elasticity.",
-      "mn": "Rupture 0.7, E 5000."
     },
     {
       "ch": "ACiE05",
@@ -803,22 +755,6 @@
       "trap": "A reflux valve also sits in the line, but it stops reverse flow rather than isolating a reach.",
       "trick": "Isolation is the sluice valve's one job.",
       "mn": "Sluice to shut off a reach."
-    },
-    {
-      "ch": "ACiE06",
-      "sub": "ACiE0602",
-      "q": "Which valve is provided at a summit in a pipeline to release accumulated air?",
-      "o": [
-        "Air valve",
-        "Sluice valve",
-        "Reflux valve",
-        "Scour valve"
-      ],
-      "a": 0,
-      "s": "Air collects at high points and throttles the flow; an air valve lets it escape. A scour valve at the low points removes sediment.",
-      "trap": "The scour valve is the exact counterpart at the bottom of the profile, and the pair are routinely swapped.",
-      "trick": "Air rises, sediment sinks — valve each at its own end.",
-      "mn": "Air at the top, scour at the bottom."
     },
     {
       "ch": "ACiE06",
@@ -1142,22 +1078,6 @@
     },
     {
       "ch": "ACiE02",
-      "sub": "ACiE0204",
-      "q": "A piston sampler is used to obtain:",
-      "o": [
-        "Undisturbed samples of soft clay",
-        "Disturbed samples of gravel",
-        "Rock cores",
-        "Water samples from a borehole"
-      ],
-      "a": 0,
-      "s": "The piston keeps the tube sealed on the way down and holds the sample by suction on the way up, which is what soft clay needs.",
-      "trap": "A split-spoon sampler is the familiar one from the SPT, and it returns a *disturbed* sample.",
-      "trick": "Undisturbed sampling of soft soil needs a thin wall and a piston.",
-      "mn": "Piston for soft, undisturbed clay."
-    },
-    {
-      "ch": "ACiE02",
       "sub": "ACiE0202",
       "q": "When a saturated soil is loaded rapidly under undrained conditions, the pore water pressure:",
       "o": [
@@ -1413,22 +1333,6 @@
       "mn": "Cure 28, then open."
     },
     {
-      "ch": "ACiE09",
-      "sub": "ACiE0906",
-      "q": "In a mass haul diagram, a falling (negative) ordinate indicates:",
-      "o": [
-        "Fill",
-        "Cut",
-        "A borrow pit",
-        "A spoil heap"
-      ],
-      "a": 0,
-      "s": "The curve accumulates cut as positive and fill as negative, so a falling section means earth is being placed rather than removed.",
-      "trap": "Cut and fill are offered together and the sign convention is the entire question.",
-      "trick": "Rising means earth is being won; falling means it is being used.",
-      "mn": "Up is cut, down is fill."
-    },
-    {
       "ch": "ACiE04",
       "sub": "ACiE0401",
       "q": "The rate of change of bending moment along the axis of a beam, dM/dx, represents the:",
@@ -1509,22 +1413,6 @@
       "mn": "Stirrups take the shear."
     },
     {
-      "ch": "ACiE05",
-      "sub": "ACiE0504",
-      "q": "The minimum percentage of tension reinforcement in an RCC beam as per IS 456 is:",
-      "o": [
-        "0.85/fy of the effective area",
-        "0.12% of the gross area",
-        "0.20% of the gross area",
-        "1% of the gross area"
-      ],
-      "a": 0,
-      "s": "As/(bd) shall not be less than 0.85/fy, which gives about 0.205% for Fe415 steel.",
-      "trap": "0.12% is the minimum for a *slab* with high-strength deformed bars, a figure from the same code and the same chapter.",
-      "trick": "Beams use a formula in fy; slabs use a flat percentage.",
-      "mn": "Beam 0.85/fy, slab 0.12%."
-    },
-    {
       "ch": "ACiE03",
       "sub": "ACiE0304",
       "q": "For a submerged culvert outlet running full, the exit head loss in terms of the exit velocity V is:",
@@ -1603,6 +1491,118 @@
       "trap": "The question asks which condition does not cause decay — three of the four options are classic decay conditions.",
       "trick": "Dry timber is safe timber.",
       "mn": "No moisture, no fungus."
+    },
+    {
+      "ch": "ACiE07",
+      "sub": "ACiE0701",
+      "q": "The Blaney-Criddle method is used to find:",
+      "o": [
+        "Evapotranspiration",
+        "Soil moisture",
+        "Discharge",
+        "Sediment load"
+      ],
+      "a": 0,
+      "s": "The Blaney–Criddle formula estimates the consumptive use of a crop from the mean temperature and the monthly percentage of daytime hours. It is a temperature-based estimate of evapotranspiration, used where measured data are scarce.",
+      "trap": "It estimates a demand, not a supply — discharge and sediment load are measured in the channel, never computed from temperature.",
+      "trick": "Temperature and daylight hours in, crop water use out.",
+      "mn": "Blaney–Criddle gives the consumptive use."
+    },
+    {
+      "ch": "ACiE07",
+      "sub": "ACiE0705",
+      "q": "In which type of canal outlet does the discharge depend directly on the difference in working head?",
+      "o": [
+        "Semi-modular outlet",
+        "Non-modular outlet",
+        "Rigid modular outlet",
+        "Venturi flume"
+      ],
+      "a": 1,
+      "s": "A non-modular outlet is a plain submerged pipe or orifice, so its discharge varies with the difference between the distributary and watercourse levels. A semi-module depends on the distributary level alone and a rigid module on neither.",
+      "trap": "The three types are graded by how far they ignore the head, and the names invert the intuition: non-modular is the one that depends on it most.",
+      "trick": "Non-modular means no control, so the head decides the discharge.",
+      "mn": "Non-modular follows the head, rigid ignores it."
+    },
+    {
+      "ch": "ACiE06",
+      "sub": "ACiE0601",
+      "q": "Blue baby syndrome is caused by contamination of drinking water with:",
+      "o": [
+        "Nitrite",
+        "Sulphite",
+        "Nitrate",
+        "Sulphate"
+      ],
+      "a": 2,
+      "s": "Methaemoglobinaemia, or blue baby syndrome, follows from nitrate in drinking water. Bacteria in an infant's gut reduce the nitrate to nitrite, which stops the haemoglobin carrying oxygen.",
+      "trap": "Nitrite is what does the damage and it is printed first, but the contaminant in the water — and the one the drinking water standard limits — is nitrate.",
+      "trick": "Nitrate goes in; nitrite is what it becomes.",
+      "mn": "Blue baby means nitrate in the water."
+    },
+    {
+      "ch": "ACiE03",
+      "sub": "ACiE0302",
+      "q": "Which of the following units of pressure is the smallest?",
+      "o": [
+        "1 millibar",
+        "1 cm of water",
+        "1 N/cm²",
+        "1 mm of mercury"
+      ],
+      "a": 1,
+      "s": "Converted to pascals: 1 cm of water ≈ 98 Pa, 1 millibar = 100 Pa, 1 mm of mercury ≈ 133 Pa and 1 N/cm² = 10 000 Pa. The centimetre of water is the smallest.",
+      "trap": "The millibar is within two per cent of the answer, so the comparison has to be worked out rather than judged by eye.",
+      "trick": "Convert every option to pascals before comparing them.",
+      "mn": "Water 98, millibar 100, mercury 133."
+    },
+    {
+      "ch": "ACiE03",
+      "sub": "ACiE0304",
+      "q": "The head loss coefficient of a fully open butterfly valve is about:",
+      "o": [
+        "0.1",
+        "1",
+        "0.8",
+        "0.4"
+      ],
+      "a": 3,
+      "s": "A butterfly valve held fully open still leaves its disc edge-on in the stream, so it is not as free as a gate valve: K is about 0.3 to 0.4, against roughly 0.2 for a gate valve fully open.",
+      "trap": "Even wide open the disc never leaves the flow, so the coefficient cannot fall to the near-zero value a gate valve reaches.",
+      "trick": "The disc stays in the stream however far it is turned.",
+      "mn": "Butterfly 0.4, gate 0.2."
+    },
+    {
+      "ch": "ACiE09",
+      "sub": "ACiE0903",
+      "q": "Which property of bitumen makes it suitable for road construction?",
+      "o": [
+        "High tensile strength",
+        "Low viscosity",
+        "High ductility",
+        "High compressive strength"
+      ],
+      "a": 2,
+      "s": "Ductility lets the binder stretch without cracking as the pavement flexes under traffic and moves with temperature. The standard test requires the briquette to draw out at least 50 cm before it breaks.",
+      "trap": "Low viscosity is wanted only while the mix is being laid; in service the binder has to be stiff enough to hold the aggregate in place.",
+      "trick": "The aggregate carries the load — the binder only has to stretch with it.",
+      "mn": "Bitumen binds by stretching."
+    },
+    {
+      "ch": "ACiE05",
+      "sub": "ACiE0502",
+      "q": "The relationship between the flexural strength and the characteristic compressive strength of concrete as per IS 456 is:",
+      "o": [
+        "fcr = 0.7√fck",
+        "fcr = 5000√fck",
+        "fcr = 0.35√fck",
+        "fcr = 0.7fck"
+      ],
+      "a": 0,
+      "s": "The modulus of rupture is taken as 0.7√fck in newtons per square millimetre, which is used in the deflection and cracking checks.",
+      "trap": "5000√fck is the modulus of elasticity — the same square root in the same code, but a stiffness rather than a strength.",
+      "trick": "0.7 for rupture, 5000 for elasticity.",
+      "mn": "Rupture 0.7, E 5000."
     }
   ]
 }

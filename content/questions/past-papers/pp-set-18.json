@@ -249,40 +249,16 @@
     {
       "id": "PP18-Q011",
       "chapter": "ACiE02",
-      "subchapter": "ACiE0203",
-      "marks": 1,
-      "stem": "In Taylor's stability number Sn = Cm/(γH), the term Cm is:",
-      "options": [
-        "The mobilised cohesion",
-        "The cohesion at failure",
-        "The compression index",
-        "The coefficient of consolidation"
-      ],
-      "answerIndex": 0,
-      "solution": "**The mobilised cohesion.** Cm is the cohesion actually required to keep the slope standing — the available cohesion divided by the factor of safety.",
-      "difficulty": "medium",
-      "examTip": {
-        "trap": "Cohesion at failure is the *available* value c; the mobilised value is what the slope is calling on.",
-        "trick": "Mobilised means in use, not in reserve.",
-        "mnemonic": "Mobilised = c/F."
-      },
-      "verification": {
-        "status": "verified"
-      }
-    },
-    {
-      "id": "PP18-Q012",
-      "chapter": "ACiE02",
       "subchapter": "ACiE0206",
       "marks": 1,
       "stem": "The allowable bearing capacity of a soil is:",
       "options": [
-        "The ultimate bearing capacity multiplied by the factor of safety",
         "The ultimate bearing capacity divided by the factor of safety",
+        "The ultimate bearing capacity multiplied by the factor of safety",
         "The safe bearing capacity plus the overburden pressure",
         "The net ultimate bearing capacity at zero settlement"
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "solution": "**The ultimate bearing capacity divided by the factor of safety.** The allowable value is the ultimate capacity reduced by the factor of safety, and it must also keep the settlement within the permissible limit.",
       "difficulty": "medium",
       "examTip": {
@@ -295,18 +271,18 @@
       }
     },
     {
-      "id": "PP18-Q013",
+      "id": "PP18-Q012",
       "chapter": "ACiE03",
       "subchapter": "ACiE0302",
       "marks": 1,
       "stem": "The metacentric height GM of a floating body is given by:",
       "options": [
         "GM = I/V + BG",
+        "GM = I/V − BG",
         "GM = V/I − BG",
-        "GM = BG − I/V",
-        "GM = I/V − BG"
+        "GM = BG − I/V"
       ],
-      "answerIndex": 3,
+      "answerIndex": 1,
       "solution": "**GM = I/V − BG.** BM = I/V, where I is the second moment of the waterplane area and V the displaced volume, and GM = BM − BG.",
       "difficulty": "medium",
       "examTip": {
@@ -319,18 +295,18 @@
       }
     },
     {
-      "id": "PP18-Q014",
+      "id": "PP18-Q013",
       "chapter": "ACiE03",
       "subchapter": "ACiE0305",
       "marks": 1,
       "stem": "The condition for critical flow in an open channel is:",
       "options": [
-        "Q²T/(gA³) = 1",
         "Q²A/(gT³) = 1",
         "QT²/(gA²) = 1",
-        "Q³T/(gA²) = 1"
+        "Q³T/(gA²) = 1",
+        "Q²T/(gA³) = 1"
       ],
-      "answerIndex": 0,
+      "answerIndex": 3,
       "solution": "**Q²T/(gA³) = 1.** A Froude number of one reduces to Q²T/(gA³) = 1, with T the top width and A the flow area.",
       "difficulty": "medium",
       "examTip": {
@@ -343,18 +319,18 @@
       }
     },
     {
-      "id": "PP18-Q015",
+      "id": "PP18-Q014",
       "chapter": "ACiE04",
       "subchapter": "ACiE0402",
       "marks": 1,
       "stem": "For a plane element carrying a normal stress σx and a shear stress τxy with σy = 0, the minimum normal stress is:",
       "options": [
-        "σmin = σx/2 + √[(σx/2)² + τxy²]",
         "σmin = σx/2 − √[(σx/2)² + τxy²]",
+        "σmin = σx/2 + √[(σx/2)² + τxy²]",
         "σmin = σx − τxy",
         "σmin = √(σx² + τxy²)"
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "solution": "**σmin = σx/2 − √[(σx/2)² + τxy²].** Putting σy = 0 into σ1,2 = (σx + σy)/2 ± √[((σx − σy)/2)² + τxy²] leaves σx/2 ± √[(σx/2)² + τxy²]. The minus root is the minor principal stress.",
       "difficulty": "medium",
       "examTip": {
@@ -367,18 +343,18 @@
       }
     },
     {
-      "id": "PP18-Q016",
+      "id": "PP18-Q015",
       "chapter": "AALL10",
       "subchapter": "AALL1005",
       "marks": 1,
       "stem": "Whistleblowing in professional engineering practice is undertaken to:",
       "options": [
         "Increase the profitability and market share of the firm",
-        "Delay the execution schedule of a project",
         "Expose unethical, illegal or unsafe practice within an organisation",
+        "Delay the execution schedule of a project",
         "Report employee lateness to the personnel department"
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "solution": "**Expose unethical, illegal or unsafe practice within an organisation.** Whistleblowing is the disclosure of illegal, unethical or unsafe practice inside an organisation, made in order to protect the public.",
       "difficulty": "medium",
       "examTip": {
@@ -391,18 +367,18 @@
       }
     },
     {
-      "id": "PP18-Q017",
+      "id": "PP18-Q016",
       "chapter": "ACiE04",
       "subchapter": "ACiE0405",
       "marks": 1,
       "stem": "The influence line diagram for any response quantity in a statically determinate beam or frame consists of:",
       "options": [
-        "Straight-line segments",
         "Parabolic curves",
         "Triangular curves only",
+        "Straight-line segments",
         "Circular arcs"
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "solution": "**Straight-line segments.** By Müller-Breslau's principle the influence line is the deflected shape of the released structure, and releasing a determinate structure produces a rigid-body movement — straight lines.",
       "difficulty": "medium",
       "examTip": {
@@ -415,18 +391,18 @@
       }
     },
     {
-      "id": "PP18-Q018",
+      "id": "PP18-Q017",
       "chapter": "AALL10",
       "subchapter": "AALL1003",
       "marks": 1,
       "stem": "The difference between the time available for an activity and the time the activity actually needs is called:",
       "options": [
-        "Duration",
         "Float",
+        "Duration",
         "Lag",
         "Lead"
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "solution": "**Float.** Float is the time an activity can slip without delaying the project: the time available less the time required.",
       "difficulty": "medium",
       "examTip": {
@@ -439,18 +415,18 @@
       }
     },
     {
-      "id": "PP18-Q019",
+      "id": "PP18-Q018",
       "chapter": "AALL10",
       "subchapter": "AALL1003",
       "marks": 1,
       "stem": "The total float of an activity lying on the critical path of a project network is always:",
       "options": [
         "1",
-        "Greater than the free float",
         "0",
+        "Greater than the free float",
         "Less than the free float"
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "solution": "**0.** The critical path is the longest path through the network, so none of its activities has spare time and the total float is zero.",
       "difficulty": "medium",
       "examTip": {
@@ -463,7 +439,7 @@
       }
     },
     {
-      "id": "PP18-Q020",
+      "id": "PP18-Q019",
       "chapter": "ACiE09",
       "subchapter": "ACiE0905",
       "marks": 1,
@@ -471,10 +447,10 @@
       "options": [
         "The undrained shear strength of the subgrade",
         "The compressive strength of a concrete slab",
-        "The elastic modulus of the subgrade",
-        "The relative strength of subgrade and base materials"
+        "The relative strength of subgrade and base materials",
+        "The elastic modulus of the subgrade"
       ],
-      "answerIndex": 3,
+      "answerIndex": 2,
       "solution": "**The relative strength of subgrade and base materials.** The CBR is an empirical penetration test: the load carried is compared with that on a standard crushed stone, and the ratio sets the thickness of a flexible pavement.",
       "difficulty": "medium",
       "examTip": {
@@ -487,18 +463,18 @@
       }
     },
     {
-      "id": "PP18-Q021",
+      "id": "PP18-Q020",
       "chapter": "ACiE05",
       "subchapter": "ACiE0503",
       "marks": 1,
       "stem": "As per IS 456, the maximum compressive strain in concrete in flexure at the limit state of collapse is:",
       "options": [
         "0.0035%",
-        "0.35%",
         "0.035%",
-        "3.5%"
+        "3.5%",
+        "0.35%"
       ],
-      "answerIndex": 1,
+      "answerIndex": 3,
       "solution": "**0.35%.** The code limits the extreme fibre compressive strain in bending to 0.0035, which expressed as a percentage is 0.35%.",
       "difficulty": "medium",
       "examTip": {
@@ -511,42 +487,18 @@
       }
     },
     {
-      "id": "PP18-Q022",
-      "chapter": "ACiE05",
-      "subchapter": "ACiE0502",
-      "marks": 1,
-      "stem": "In a reinforced concrete member, steel and concrete act together mainly because:",
-      "options": [
-        "They have equal strength, so neither fails before the other under load",
-        "They have the same modulus of elasticity and therefore share stress equally",
-        "Their coefficients of thermal expansion are nearly equal and bond develops between them",
-        "They have the same density, so the composite member has a uniform weight"
-      ],
-      "answerIndex": 2,
-      "solution": "**Their coefficients of thermal expansion are nearly equal and bond develops between them.** Nearly equal thermal expansion (about 12 × 10⁻⁶ /°C) means temperature changes do not break the bond, and the bond makes them strain together.",
-      "difficulty": "medium",
-      "examTip": {
-        "trap": "Their moduli differ by a factor of about eight, which is precisely why the modular ratio exists.",
-        "trick": "If the expansions differed, the first hot day would destroy the bond.",
-        "mnemonic": "Same expansion, good bond."
-      },
-      "verification": {
-        "status": "verified"
-      }
-    },
-    {
-      "id": "PP18-Q023",
+      "id": "PP18-Q021",
       "chapter": "ACiE09",
       "subchapter": "ACiE0903",
       "marks": 1,
       "stem": "The aggregate impact value permitted for coarse aggregate used in a pavement wearing course is:",
       "options": [
         "Not more than 45%",
+        "Not more than 30%",
         "Not less than 30%",
-        "Not less than 45%",
-        "Not more than 30%"
+        "Not less than 45%"
       ],
-      "answerIndex": 3,
+      "answerIndex": 1,
       "solution": "**Not more than 30%.** A wearing course takes the traffic directly, so the aggregate must be tough and the impact value is limited to 30%. Base courses are allowed up to 45%.",
       "difficulty": "medium",
       "examTip": {
@@ -559,18 +511,18 @@
       }
     },
     {
-      "id": "PP18-Q024",
+      "id": "PP18-Q022",
       "chapter": "ACiE07",
       "subchapter": "ACiE0702",
       "marks": 1,
       "stem": "The ratio of the critical shear stress to the product of the unit weight of water and the bed gradient, for coarse bed material, is taken as about:",
       "options": [
-        "0.06",
         "0.006",
         "0.6",
+        "0.06",
         "0.0006"
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "solution": "**0.06.** The dimensionless critical shear stress for coarse non-cohesive material in fully turbulent flow is about 0.056, taken as 0.06 in design.",
       "difficulty": "medium",
       "examTip": {
@@ -583,7 +535,7 @@
       }
     },
     {
-      "id": "PP18-Q025",
+      "id": "PP18-Q023",
       "chapter": "ACiE09",
       "subchapter": "ACiE0905",
       "marks": 1,
@@ -591,10 +543,10 @@
       "options": [
         "Loss of lateral confinement at the pavement edge",
         "Oxidation and hardening of the bituminous binder",
-        "Shear deformation of the subgrade soil under repeated loading",
-        "Thermal contraction cracking of the surface course"
+        "Thermal contraction cracking of the surface course",
+        "Shear deformation of the subgrade soil under repeated loading"
       ],
-      "answerIndex": 2,
+      "answerIndex": 3,
       "solution": "**Shear deformation of the subgrade soil under repeated loading.** The subgrade fails when the repeated wheel stress reaching it exceeds its shear strength, and the pavement settles into ruts above the yielded soil.",
       "difficulty": "medium",
       "examTip": {
@@ -607,18 +559,18 @@
       }
     },
     {
-      "id": "PP18-Q026",
+      "id": "PP18-Q024",
       "chapter": "ACiE05",
       "subchapter": "ACiE0505",
       "marks": 1,
       "stem": "The slenderness ratio governs the design of a compression member because a slender member fails by:",
       "options": [
+        "Buckling",
         "Tension rupture",
         "Shear sliding",
-        "Bearing crushing",
-        "Buckling"
+        "Bearing crushing"
       ],
-      "answerIndex": 3,
+      "answerIndex": 0,
       "solution": "**Buckling.** A slender compression member buckles before the material reaches its crushing stress, so the slenderness ratio λ = Le/r sets the design capacity.",
       "difficulty": "medium",
       "examTip": {
@@ -631,18 +583,18 @@
       }
     },
     {
-      "id": "PP18-Q027",
+      "id": "PP18-Q025",
       "chapter": "ACiE01",
       "subchapter": "ACiE0101",
       "marks": 1,
       "stem": "Compared with OPC, concrete made with Portland Pozzolana Cement and loaded at an early age is most likely to fail in:",
       "options": [
-        "Tension",
         "Compression",
         "Bearing",
+        "Tension",
         "Torsion"
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "solution": "**Tension.** PPC gains strength more slowly because the pozzolanic reaction needs the lime released by the first hydration, and the tensile capacity is the last to arrive.",
       "difficulty": "medium",
       "examTip": {
@@ -655,18 +607,18 @@
       }
     },
     {
-      "id": "PP18-Q028",
+      "id": "PP18-Q026",
       "chapter": "ACiE01",
       "subchapter": "ACiE0102",
       "marks": 1,
       "stem": "The minimum compressive strength of a common burnt clay building brick as per NS and IS specifications is:",
       "options": [
         "7.0 N/mm²",
-        "3.5 N/mm²",
         "10.5 N/mm²",
-        "15.0 N/mm²"
+        "15.0 N/mm²",
+        "3.5 N/mm²"
       ],
-      "answerIndex": 1,
+      "answerIndex": 3,
       "solution": "**3.5 N/mm².** The lowest usable class is class 3.5, with a minimum compressive strength of 3.5 N/mm². First-class brick is specified at 10.5 N/mm².",
       "difficulty": "medium",
       "examTip": {
@@ -679,18 +631,18 @@
       }
     },
     {
-      "id": "PP18-Q029",
+      "id": "PP18-Q027",
       "chapter": "ACiE01",
       "subchapter": "ACiE0101",
       "marks": 1,
       "stem": "Lacquer is classified as a:",
       "options": [
+        "Spirit varnish",
         "Oil paint",
         "Water-based emulsion",
-        "Cementitious wash",
-        "Spirit varnish"
+        "Cementitious wash"
       ],
-      "answerIndex": 3,
+      "answerIndex": 0,
       "solution": "**Spirit varnish.** Lacquer is resin or nitrocellulose dissolved in a volatile spirit, which evaporates to leave the film. That places it among the spirit varnishes.",
       "difficulty": "medium",
       "examTip": {
@@ -703,18 +655,18 @@
       }
     },
     {
-      "id": "PP18-Q030",
+      "id": "PP18-Q028",
       "chapter": "ACiE05",
       "subchapter": "ACiE0501",
       "marks": 1,
       "stem": "In seismic design, the importance factor assigned to a hospital or other lifeline structure is:",
       "options": [
-        "1.5",
         "1.0",
+        "1.5",
         "0.5",
         "2.0"
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "solution": "**1.5.** An ordinary building takes I = 1.0, while hospitals, fire stations and other lifeline structures take I = 1.5 so that they remain serviceable after the earthquake.",
       "difficulty": "medium",
       "examTip": {
@@ -727,31 +679,7 @@
       }
     },
     {
-      "id": "PP18-Q031",
-      "chapter": "ACiE05",
-      "subchapter": "ACiE0502",
-      "marks": 1,
-      "stem": "The relationship between the flexural strength and the characteristic compressive strength of concrete as per IS 456 is:",
-      "options": [
-        "fcr = 5000√fck",
-        "fcr = 0.7√fck",
-        "fcr = 0.35√fck",
-        "fcr = 0.7fck"
-      ],
-      "answerIndex": 1,
-      "solution": "**fcr = 0.7√fck.** The modulus of rupture is taken as 0.7√fck in newtons per square millimetre, which is used in the deflection and cracking checks.",
-      "difficulty": "medium",
-      "examTip": {
-        "trap": "5000√fck is the modulus of elasticity — the same square root in the same code, but a stiffness rather than a strength.",
-        "trick": "0.7 for rupture, 5000 for elasticity.",
-        "mnemonic": "Rupture 0.7, E 5000."
-      },
-      "verification": {
-        "status": "verified"
-      }
-    },
-    {
-      "id": "PP18-Q032",
+      "id": "PP18-Q029",
       "chapter": "ACiE05",
       "subchapter": "ACiE0505",
       "marks": 1,
@@ -759,10 +687,10 @@
       "options": [
         "60° to the vertical",
         "30° to the horizontal",
-        "45° to the horizontal",
-        "90° to the vertical"
+        "90° to the vertical",
+        "45° to the horizontal"
       ],
-      "answerIndex": 2,
+      "answerIndex": 3,
       "solution": "**45° to the horizontal.** For web yielding and web crippling checks the load is taken to spread through the flange at a slope of 1:1, that is at 45° to the horizontal.",
       "difficulty": "medium",
       "examTip": {
@@ -775,7 +703,7 @@
       }
     },
     {
-      "id": "PP18-Q033",
+      "id": "PP18-Q030",
       "chapter": "AALL10",
       "subchapter": "AALL1001",
       "marks": 1,
@@ -799,7 +727,7 @@
       }
     },
     {
-      "id": "PP18-Q034",
+      "id": "PP18-Q031",
       "chapter": "ACiE01",
       "subchapter": "ACiE0105",
       "marks": 1,
@@ -823,7 +751,7 @@
       }
     },
     {
-      "id": "PP18-Q035",
+      "id": "PP18-Q032",
       "chapter": "AALL10",
       "subchapter": "AALL1004",
       "marks": 1,
@@ -847,18 +775,18 @@
       }
     },
     {
-      "id": "PP18-Q036",
+      "id": "PP18-Q033",
       "chapter": "ACiE07",
       "subchapter": "ACiE0706",
       "marks": 1,
       "stem": "In a waterlogged area, capillary action worsens the condition because:",
       "options": [
+        "Capillary rise lifts water to the surface and worsens the waterlogging",
         "Capillary rise lowers the water table and relieves the waterlogging",
         "Capillary rise holds the water table steady and changes nothing",
-        "Capillary rise drains surface water into the deeper aquifers",
-        "Capillary rise lifts water to the surface and worsens the waterlogging"
+        "Capillary rise drains surface water into the deeper aquifers"
       ],
-      "answerIndex": 3,
+      "answerIndex": 0,
       "solution": "**Capillary rise lifts water to the surface and worsens the waterlogging.** Where the water table is already high, capillarity carries water into the root zone and up to the surface, where evaporation leaves the dissolved salt behind.",
       "difficulty": "medium",
       "examTip": {
@@ -871,7 +799,7 @@
       }
     },
     {
-      "id": "PP18-Q037",
+      "id": "PP18-Q034",
       "chapter": "ACiE03",
       "subchapter": "ACiE0301",
       "marks": 1,
@@ -895,7 +823,7 @@
       }
     },
     {
-      "id": "PP18-Q038",
+      "id": "PP18-Q035",
       "chapter": "AALL10",
       "subchapter": "AALL1006",
       "marks": 1,
@@ -919,7 +847,7 @@
       }
     },
     {
-      "id": "PP18-Q039",
+      "id": "PP18-Q036",
       "chapter": "AALL10",
       "subchapter": "AALL1005",
       "marks": 1,
@@ -943,18 +871,18 @@
       }
     },
     {
-      "id": "PP18-Q040",
+      "id": "PP18-Q037",
       "chapter": "ACiE09",
       "subchapter": "ACiE0902",
       "marks": 1,
       "stem": "The stopping sight distance required for a design speed of 80 km/h is about:",
       "options": [
-        "120 m",
         "75 m",
+        "120 m",
         "80 m",
         "100 m"
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "solution": "**120 m.** SSD = 0.278·V·t + V²/(254f). With V = 80 km/h, t = 2.5 s and f = 0.35 this gives roughly 56 + 72 m, and IRC adopts 120 m as the design value.",
       "difficulty": "medium",
       "examTip": {
@@ -967,7 +895,7 @@
       }
     },
     {
-      "id": "PP18-Q041",
+      "id": "PP18-Q038",
       "chapter": "ACiE09",
       "subchapter": "ACiE0902",
       "marks": 1,
@@ -991,7 +919,7 @@
       }
     },
     {
-      "id": "PP18-Q042",
+      "id": "PP18-Q039",
       "chapter": "ACiE09",
       "subchapter": "ACiE0904",
       "marks": 1,
@@ -1015,7 +943,7 @@
       }
     },
     {
-      "id": "PP18-Q043",
+      "id": "PP18-Q040",
       "chapter": "ACiE04",
       "subchapter": "ACiE0402",
       "marks": 1,
@@ -1039,18 +967,18 @@
       }
     },
     {
-      "id": "PP18-Q044",
+      "id": "PP18-Q041",
       "chapter": "ACiE04",
       "subchapter": "ACiE0405",
       "marks": 1,
       "stem": "When a system of wheel loads crosses a simply supported girder, the absolute maximum bending moment occurs:",
       "options": [
         "At mid-span, whatever the position of the wheels",
-        "Under one of the wheel loads",
         "Behind the trailing axle, near the support",
+        "Under one of the wheel loads",
         "At the quarter point of the span"
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "solution": "**Under one of the wheel loads.** The absolute maximum occurs under a wheel, at the instant when mid-span bisects the distance between that wheel and the resultant of the whole load system.",
       "difficulty": "medium",
       "examTip": {
@@ -1063,7 +991,7 @@
       }
     },
     {
-      "id": "PP18-Q045",
+      "id": "PP18-Q042",
       "chapter": "ACiE07",
       "subchapter": "ACiE0705",
       "marks": 1,
@@ -1087,7 +1015,7 @@
       }
     },
     {
-      "id": "PP18-Q046",
+      "id": "PP18-Q043",
       "chapter": "ACiE07",
       "subchapter": "ACiE0705",
       "marks": 1,
@@ -1111,7 +1039,7 @@
       }
     },
     {
-      "id": "PP18-Q047",
+      "id": "PP18-Q044",
       "chapter": "ACiE04",
       "subchapter": "ACiE0404",
       "marks": 1,
@@ -1135,7 +1063,7 @@
       }
     },
     {
-      "id": "PP18-Q048",
+      "id": "PP18-Q045",
       "chapter": "ACiE05",
       "subchapter": "ACiE0506",
       "marks": 1,
@@ -1143,10 +1071,10 @@
       "options": [
         "The thickness of the connected members",
         "A fixed 50 mm for every size of nail",
-        "A multiple of the nail shank diameter",
-        "The width of the washer under the nail head"
+        "The width of the washer under the nail head",
+        "A multiple of the nail shank diameter"
       ],
-      "answerIndex": 2,
+      "answerIndex": 3,
       "solution": "**A multiple of the nail shank diameter.** Timber codes set end and edge distances as multiples of the nail diameter — of the order of 12d along the grain in tension and 10d in compression — so that the nail does not split the grain.",
       "difficulty": "medium",
       "examTip": {
@@ -1159,7 +1087,7 @@
       }
     },
     {
-      "id": "PP18-Q049",
+      "id": "PP18-Q046",
       "chapter": "AALL10",
       "subchapter": "AALL1005",
       "marks": 1,
@@ -1183,7 +1111,7 @@
       }
     },
     {
-      "id": "PP18-Q050",
+      "id": "PP18-Q047",
       "chapter": "ACiE06",
       "subchapter": "ACiE0602",
       "marks": 1,
@@ -1207,31 +1135,7 @@
       }
     },
     {
-      "id": "PP18-Q051",
-      "chapter": "ACiE06",
-      "subchapter": "ACiE0602",
-      "marks": 1,
-      "stem": "Which valve is provided at a summit in a pipeline to release accumulated air?",
-      "options": [
-        "Sluice valve",
-        "Reflux valve",
-        "Air valve",
-        "Scour valve"
-      ],
-      "answerIndex": 2,
-      "solution": "**Air valve.** Air collects at high points and throttles the flow; an air valve lets it escape. A scour valve at the low points removes sediment.",
-      "difficulty": "medium",
-      "examTip": {
-        "trap": "The scour valve is the exact counterpart at the bottom of the profile, and the pair are routinely swapped.",
-        "trick": "Air rises, sediment sinks — valve each at its own end.",
-        "mnemonic": "Air at the top, scour at the bottom."
-      },
-      "verification": {
-        "status": "verified"
-      }
-    },
-    {
-      "id": "PP18-Q052",
+      "id": "PP18-Q048",
       "chapter": "ACiE06",
       "subchapter": "ACiE0602",
       "marks": 1,
@@ -1239,10 +1143,10 @@
       "options": [
         "Unplasticised PVC",
         "Asbestos cement",
-        "Vitrified clay",
-        "Steel or HDPE"
+        "Steel or HDPE",
+        "Vitrified clay"
       ],
-      "answerIndex": 3,
+      "answerIndex": 2,
       "solution": "**Steel or HDPE.** Steel and HDPE combine high tensile strength with the ability to take surge pressure, which is what a pressure main demands. Clay and asbestos cement are low-pressure materials.",
       "difficulty": "medium",
       "examTip": {
@@ -1255,18 +1159,18 @@
       }
     },
     {
-      "id": "PP18-Q053",
+      "id": "PP18-Q049",
       "chapter": "ACiE06",
       "subchapter": "ACiE0604",
       "marks": 1,
       "stem": "Rigid underground sewer pipes are normally connected using a:",
       "options": [
-        "Threaded screwed joint",
         "Spigot and socket joint",
+        "Threaded screwed joint",
         "Rigid flanged joint",
         "Welded butt joint"
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "solution": "**Spigot and socket joint.** Rigid sewers are joined with a bell-and-spigot joint sealed by a rubber ring, which stays watertight through the small ground movements that follow backfilling.",
       "difficulty": "medium",
       "examTip": {
@@ -1279,18 +1183,18 @@
       }
     },
     {
-      "id": "PP18-Q054",
+      "id": "PP18-Q050",
       "chapter": "ACiE06",
       "subchapter": "ACiE0604",
       "marks": 1,
       "stem": "In a separate sewerage system, the sewer network is designed to carry:",
       "options": [
         "Storm water only",
-        "Sanitary wastewater and storm water together",
         "Sanitary wastewater only",
+        "Sanitary wastewater and storm water together",
         "Silt flushed from the river bed"
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "solution": "**Sanitary wastewater only.** A separate system runs two networks: one carrying sanitary sewage to the treatment works and one carrying storm water to the nearest watercourse.",
       "difficulty": "medium",
       "examTip": {
@@ -1303,7 +1207,7 @@
       }
     },
     {
-      "id": "PP18-Q055",
+      "id": "PP18-Q051",
       "chapter": "ACiE07",
       "subchapter": "ACiE0704",
       "marks": 1,
@@ -1311,10 +1215,10 @@
       "options": [
         "Divert the river away from the structure altogether",
         "Store flood water for dry-season irrigation",
-        "Trap silt upstream of the structure",
-        "Guide the flow centrally through the waterway"
+        "Guide the flow centrally through the waterway",
+        "Trap silt upstream of the structure"
       ],
-      "answerIndex": 3,
+      "answerIndex": 2,
       "solution": "**Guide the flow centrally through the waterway.** Guide banks confine an alluvial river and steer it through the bridge or weir opening, preventing it from outflanking the structure and attacking the approaches.",
       "difficulty": "medium",
       "examTip": {
@@ -1327,18 +1231,18 @@
       }
     },
     {
-      "id": "PP18-Q056",
+      "id": "PP18-Q052",
       "chapter": "ACiE09",
       "subchapter": "ACiE0904",
       "marks": 1,
       "stem": "Installing a traffic signal at an urban intersection generally:",
       "options": [
-        "Decreases right-angle collisions and increases rear-end collisions",
         "Increases right-angle collisions and decreases rear-end collisions",
         "Eliminates all vehicular delay at the intersection",
-        "Increases the running speed on the turning lanes"
+        "Increases the running speed on the turning lanes",
+        "Decreases right-angle collisions and increases rear-end collisions"
       ],
-      "answerIndex": 0,
+      "answerIndex": 3,
       "solution": "**Decreases right-angle collisions and increases rear-end collisions.** Separating the conflicting movements in time cuts severe right-angle crashes sharply, while the extra stopping raises the number of minor rear-end crashes.",
       "difficulty": "medium",
       "examTip": {
@@ -1351,18 +1255,18 @@
       }
     },
     {
-      "id": "PP18-Q057",
+      "id": "PP18-Q053",
       "chapter": "ACiE09",
       "subchapter": "ACiE0902",
       "marks": 1,
       "stem": "Which of the following is not part of the geometric design of a highway?",
       "options": [
         "Horizontal alignment",
-        "Vertical alignment",
         "Traffic signal",
+        "Vertical alignment",
         "Superelevation"
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "solution": "**Traffic signal.** Geometric design fixes the shape of the road: horizontal alignment, vertical alignment, cross-section and superelevation. Signals belong to traffic control.",
       "difficulty": "medium",
       "examTip": {
@@ -1375,7 +1279,7 @@
       }
     },
     {
-      "id": "PP18-Q058",
+      "id": "PP18-Q054",
       "chapter": "ACiE05",
       "subchapter": "ACiE0502",
       "marks": 1,
@@ -1383,10 +1287,10 @@
       "options": [
         "Compressive strength",
         "Tensile strength",
-        "Shear strength",
-        "Characteristic strength"
+        "Characteristic strength",
+        "Shear strength"
       ],
-      "answerIndex": 3,
+      "answerIndex": 2,
       "solution": "**Characteristic strength.** Characteristic strength is the value below which not more than 5% of test results are expected to fall — fck for concrete and fy for steel.",
       "difficulty": "medium",
       "examTip": {
@@ -1399,18 +1303,18 @@
       }
     },
     {
-      "id": "PP18-Q059",
+      "id": "PP18-Q055",
       "chapter": "ACiE04",
       "subchapter": "ACiE0402",
       "marks": 1,
       "stem": "The property that allows a material to regain its original size and shape when the load is removed is:",
       "options": [
-        "Elasticity",
         "Plasticity",
         "Ductility",
-        "Malleability"
+        "Malleability",
+        "Elasticity"
       ],
-      "answerIndex": 0,
+      "answerIndex": 3,
       "solution": "**Elasticity.** Elasticity is the ability to recover the original size and shape completely once the deforming load is removed.",
       "difficulty": "medium",
       "examTip": {
@@ -1423,18 +1327,18 @@
       }
     },
     {
-      "id": "PP18-Q060",
+      "id": "PP18-Q056",
       "chapter": "ACiE04",
       "subchapter": "ACiE0402",
       "marks": 1,
       "stem": "The stress up to which the strain disappears completely on removal of the load is the:",
       "options": [
-        "Yield stress",
         "Elastic limit",
+        "Yield stress",
         "Plastic limit",
         "Ultimate tensile strength"
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "solution": "**Elastic limit.** The elastic limit is the greatest stress a material can carry and still return to its original dimensions, leaving no permanent strain behind.",
       "difficulty": "medium",
       "examTip": {
@@ -1447,7 +1351,7 @@
       }
     },
     {
-      "id": "PP18-Q061",
+      "id": "PP18-Q057",
       "chapter": "ACiE04",
       "subchapter": "ACiE0402",
       "marks": 1,
@@ -1455,10 +1359,10 @@
       "options": [
         "Yield point",
         "Proportional limit",
-        "Elastic limit",
-        "Rupture point"
+        "Rupture point",
+        "Elastic limit"
       ],
-      "answerIndex": 3,
+      "answerIndex": 2,
       "solution": "**Rupture point.** Past the ultimate stress the bar necks down and the curve falls away to the rupture or breaking point.",
       "difficulty": "medium",
       "examTip": {
@@ -1471,18 +1375,18 @@
       }
     },
     {
-      "id": "PP18-Q062",
+      "id": "PP18-Q058",
       "chapter": "ACiE02",
       "subchapter": "ACiE0201",
       "marks": 1,
       "stem": "The shrinkage limit of a soil is the water content at which:",
       "options": [
-        "Further loss of moisture causes no further reduction in volume",
         "The soil passes from the plastic state to the liquid state",
         "The shear strength of the soil falls to zero",
-        "The volume of voids becomes zero"
+        "The volume of voids becomes zero",
+        "Further loss of moisture causes no further reduction in volume"
       ],
-      "answerIndex": 0,
+      "answerIndex": 3,
       "solution": "**Further loss of moisture causes no further reduction in volume.** The shrinkage limit is the water content below which further drying produces no further reduction in the volume of the soil mass.",
       "difficulty": "medium",
       "examTip": {
@@ -1495,18 +1399,18 @@
       }
     },
     {
-      "id": "PP18-Q063",
+      "id": "PP18-Q059",
       "chapter": "ACiE04",
       "subchapter": "ACiE0406",
       "marks": 1,
       "stem": "For a two-hinged semicircular arch of radius R, the locus of the reaction under a moving load is a:",
       "options": [
-        "Parabolic curve",
         "Straight line",
+        "Parabolic curve",
         "Circular arc",
         "Triangular profile"
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "solution": "**Straight line.** The locus of reactions for a two-hinged semicircular arch is a straight line parallel to the springing line, at a height of πR/2 above it.",
       "difficulty": "medium",
       "examTip": {
@@ -1519,18 +1423,18 @@
       }
     },
     {
-      "id": "PP18-Q064",
+      "id": "PP18-Q060",
       "chapter": "ACiE01",
       "subchapter": "ACiE0104",
       "marks": 1,
       "stem": "The centre of gravity of a body:",
       "options": [
         "Always lies inside the body",
-        "Always lies outside the body",
         "May lie inside or outside the body",
+        "Always lies outside the body",
         "Always lies on the geometric surface"
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "solution": "**May lie inside or outside the body.** The centre of gravity need not lie within the material: for a ring, a hollow sphere or an angle section it falls in the empty space.",
       "difficulty": "medium",
       "examTip": {
@@ -1543,18 +1447,18 @@
       }
     },
     {
-      "id": "PP18-Q065",
+      "id": "PP18-Q061",
       "chapter": "ACiE01",
       "subchapter": "ACiE0104",
       "marks": 1,
       "stem": "The distance of the centroid of a solid quadrant of a circle of radius R from each of its straight edges is:",
       "options": [
-        "4R/(3π)",
         "2R/π",
         "3R/8",
-        "R/2"
+        "R/2",
+        "4R/(3π)"
       ],
-      "answerIndex": 0,
+      "answerIndex": 3,
       "solution": "**4R/(3π).** For a solid quarter circle of radius R, symmetry gives x̄ = ȳ = 4R/(3π) measured from each straight edge.",
       "difficulty": "medium",
       "examTip": {
@@ -1567,18 +1471,18 @@
       }
     },
     {
-      "id": "PP18-Q066",
+      "id": "PP18-Q062",
       "chapter": "AALL10",
       "subchapter": "AALL1002",
       "marks": 1,
       "stem": "In the sum-of-years'-digits method of depreciation, the sum of digits for a useful life of 4 years is:",
       "options": [
-        "8",
         "10",
+        "8",
         "15",
         "12"
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "solution": "**10.** The sum of the years' digits for a four-year life is 1 + 2 + 3 + 4 = 10, or n(n+1)/2 = 4 × 5 / 2.",
       "difficulty": "medium",
       "examTip": {
@@ -1591,18 +1495,18 @@
       }
     },
     {
-      "id": "PP18-Q067",
+      "id": "PP18-Q063",
       "chapter": "ACiE02",
       "subchapter": "ACiE0205",
       "marks": 1,
       "stem": "An open caisson or well foundation is used chiefly for:",
       "options": [
         "Shallow residential footings",
-        "Reinforcing a pavement subgrade",
         "Bridge piers",
+        "Reinforcing a pavement subgrade",
         "Stabilising a hill slope"
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "solution": "**Bridge piers.** An open caisson is sunk through soft riverbed material down to firm strata, which is why it is the standard foundation for bridge piers and waterfront structures.",
       "difficulty": "medium",
       "examTip": {
@@ -1615,7 +1519,7 @@
       }
     },
     {
-      "id": "PP18-Q068",
+      "id": "PP18-Q064",
       "chapter": "AALL10",
       "subchapter": "AALL1004",
       "marks": 1,
@@ -1623,10 +1527,10 @@
       "options": [
         "Increases the quantity of material required for the works",
         "Replaces the formal contract documents",
-        "Removes the need for a site safety risk assessment",
-        "Coordinates the team and prevents costly construction errors"
+        "Coordinates the team and prevents costly construction errors",
+        "Removes the need for a site safety risk assessment"
       ],
-      "answerIndex": 3,
+      "answerIndex": 2,
       "solution": "**Coordinates the team and prevents costly construction errors.** Clear communication aligns the parties, settles technical queries early and keeps misinterpretation off the site, where correcting it is expensive.",
       "difficulty": "medium",
       "examTip": {
@@ -1639,18 +1543,18 @@
       }
     },
     {
-      "id": "PP18-Q069",
+      "id": "PP18-Q065",
       "chapter": "ACiE03",
       "subchapter": "ACiE0306",
       "marks": 1,
       "stem": "Progressive deterioration of a river watershed is caused primarily by:",
       "options": [
-        "Flooding and landslides",
         "Lack of coordination among the people of the catchment",
+        "Flooding and landslides",
         "Prolonged drought and soil erosion",
         "Natural channel scouring and vegetation growth"
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "solution": "**Lack of coordination among the people of the catchment.** Floods, landslides and erosion are the symptoms. Sustained deterioration comes from the failure of the community and its institutions to manage the catchment together.",
       "difficulty": "medium",
       "examTip": {
@@ -1663,18 +1567,18 @@
       }
     },
     {
-      "id": "PP18-Q070",
+      "id": "PP18-Q066",
       "chapter": "ACiE07",
       "subchapter": "ACiE0702",
       "marks": 1,
       "stem": "In a stable alluvial channel the bed neither scours nor silts when the mean velocity V is:",
       "options": [
         "Less than the critical velocity V₀",
-        "Greater than the critical velocity V₀",
         "Equal to the critical velocity V₀",
+        "Greater than the critical velocity V₀",
         "Independent of the critical velocity V₀"
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "solution": "**Equal to the critical velocity V₀.** Kennedy's critical velocity V₀ is the velocity that generates just enough eddy to hold the silt in suspension. At V = V₀ the channel neither scours nor silts.",
       "difficulty": "medium",
       "examTip": {
@@ -1687,7 +1591,7 @@
       }
     },
     {
-      "id": "PP18-Q071",
+      "id": "PP18-Q067",
       "chapter": "ACiE02",
       "subchapter": "ACiE0204",
       "marks": 1,
@@ -1695,10 +1599,10 @@
       "options": [
         "The retaining wall moves away from the backfill",
         "The retaining wall is pushed into the backfill",
-        "The passive wedge behind the wall has failed",
-        "The retaining wall undergoes no lateral movement"
+        "The retaining wall undergoes no lateral movement",
+        "The passive wedge behind the wall has failed"
       ],
-      "answerIndex": 3,
+      "answerIndex": 2,
       "solution": "**The retaining wall undergoes no lateral movement.** The at-rest condition applies when the wall does not move at all, so the backfill keeps the lateral stress it had in the ground.",
       "difficulty": "medium",
       "examTip": {
@@ -1711,31 +1615,7 @@
       }
     },
     {
-      "id": "PP18-Q072",
-      "chapter": "ACiE02",
-      "subchapter": "ACiE0204",
-      "marks": 1,
-      "stem": "A piston sampler is used to obtain:",
-      "options": [
-        "Undisturbed samples of soft clay",
-        "Disturbed samples of gravel",
-        "Rock cores",
-        "Water samples from a borehole"
-      ],
-      "answerIndex": 0,
-      "solution": "**Undisturbed samples of soft clay.** The piston keeps the tube sealed on the way down and holds the sample by suction on the way up, which is what soft clay needs.",
-      "difficulty": "medium",
-      "examTip": {
-        "trap": "A split-spoon sampler is the familiar one from the SPT, and it returns a *disturbed* sample.",
-        "trick": "Undisturbed sampling of soft soil needs a thin wall and a piston.",
-        "mnemonic": "Piston for soft, undisturbed clay."
-      },
-      "verification": {
-        "status": "verified"
-      }
-    },
-    {
-      "id": "PP18-Q073",
+      "id": "PP18-Q068",
       "chapter": "ACiE02",
       "subchapter": "ACiE0202",
       "marks": 1,
@@ -1743,10 +1623,10 @@
       "options": [
         "Falls immediately below its initial value",
         "Does not change at all",
-        "Rises by the full increment of total stress",
-        "Drives the effective stress negative"
+        "Drives the effective stress negative",
+        "Rises by the full increment of total stress"
       ],
-      "answerIndex": 2,
+      "answerIndex": 3,
       "solution": "**Rises by the full increment of total stress.** The water cannot escape, so the whole total-stress increment is carried by the pore water: Δu = Δσ, and the effective stress is unchanged at that instant.",
       "difficulty": "medium",
       "examTip": {
@@ -1759,18 +1639,18 @@
       }
     },
     {
-      "id": "PP18-Q074",
+      "id": "PP18-Q069",
       "chapter": "ACiE07",
       "subchapter": "ACiE0702",
       "marks": 1,
       "stem": "In Kennedy's silt theory, the critical velocity ratio m depends chiefly on:",
       "options": [
         "The hydraulic mean radius",
+        "The grade and size of the silt carried",
         "The bed slope of the canal",
-        "Manning's roughness coefficient",
-        "The grade and size of the silt carried"
+        "Manning's roughness coefficient"
       ],
-      "answerIndex": 3,
+      "answerIndex": 1,
       "solution": "**The grade and size of the silt carried.** The critical velocity ratio m = V/V₀ corrects Kennedy's V₀ = 0.55 C y^0.64 for the grade of the silt: above one for coarse material, below one for fine.",
       "difficulty": "medium",
       "examTip": {
@@ -1783,18 +1663,18 @@
       }
     },
     {
-      "id": "PP18-Q075",
+      "id": "PP18-Q070",
       "chapter": "ACiE01",
       "subchapter": "ACiE0103",
       "marks": 1,
       "stem": "In a staircase, the vertical member standing on the tread and supporting the handrail is the:",
       "options": [
-        "Baluster",
         "Newel post",
         "Riser",
+        "Baluster",
         "String"
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "solution": "**Baluster.** A baluster is the vertical member standing on the tread or string and carrying the handrail. The newel is the heavier post at the ends and turns of the flight.",
       "difficulty": "medium",
       "examTip": {
@@ -1807,18 +1687,18 @@
       }
     },
     {
-      "id": "PP18-Q076",
+      "id": "PP18-Q071",
       "chapter": "ACiE06",
       "subchapter": "ACiE0605",
       "marks": 1,
       "stem": "Night soil is another name for:",
       "options": [
         "Sullage",
-        "Human excreta",
         "Sludge",
-        "Refuse"
+        "Refuse",
+        "Human excreta"
       ],
-      "answerIndex": 1,
+      "answerIndex": 3,
       "solution": "**Human excreta.** Night soil is untreated human excreta collected from dry latrines, named for the hour at which it used to be carried away.",
       "difficulty": "medium",
       "examTip": {
@@ -1831,18 +1711,18 @@
       }
     },
     {
-      "id": "PP18-Q077",
+      "id": "PP18-Q072",
       "chapter": "ACiE06",
       "subchapter": "ACiE0601",
       "marks": 1,
       "stem": "Alkalinity in a natural water is caused mainly by:",
       "options": [
+        "Bicarbonates, carbonates and hydroxides",
         "Chlorides, nitrates and sulphates",
         "Sodium and potassium ions",
-        "Dissolved silica and iron",
-        "Bicarbonates, carbonates and hydroxides"
+        "Dissolved silica and iron"
       ],
-      "answerIndex": 3,
+      "answerIndex": 0,
       "solution": "**Bicarbonates, carbonates and hydroxides.** Alkalinity is the water's capacity to neutralise acid, and it comes almost entirely from bicarbonate, carbonate and hydroxide ions.",
       "difficulty": "medium",
       "examTip": {
@@ -1855,18 +1735,18 @@
       }
     },
     {
-      "id": "PP18-Q078",
+      "id": "PP18-Q073",
       "chapter": "ACiE06",
       "subchapter": "ACiE0603",
       "marks": 1,
       "stem": "The lime-soda process in a water treatment plant is used for:",
       "options": [
-        "Removing hardness",
         "Killing pathogenic bacteria",
         "Removing turbidity",
+        "Removing hardness",
         "Fluoridating the supply"
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "solution": "**Removing hardness.** Lime–soda softening precipitates calcium as carbonate and magnesium as hydroxide, removing both carbonate and non-carbonate hardness.",
       "difficulty": "medium",
       "examTip": {
@@ -1879,18 +1759,18 @@
       }
     },
     {
-      "id": "PP18-Q079",
+      "id": "PP18-Q074",
       "chapter": "ACiE06",
       "subchapter": "ACiE0605",
       "marks": 1,
       "stem": "In a conventional activated sludge plant, the return activated sludge is typically:",
       "options": [
         "0% to 20% of the incoming flow",
-        "20% to 50% of the incoming flow",
         "50% to 100% of the incoming flow",
-        "100% to 150% of the incoming flow"
+        "100% to 150% of the incoming flow",
+        "20% to 50% of the incoming flow"
       ],
-      "answerIndex": 1,
+      "answerIndex": 3,
       "solution": "**20% to 50% of the incoming flow.** Return activated sludge is normally recirculated at 20 to 50% of the incoming flow, most often around 25 to 30%, to hold the MLSS in the aeration tank.",
       "difficulty": "medium",
       "examTip": {
@@ -1903,18 +1783,18 @@
       }
     },
     {
-      "id": "PP18-Q080",
+      "id": "PP18-Q075",
       "chapter": "ACiE03",
       "subchapter": "ACiE0302",
       "marks": 1,
       "stem": "The piezometric head at a point in a fluid is the sum of:",
       "options": [
+        "Pressure head and datum head",
         "Pressure head and velocity head",
         "Datum head and velocity head",
-        "Pressure head and datum head",
         "Total head and friction head"
       ],
-      "answerIndex": 2,
+      "answerIndex": 0,
       "solution": "**Pressure head and datum head.** Piezometric head is pressure head plus datum head, p/γ + z. Adding the velocity head to it gives the total head.",
       "difficulty": "medium",
       "examTip": {
@@ -1927,18 +1807,18 @@
       }
     },
     {
-      "id": "PP18-Q081",
+      "id": "PP18-Q076",
       "chapter": "ACiE07",
       "subchapter": "ACiE0701",
       "marks": 1,
       "stem": "The optimum interval between two successive irrigations is the ratio of:",
       "options": [
-        "Readily available moisture depth to daily consumptive use",
         "Field capacity to the total crop water requirement",
+        "Readily available moisture depth to daily consumptive use",
         "Wilting point depth to the root zone storage capacity",
         "Depth of water applied to the base period of the crop"
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "solution": "**Readily available moisture depth to daily consumptive use.** The interval is the depth of readily available moisture in the root zone divided by the daily consumptive use — that is, how many days the stored water will last.",
       "difficulty": "medium",
       "examTip": {
@@ -1951,18 +1831,18 @@
       }
     },
     {
-      "id": "PP18-Q082",
+      "id": "PP18-Q077",
       "chapter": "ACiE07",
       "subchapter": "ACiE0703",
       "marks": 1,
       "stem": "The crest of the undersluice is kept, relative to the sill of the canal head regulator:",
       "options": [
         "1.0 m to 2.0 m above",
-        "1.0 m to 2.0 m below",
         "0.2 m to 0.5 m below",
-        "0.2 m to 0.5 m above"
+        "0.2 m to 0.5 m above",
+        "1.0 m to 2.0 m below"
       ],
-      "answerIndex": 1,
+      "answerIndex": 3,
       "solution": "**1.0 m to 2.0 m below.** The undersluice crest is kept 1.0 to 2.0 m below the head regulator sill so that a still pocket forms in front of the regulator and the silt settles there to be scoured away.",
       "difficulty": "medium",
       "examTip": {
@@ -1975,18 +1855,18 @@
       }
     },
     {
-      "id": "PP18-Q083",
+      "id": "PP18-Q078",
       "chapter": "ACiE08",
       "subchapter": "ACiE0802",
       "marks": 1,
       "stem": "A power station that is highly flexible in operation but expensive to run is best used as a:",
       "options": [
+        "Peak load plant",
         "Base load plant",
         "Run-of-river plant",
-        "Peak load plant",
         "Nuclear plant"
       ],
-      "answerIndex": 2,
+      "answerIndex": 0,
       "solution": "**Peak load plant.** A peak load plant starts and stops quickly to follow the daily peak, and that flexibility is paid for in a higher running cost per unit.",
       "difficulty": "medium",
       "examTip": {
@@ -1999,18 +1879,18 @@
       }
     },
     {
-      "id": "PP18-Q084",
+      "id": "PP18-Q079",
       "chapter": "ACiE08",
       "subchapter": "ACiE0802",
       "marks": 1,
       "stem": "The most critical parameter in selecting a peak load power station is:",
       "options": [
         "A continuous fuel supply over 24 hours",
+        "Short start-up time and rapid response",
         "A high capital construction cost",
-        "A zero operating cost",
-        "Short start-up time and rapid response"
+        "A zero operating cost"
       ],
-      "answerIndex": 3,
+      "answerIndex": 1,
       "solution": "**Short start-up time and rapid response.** What a peaking station must do is come on load quickly, so start-up time and ramp rate govern the choice of plant.",
       "difficulty": "medium",
       "examTip": {
@@ -2023,18 +1903,18 @@
       }
     },
     {
-      "id": "PP18-Q085",
+      "id": "PP18-Q080",
       "chapter": "ACiE08",
       "subchapter": "ACiE0802",
       "marks": 1,
       "stem": "A load curve of a power system shows:",
       "options": [
         "The reservoir storage volume",
-        "The peak and minimum demand",
         "The structural dead load",
+        "The peak and minimum demand",
         "The velocity in the penstock"
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "solution": "**The peak and minimum demand.** A load curve plots demand against time, so it shows the peak and minimum loads directly, and the area under it is the energy supplied.",
       "difficulty": "medium",
       "examTip": {
@@ -2047,18 +1927,18 @@
       }
     },
     {
-      "id": "PP18-Q086",
+      "id": "PP18-Q081",
       "chapter": "ACiE03",
       "subchapter": "ACiE0306",
       "marks": 1,
       "stem": "A double mass curve in hydrology is used to:",
       "options": [
+        "Check and adjust the consistency of a rainfall record",
         "Compute the peak flood discharge",
         "Determine the average evaporation loss",
-        "Check and adjust the consistency of a rainfall record",
         "Estimate the rate of groundwater recharge"
       ],
-      "answerIndex": 2,
+      "answerIndex": 0,
       "solution": "**Check and adjust the consistency of a rainfall record.** A double mass curve plots a station's cumulative rainfall against the cumulative mean of its neighbours; a change of slope reveals an inconsistency to be corrected.",
       "difficulty": "medium",
       "examTip": {
@@ -2071,18 +1951,18 @@
       }
     },
     {
-      "id": "PP18-Q087",
+      "id": "PP18-Q082",
       "chapter": "ACiE08",
       "subchapter": "ACiE0803",
       "marks": 1,
       "stem": "A concrete gravity dam is best founded on:",
       "options": [
         "A deep permeable sand stratum",
+        "Sound unweathered bedrock",
         "A soft marine clay layer",
-        "A recent silt deposit",
-        "Sound unweathered bedrock"
+        "A recent silt deposit"
       ],
-      "answerIndex": 3,
+      "answerIndex": 1,
       "solution": "**Sound unweathered bedrock.** A gravity dam resists by its own weight, so it needs a foundation able to take high compressive stress and resist sliding — sound, unweathered rock.",
       "difficulty": "medium",
       "examTip": {
@@ -2095,18 +1975,18 @@
       }
     },
     {
-      "id": "PP18-Q088",
+      "id": "PP18-Q083",
       "chapter": "ACiE09",
       "subchapter": "ACiE0905",
       "marks": 1,
       "stem": "A concrete rigid pavement is normally opened to heavy traffic after:",
       "options": [
-        "28 days",
         "3 days",
         "7 days",
+        "28 days",
         "60 days"
       ],
-      "answerIndex": 0,
+      "answerIndex": 2,
       "solution": "**28 days.** A rigid pavement reaches its design strength at 28 days, which is when it is opened to heavy traffic unless an early-strength mix has been used.",
       "difficulty": "medium",
       "examTip": {
@@ -2119,31 +1999,7 @@
       }
     },
     {
-      "id": "PP18-Q089",
-      "chapter": "ACiE09",
-      "subchapter": "ACiE0906",
-      "marks": 1,
-      "stem": "In a mass haul diagram, a falling (negative) ordinate indicates:",
-      "options": [
-        "Cut",
-        "A borrow pit",
-        "Fill",
-        "A spoil heap"
-      ],
-      "answerIndex": 2,
-      "solution": "**Fill.** The curve accumulates cut as positive and fill as negative, so a falling section means earth is being placed rather than removed.",
-      "difficulty": "medium",
-      "examTip": {
-        "trap": "Cut and fill are offered together and the sign convention is the entire question.",
-        "trick": "Rising means earth is being won; falling means it is being used.",
-        "mnemonic": "Up is cut, down is fill."
-      },
-      "verification": {
-        "status": "verified"
-      }
-    },
-    {
-      "id": "PP18-Q090",
+      "id": "PP18-Q084",
       "chapter": "ACiE04",
       "subchapter": "ACiE0401",
       "marks": 1,
@@ -2167,18 +2023,18 @@
       }
     },
     {
-      "id": "PP18-Q091",
+      "id": "PP18-Q085",
       "chapter": "ACiE03",
       "subchapter": "ACiE0304",
       "marks": 1,
       "stem": "The flow of water inside a penstock is:",
       "options": [
-        "Turbulent",
         "Laminar",
+        "Turbulent",
         "Laminar near the entry and turbulent beyond",
         "Unpredictable"
       ],
-      "answerIndex": 0,
+      "answerIndex": 1,
       "solution": "**Turbulent.** Penstock velocities and diameters put the Reynolds number far above 4000, so the flow is firmly turbulent along the whole length.",
       "difficulty": "medium",
       "examTip": {
@@ -2191,18 +2047,18 @@
       }
     },
     {
-      "id": "PP18-Q092",
+      "id": "PP18-Q086",
       "chapter": "ACiE08",
       "subchapter": "ACiE0805",
       "marks": 1,
       "stem": "A pressure relief valve on a penstock is installed to:",
       "options": [
         "Prevent the backflow of water into the forebay",
-        "Prevent excessive pressure from bursting the pipe",
         "Release trapped air from the pipeline",
+        "Prevent excessive pressure from bursting the pipe",
         "Measure the discharge passing the valve"
       ],
-      "answerIndex": 1,
+      "answerIndex": 2,
       "solution": "**Prevent excessive pressure from bursting the pipe.** A pressure relief valve opens when the pressure exceeds its set limit, bleeding off the surge before it can burst the pipe.",
       "difficulty": "medium",
       "examTip": {
@@ -2215,7 +2071,7 @@
       }
     },
     {
-      "id": "PP18-Q093",
+      "id": "PP18-Q087",
       "chapter": "ACiE03",
       "subchapter": "ACiE0302",
       "marks": 1,
@@ -2239,7 +2095,7 @@
       }
     },
     {
-      "id": "PP18-Q094",
+      "id": "PP18-Q088",
       "chapter": "ACiE05",
       "subchapter": "ACiE0503",
       "marks": 1,
@@ -2263,31 +2119,7 @@
       }
     },
     {
-      "id": "PP18-Q095",
-      "chapter": "ACiE05",
-      "subchapter": "ACiE0504",
-      "marks": 1,
-      "stem": "The minimum percentage of tension reinforcement in an RCC beam as per IS 456 is:",
-      "options": [
-        "0.12% of the gross area",
-        "0.85/fy of the effective area",
-        "0.20% of the gross area",
-        "1% of the gross area"
-      ],
-      "answerIndex": 1,
-      "solution": "**0.85/fy of the effective area.** As/(bd) shall not be less than 0.85/fy, which gives about 0.205% for Fe415 steel.",
-      "difficulty": "medium",
-      "examTip": {
-        "trap": "0.12% is the minimum for a *slab* with high-strength deformed bars, a figure from the same code and the same chapter.",
-        "trick": "Beams use a formula in fy; slabs use a flat percentage.",
-        "mnemonic": "Beam 0.85/fy, slab 0.12%."
-      },
-      "verification": {
-        "status": "verified"
-      }
-    },
-    {
-      "id": "PP18-Q096",
+      "id": "PP18-Q089",
       "chapter": "ACiE03",
       "subchapter": "ACiE0304",
       "marks": 1,
@@ -2311,18 +2143,18 @@
       }
     },
     {
-      "id": "PP18-Q097",
+      "id": "PP18-Q090",
       "chapter": "ACiE01",
       "subchapter": "ACiE0101",
       "marks": 1,
       "stem": "The rate of hydration of cement:",
       "options": [
-        "Increases as the curing temperature rises",
         "Is highest at freezing point",
         "Is unaffected by temperature",
-        "Falls as the curing temperature rises"
+        "Falls as the curing temperature rises",
+        "Increases as the curing temperature rises"
       ],
-      "answerIndex": 0,
+      "answerIndex": 3,
       "solution": "**Increases as the curing temperature rises.** Hydration is a chemical reaction and speeds up with temperature: warm curing gives rapid early strength, while cold curing delays the set.",
       "difficulty": "medium",
       "examTip": {
@@ -2335,18 +2167,18 @@
       }
     },
     {
-      "id": "PP18-Q098",
+      "id": "PP18-Q091",
       "chapter": "ACiE01",
       "subchapter": "ACiE0106",
       "marks": 1,
       "stem": "The value of a structure at the end of its useful life, without being dismantled, is called its:",
       "options": [
-        "Scrap value",
         "Salvage value",
+        "Scrap value",
         "Book value",
         "Market value"
       ],
-      "answerIndex": 1,
+      "answerIndex": 0,
       "solution": "**Salvage value.** Salvage value is what a property is worth at the end of its useful life without being dismantled. Dismantled and sold as material, it becomes the scrap value.",
       "difficulty": "medium",
       "examTip": {
@@ -2359,18 +2191,18 @@
       }
     },
     {
-      "id": "PP18-Q099",
+      "id": "PP18-Q092",
       "chapter": "ACiE06",
       "subchapter": "ACiE0603",
       "marks": 1,
       "stem": "The material used as the top filtering medium in a slow sand filter is:",
       "options": [
         "Coarse gravel",
-        "Crushed granite",
         "Fine sand",
+        "Crushed granite",
         "Activated carbon"
       ],
-      "answerIndex": 2,
+      "answerIndex": 1,
       "solution": "**Fine sand.** The top layer of a slow sand filter is fine sand of effective size about 0.2 to 0.3 mm, on which the schmutzdecke forms and does the biological work.",
       "difficulty": "medium",
       "examTip": {
@@ -2383,7 +2215,7 @@
       }
     },
     {
-      "id": "PP18-Q100",
+      "id": "PP18-Q093",
       "chapter": "ACiE01",
       "subchapter": "ACiE0101",
       "marks": 1,
@@ -2401,6 +2233,174 @@
         "trap": "The question asks which condition does not cause decay — three of the four options are classic decay conditions.",
         "trick": "Dry timber is safe timber.",
         "mnemonic": "No moisture, no fungus."
+      },
+      "verification": {
+        "status": "verified"
+      }
+    },
+    {
+      "id": "PP18-Q094",
+      "chapter": "ACiE07",
+      "subchapter": "ACiE0701",
+      "marks": 1,
+      "stem": "The Blaney-Criddle method is used to find:",
+      "options": [
+        "Evapotranspiration",
+        "Soil moisture",
+        "Discharge",
+        "Sediment load"
+      ],
+      "answerIndex": 0,
+      "solution": "**Evapotranspiration.** The Blaney–Criddle formula estimates the consumptive use of a crop from the mean temperature and the monthly percentage of daytime hours. It is a temperature-based estimate of evapotranspiration, used where measured data are scarce.",
+      "difficulty": "medium",
+      "examTip": {
+        "trap": "It estimates a demand, not a supply — discharge and sediment load are measured in the channel, never computed from temperature.",
+        "trick": "Temperature and daylight hours in, crop water use out.",
+        "mnemonic": "Blaney–Criddle gives the consumptive use."
+      },
+      "verification": {
+        "status": "verified"
+      }
+    },
+    {
+      "id": "PP18-Q095",
+      "chapter": "ACiE07",
+      "subchapter": "ACiE0705",
+      "marks": 1,
+      "stem": "In which type of canal outlet does the discharge depend directly on the difference in working head?",
+      "options": [
+        "Semi-modular outlet",
+        "Non-modular outlet",
+        "Rigid modular outlet",
+        "Venturi flume"
+      ],
+      "answerIndex": 1,
+      "solution": "**Non-modular outlet.** A non-modular outlet is a plain submerged pipe or orifice, so its discharge varies with the difference between the distributary and watercourse levels. A semi-module depends on the distributary level alone and a rigid module on neither.",
+      "difficulty": "medium",
+      "examTip": {
+        "trap": "The three types are graded by how far they ignore the head, and the names invert the intuition: non-modular is the one that depends on it most.",
+        "trick": "Non-modular means no control, so the head decides the discharge.",
+        "mnemonic": "Non-modular follows the head, rigid ignores it."
+      },
+      "verification": {
+        "status": "verified"
+      }
+    },
+    {
+      "id": "PP18-Q096",
+      "chapter": "ACiE06",
+      "subchapter": "ACiE0601",
+      "marks": 1,
+      "stem": "Blue baby syndrome is caused by contamination of drinking water with:",
+      "options": [
+        "Nitrite",
+        "Sulphite",
+        "Nitrate",
+        "Sulphate"
+      ],
+      "answerIndex": 2,
+      "solution": "**Nitrate.** Methaemoglobinaemia, or blue baby syndrome, follows from nitrate in drinking water. Bacteria in an infant's gut reduce the nitrate to nitrite, which stops the haemoglobin carrying oxygen.",
+      "difficulty": "medium",
+      "examTip": {
+        "trap": "Nitrite is what does the damage and it is printed first, but the contaminant in the water — and the one the drinking water standard limits — is nitrate.",
+        "trick": "Nitrate goes in; nitrite is what it becomes.",
+        "mnemonic": "Blue baby means nitrate in the water."
+      },
+      "verification": {
+        "status": "verified"
+      }
+    },
+    {
+      "id": "PP18-Q097",
+      "chapter": "ACiE03",
+      "subchapter": "ACiE0302",
+      "marks": 1,
+      "stem": "Which of the following units of pressure is the smallest?",
+      "options": [
+        "1 cm of water",
+        "1 millibar",
+        "1 N/cm²",
+        "1 mm of mercury"
+      ],
+      "answerIndex": 0,
+      "solution": "**1 cm of water.** Converted to pascals: 1 cm of water ≈ 98 Pa, 1 millibar = 100 Pa, 1 mm of mercury ≈ 133 Pa and 1 N/cm² = 10 000 Pa. The centimetre of water is the smallest.",
+      "difficulty": "medium",
+      "examTip": {
+        "trap": "The millibar is within two per cent of the answer, so the comparison has to be worked out rather than judged by eye.",
+        "trick": "Convert every option to pascals before comparing them.",
+        "mnemonic": "Water 98, millibar 100, mercury 133."
+      },
+      "verification": {
+        "status": "verified"
+      }
+    },
+    {
+      "id": "PP18-Q098",
+      "chapter": "ACiE03",
+      "subchapter": "ACiE0304",
+      "marks": 1,
+      "stem": "The head loss coefficient of a fully open butterfly valve is about:",
+      "options": [
+        "0.1",
+        "0.4",
+        "1",
+        "0.8"
+      ],
+      "answerIndex": 1,
+      "solution": "**0.4.** A butterfly valve held fully open still leaves its disc edge-on in the stream, so it is not as free as a gate valve: K is about 0.3 to 0.4, against roughly 0.2 for a gate valve fully open.",
+      "difficulty": "medium",
+      "examTip": {
+        "trap": "Even wide open the disc never leaves the flow, so the coefficient cannot fall to the near-zero value a gate valve reaches.",
+        "trick": "The disc stays in the stream however far it is turned.",
+        "mnemonic": "Butterfly 0.4, gate 0.2."
+      },
+      "verification": {
+        "status": "verified"
+      }
+    },
+    {
+      "id": "PP18-Q099",
+      "chapter": "ACiE09",
+      "subchapter": "ACiE0903",
+      "marks": 1,
+      "stem": "Which property of bitumen makes it suitable for road construction?",
+      "options": [
+        "High tensile strength",
+        "Low viscosity",
+        "High ductility",
+        "High compressive strength"
+      ],
+      "answerIndex": 2,
+      "solution": "**High ductility.** Ductility lets the binder stretch without cracking as the pavement flexes under traffic and moves with temperature. The standard test requires the briquette to draw out at least 50 cm before it breaks.",
+      "difficulty": "medium",
+      "examTip": {
+        "trap": "Low viscosity is wanted only while the mix is being laid; in service the binder has to be stiff enough to hold the aggregate in place.",
+        "trick": "The aggregate carries the load — the binder only has to stretch with it.",
+        "mnemonic": "Bitumen binds by stretching."
+      },
+      "verification": {
+        "status": "verified"
+      }
+    },
+    {
+      "id": "PP18-Q100",
+      "chapter": "ACiE05",
+      "subchapter": "ACiE0502",
+      "marks": 1,
+      "stem": "The relationship between the flexural strength and the characteristic compressive strength of concrete as per IS 456 is:",
+      "options": [
+        "fcr = 5000√fck",
+        "fcr = 0.35√fck",
+        "fcr = 0.7fck",
+        "fcr = 0.7√fck"
+      ],
+      "answerIndex": 3,
+      "solution": "**fcr = 0.7√fck.** The modulus of rupture is taken as 0.7√fck in newtons per square millimetre, which is used in the deflection and cracking checks.",
+      "difficulty": "medium",
+      "examTip": {
+        "trap": "5000√fck is the modulus of elasticity — the same square root in the same code, but a stiffness rather than a strength.",
+        "trick": "0.7 for rupture, 5000 for elasticity.",
+        "mnemonic": "Rupture 0.7, E 5000."
       },
       "verification": {
         "status": "verified"
