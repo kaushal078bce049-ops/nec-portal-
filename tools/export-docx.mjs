@@ -559,14 +559,30 @@ function main() {
           'A genuine NEC sitting, fully solved', PAST_BLURB, 'Set', st.slug));
     });
 
+    /*
+     * Sets 6-10 are the Live Exam block and are renamed on the way out. Every
+     * other model set keeps the number printed on its own cover.
+     *
+     * Named as a range rather than taken by slice position, because a slice
+     * silently drops whatever grows past it: sets 11 and 12 were added to the
+     * portal and exported nowhere, and the shortfall showed only as a count in
+     * the checker. The file prefix still runs 1.1, 1.2 ... so the folder sorts,
+     * but the document name follows the cover -- "Model Set 11" inside a file
+     * called "Model Set-6" would look like a mistake, which is the same reason
+     * the Live Exam block is renamed in the first place.
+     */
+    const LIVE_FROM = 6;
+    const LIVE_TO = 10;
     const model = loadSets('model-sets');
-    model.slice(0, 5).forEach((st, i) => {
+    const isLive = (st) => st.order >= LIVE_FROM && st.order <= LIVE_TO;
+
+    model.filter((st) => !isLive(st)).forEach((st, i) => {
       emit(path.join(PD, 'Model Questions'),
-        safeName(`1.${i + 1} Model Set-${i + 1}.md`),
+        safeName(`1.${i + 1} Model Set-${st.order}.md`),
         buildSets('model-sets', 'Model Questions',
           'Authored to the current NEC pattern', MODEL_BLURB, 'Set', st.slug));
     });
-    model.slice(5, 10).forEach((st, i) => {
+    model.filter(isLive).forEach((st, i) => {
       const name = `Live Exam Set ${i + 1}`;
       emit(path.join(PD, 'Live Exam Sets'),
         safeName(`1.${i + 1} Live Exam Set-${i + 1}.md`),

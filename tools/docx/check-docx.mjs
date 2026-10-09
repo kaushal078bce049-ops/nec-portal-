@@ -126,6 +126,25 @@ const expect = {
   model: countIn(path.join(CONTENT, 'questions/model-sets')),
 };
 
+/*
+ * How many documents each folder should hold, counted from the content rather
+ * than written down here.
+ *
+ * The counts used to be literals, and every time the catalogue grew the check
+ * reported the growth as a fault: 20 past papers against an expected 15, an
+ * eleventh chapter folder against an expected 10. A check that cries wolf after
+ * every addition stops being read, and it was exactly that noise that hid a
+ * real fault -- model sets 11 and 12 were never exported at all.
+ */
+const filesIn = (dir) => fs.readdirSync(path.join(CONTENT, dir)).filter((f) => f.endsWith('.json')).length;
+const syllabus = JSON.parse(fs.readFileSync(path.join(CONTENT, 'syllabus.json'), 'utf8'));
+expect.pastFiles = filesIn('questions/past-papers');
+expect.modelFiles = filesIn('questions/model-sets');
+// Each chapter folder holds Notes, Practice Questions and Quick Revision, and
+// the extra revision-only sections carry the third of those alone.
+expect.chapterFolders = syllabus.chapters.length + (syllabus.extraRevisionSections?.length ?? 0);
+expect.chapterFiles = syllabus.chapters.length * 3 + (syllabus.extraRevisionSections?.length ?? 0);
+
 console.log('\n  Against the content:\n');
 const check = (label, file, want) => {
   const got = byFile.get(file);
@@ -164,12 +183,12 @@ if (chapterFiles.length) {
   const inNotes = sumWhere(isNotes);
   const folders = new Set(chapterFiles.map((k) => k.split('/')[1])).size;
 
-  if (folders !== 10) bad(`chapters/: ${folders} folders, expected 10`);
-  if (chapterFiles.length !== 30) bad(`chapters/: ${chapterFiles.length} files, expected 30`);
+  if (folders !== expect.chapterFolders) bad(`chapters/: ${folders} folders, syllabus has ${expect.chapterFolders}`);
+  if (chapterFiles.length !== expect.chapterFiles) bad(`chapters/: ${chapterFiles.length} files, syllabus wants ${expect.chapterFiles}`);
   if (mcq !== expect.practice) bad(`chapter MCQ files total ${mcq}, content has ${expect.practice}`);
   if (inNotes !== 0) bad(`chapter Notes files hold ${inNotes} questions -- they should hold none`);
 
-  console.log(`  ${'chapter folders'.padEnd(42)} ${String(folders).padStart(6)} / 10     ${folders === 10 ? 'ok' : 'MISMATCH'}`);
+  console.log(`  ${'chapter folders'.padEnd(42)} ${String(folders).padStart(6)} / ${String(expect.chapterFolders).padEnd(6)} ${folders === expect.chapterFolders ? 'ok' : 'MISMATCH'}`);
   console.log(`  ${'chapter MCQ files, summed'.padEnd(42)} ${String(mcq).padStart(6)} / ${String(expect.practice).padEnd(6)} ${mcq === expect.practice ? 'ok' : 'MISMATCH'}`);
   console.log(`  ${'questions in chapter Notes files'.padEnd(42)} ${String(inNotes).padStart(6)} / 0      ${inNotes === 0 ? 'ok' : 'MISMATCH'}`);
 }
@@ -188,9 +207,10 @@ if (paperFiles.length) {
   const live = inFolder('Live Exam Sets');
   const modelPlusLive = sum(model) + sum(live);
 
-  if (past.length !== 15) bad(`papers/Past Questions: ${past.length} files, expected 15`);
-  if (model.length !== 5) bad(`papers/Model Questions: ${model.length} files, expected 5`);
-  if (live.length !== 5) bad(`papers/Live Exam Sets: ${live.length} files, expected 5`);
+  if (past.length !== expect.pastFiles) bad(`papers/Past Questions: ${past.length} files, content has ${expect.pastFiles}`);
+  if (model.length + live.length !== expect.modelFiles) {
+    bad(`papers/Model Questions + Live Exam Sets: ${model.length + live.length} files, content has ${expect.modelFiles}`);
+  }
   if (sum(past) !== expect.past) bad(`Past Questions files total ${sum(past)}, content has ${expect.past}`);
   if (modelPlusLive !== expect.model) bad(`Model + Live files total ${modelPlusLive}, content has ${expect.model}`);
 
