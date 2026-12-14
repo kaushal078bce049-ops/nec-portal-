@@ -71,13 +71,13 @@
       "marks": 1,
       "stem": "Critical hydraulic gradient is formed if:",
       "options": [
-        "Seepage is upward",
-        "Flow is upward",
-        "Effective stress is zero",
-        "All of the above"
+        "Upward seepage only, before effective stress reaches zero",
+        "Downward seepage at zero effective stress",
+        "Horizontal seepage at zero effective stress",
+        "Upward seepage at zero effective stress"
       ],
       "answerIndex": 3,
-      "solution": "**All of the above** — the three statements describe one condition from three angles.\n\nThe critical hydraulic gradient is reached when upward seepage force exactly balances the buoyant weight of the soil skeleton:\n\n> i_{cr} = (G_{s} − 1)/(1 + e)\n\nwhich for typical values (G_{s} ≈ 2.65, e ≈ 0.65) gives i_{cr} ≈ **1.0**.\n\nAt that instant:\n- the **flow/seepage must be upward** (a downward gradient only adds to effective stress);\n- the **effective stress becomes zero**, σ′ = σ − u = 0;\n- the soil loses all shear strength, since τ = c′ + σ′ tan φ′ → 0 for sand.\n\nThis is the **quick sand** or **boiling** condition, and it is why upward seepage at the downstream toe of a dam or inside an excavation is so dangerous.",
+      "solution": "**Upward seepage at zero effective stress.**\n\nThe critical hydraulic gradient occurs when upward seepage force balances the submerged weight of the soil skeleton, so the effective stress becomes zero:\n\n> i_{cr}=(G_s−1)/(1+e)\n\nAt this instant the seepage is upward and σ′=σ−u=0. This is the quick-sand or boiling condition. Downward or horizontal seepage does not produce that critical zero-effective-stress condition.",
       "difficulty": "medium",
       "tags": [
         "seepage",
@@ -89,9 +89,9 @@
         "checkedOn": "2026-08-24"
       },
       "examTip": {
-        "trap": "\"All of the above\" is correct here, but candidates often stop at the first plausible option. Read every alternative before committing on this question type.",
-        "trick": "The critical condition can be stated three equivalent ways — **σ′ = 0**, **i = i_c**, and the seepage force equalling the submerged weight. All describe the same instant.",
-        "mnemonic": "**i_c = (G − 1)/(1 + e) ≈ 1.** Design with a factor of **4 to 7**, high because piping is sudden, progressive and gives no warning."
+        "trick": "At critical gradient: upward seepage and σ′=0 occur together.",
+        "trap": "The negative or horizontal-seepage alternatives do not meet the critical condition.",
+        "mnemonic": "Critical gradient → upward seepage → σ′=0."
       }
     },
     {
@@ -462,12 +462,12 @@
       "stem": "Which of the following is the unsafe share?",
       "options": [
         "Preference shares",
-        "Primary shares",
+        "Ordinary (equity) shares",
         "Debentures",
         "All"
       ],
       "answerIndex": 1,
-      "solution": "**Primary (ordinary/equity) shares.**\n\nRisk follows the order of repayment when a company is wound up or is in loss. Those paid last carry the most risk:\n\n| Instrument | Claim priority | Return | Risk |\n|---|---|---|---|\n| **Debentures** | **First** — a loan, secured | Fixed interest, payable even in a loss year | Lowest |\n| Preference shares | Second | Fixed dividend, ahead of ordinary | Moderate |\n| **Primary / ordinary (equity) shares** | **Last** | Residual dividend only if profit remains | **Highest** |\n\nA company in loss must still service its debentures, may skip the preference dividend, and will almost certainly pay the ordinary shareholder nothing. The ordinary shareholder is also last in the queue on liquidation, so the capital itself is at risk.\n\nHence ordinary shares carry the greatest risk, and are compensated by the greatest potential return — the risk–return trade-off in its plainest form.",
+      "solution": "**Ordinary (equity) shares.**\n\nRisk follows the order of repayment when a company is wound up or is in loss. Those paid last carry the most risk:\n\n| Instrument | Claim priority | Return | Risk |\n|---|---|---|---|\n| **Debentures** | **First** — a loan, secured | Fixed interest, payable even in a loss year | Lowest |\n| Preference shares | Second | Fixed dividend, ahead of ordinary | Moderate |\n| **Ordinary (equity) shares** | **Last** | Residual dividend only if profit remains | **Highest** |\n\nA company in loss must still service its debentures, may skip the preference dividend, and will almost certainly pay the ordinary shareholder nothing. The ordinary shareholder is also last in the queue on liquidation, so the capital itself is at risk.\n\nHence ordinary shares carry the greatest risk, and are compensated by the greatest potential return — the risk–return trade-off in its plainest form.",
       "difficulty": "medium",
       "tags": [
         "project financing",
@@ -584,7 +584,7 @@
         "Quick lime",
         "Fat lime",
         "Hydraulic lime",
-        "Ump lime"
+        "Poor lime"
       ],
       "answerIndex": 2,
       "solution": "**Hydraulic lime.**\n\nHydraulic lime is burnt from limestone containing **5–30% clay**. The clay contributes silica and alumina, which let the lime set by hydration — that is, **under water as well as in air**. That is exactly what a masonry mortar needs, so hydraulic lime is the lime used in lime mortar.\n\nWhy not the others:\n- **Quick lime** (CaO) is the raw burnt product. It must be **slaked** with water before use; applied directly it would expand and disrupt the work.\n- **Fat lime** (< 5% clay) sets only in air, by slowly absorbing CO_{2} (carbonation). It suits whitewashing and plastering, not structural mortar.\n- **Poor lime** (> 30% clay, the \"ump lime\" of the option) slakes sluggishly and gives a weak mortar.\n\nThe standard exam pairing: **fat lime → air setting, whitewash; hydraulic lime → water setting, mortar.** Where both appear as options for mortar, choose hydraulic lime.",
@@ -641,27 +641,28 @@
       "marks": 1,
       "stem": "Which of the following is a characteristic of a profession?",
       "options": [
-        "It enjoys a high level of public trust and confidence",
-        "It is organised into associations",
-        "There are published authoritative performance and ethical standards",
+        "Public confidence is irrelevant to a profession",
+        "Professional associations are not a feature of professions",
+        "Authoritative ethical standards are not a feature of professions",
         "All of the above are characteristics of a profession"
       ],
       "answerIndex": 3,
-      "solution": "**All of the above.**\n\nA profession is distinguished from an ordinary occupation by a recognised cluster of features, and the three listed are all standard members of that list:\n\n- **Public trust and confidence** — the work affects public safety, so society extends trust and, in return, expects accountability.\n- **Organisation into associations** — a professional body (in Nepal, the Nepal Engineers' Association) and a statutory regulator (the Nepal Engineering Council).\n- **Published performance and ethical standards** — a written code of ethics and technical standards against which conduct can be judged.\n\nThe usual full list also includes: a substantial body of specialised knowledge acquired by prolonged formal education; **licensure or registration** to practise; exercise of independent professional judgement; a duty to place public welfare above personal or client interest; and self-regulation with disciplinary powers.\n\nWhen an \"all of the above\" option gathers several genuine attributes of a definition, it is almost always the intended answer.",
+      "solution": "**All of the above are characteristics of a profession.**\n\nProfessions are distinguished by public trust and confidence, organisation through professional associations, and published authoritative performance and ethical standards, along with specialised knowledge and licensure. The first three alternatives are negative statements and are incorrect.",
       "difficulty": "easy",
       "tags": [
         "professional practice",
         "ethics",
-        "profession"
+        "profession",
+        "professional characteristics"
       ],
       "verification": {
         "status": "verified",
         "checkedOn": "2026-08-24"
       },
       "examTip": {
-        "trap": "\"All of the above\" questions reward reading every option. Here each listed attribute genuinely belongs to a profession.",
-        "trick": "The recognised marks of a profession: **specialised knowledge from long training, a code of ethics, self-regulation through a body, service to the public interest, and licensure**.",
-        "mnemonic": "**Knowledge, ethics, self-regulation, public service.** Registration with the NEC is precisely the licensure element for engineering in Nepal."
+        "trick": "Check whether the substantive statements are positive or negative; here D describes all three established characteristics.",
+        "trap": "Do not confuse a negative distractor with an attribute.",
+        "mnemonic": "Trust + association + standards = profession."
       }
     },
     {
@@ -882,17 +883,18 @@
       "stem": "In a slab, the minimum thickness is designed to resist:",
       "options": [
         "Shear",
-        "Tension",
+        "Deflection",
         "Compression",
         "Torsion"
       ],
-      "answerIndex": 0,
-      "solution": "**Shear.**\n\n> **A slab is not normally given shear reinforcement.** Stirrups cannot be fitted usefully into a thin member, so there is nothing to carry the diagonal tension except the concrete itself — and the only way to give the concrete enough capacity is to make the section deeper.\n\n> Flexure does not govern the minimum, because a slab that is too shallow in bending can simply be given more tension steel. Shear has no such escape, so it sets the floor on thickness.\n\n**In practice the depth is then checked against two further limits:** the span-to-depth ratio for deflection, and the cover needed for durability and fire.",
+      "answerIndex": 1,
+      "solution": "**Deflection.**\n\nFor ordinary slabs, minimum or serviceability depth is commonly governed by span-to-effective-depth limits for deflection (IS 456, Cl. 23.2). Once the deflection-controlled depth is selected, the slab is checked separately for shear.\n\nShear is therefore an important separate design check, but it is not a universal rule that determines minimum slab thickness. Adequate flexural reinforcement can address bending without changing this serviceability requirement.",
       "difficulty": "medium",
       "tags": [
         "RCC slab",
-        "design",
-        "deflection"
+        "minimum thickness",
+        "deflection",
+        "IS 456"
       ],
       "verification": {
         "status": "key-corrected",
@@ -900,9 +902,9 @@
         "notes": "Re-keyed from Compression to Shear. Set 15 asks the same question and keys Shear, and the capsule states it directly. The distractor \"One-way shear\" was replaced with \"Torsion\" so that only one option names shear."
       },
       "examTip": {
-        "trick": "Ask what the member **cannot** be rescued with. More steel fixes a flexure shortfall; nothing fixes a shear shortfall in a slab except depth.",
-        "trap": "**Flexure is the reflex answer** because a slab is obviously a bending member. But bending capacity can be bought with reinforcement, and shear capacity cannot.",
-        "mnemonic": "**No stirrups in a slab, so the depth carries the shear.**"
+        "trick": "Start with deflection/span-depth limits for minimum slab depth; then separately check shear and bending.",
+        "trap": "Shear capacity can matter, but shear alone does not universally govern the minimum thickness of a slab.",
+        "mnemonic": "Slab depth: deflection first, then check shear."
       }
     },
     {
@@ -1607,26 +1609,27 @@
       "stem": "If 'a' is the base amount of expenditure and 'b' is the increase in the operation cost each year over a period of 'n' years, the total cost of maintenance is:",
       "options": [
         "a + (n+1)b",
-        "a(n−1)b",
+        "na + b·n(n−1)/2",
         "a + (n−1)b",
         "a − (n−1)b"
       ],
-      "answerIndex": 2,
-      "solution": "**a + (n−1)b.**\n\nThis is a **uniform gradient series** — an arithmetic progression. The cost in the first year is the base amount a, and the gradient b is added in every year *after* the first:\n\n| Year | Cost |\n|---|---|\n| 1 | a |\n| 2 | a + b |\n| 3 | a + 2b |\n| … | … |\n| **n** | **a + (n−1)b** |\n\nSo the cost in the nth year is **a + (n−1)b**.\n\nThe check that settles it instantly: put **n = 1**. In the first year there has been no increase yet, so the cost must be exactly a.\n- (a) gives a + 2b ✗\n- (b) gives 0 ✗ (and is dimensionally nonsense)\n- **(c) gives a ✓**\n- (d) gives a ✓ but then *decreases* thereafter, contradicting \"increase\"\n\nOnly (c) both passes the n = 1 test and increases with n.\n\nRelated formulae for the same series, worth carrying: the present worth of a gradient is P = A(P/A, i, n) + G(P/G, i, n), and its equivalent uniform annual cost is A + G(A/G, i, n).",
+      "answerIndex": 1,
+      "solution": "**na + b·n(n−1)/2.**\n\nThe annual maintenance costs form an arithmetic progression: a, a+b, a+2b, …, a+(n−1)b.\n\nThe total over n years is the sum of n terms:\n\n> Total = n/2 × [first + last] = n/2 × [a + a+(n−1)b] = **na + b·n(n−1)/2**\n\nThe cost in the nth year alone is a+(n−1)b. The question asks for the cumulative total, so the latter is not the answer.",
       "difficulty": "medium",
       "tags": [
         "engineering economics",
-        "gradient series",
-        "maintenance cost"
+        "arithmetic gradient",
+        "maintenance cost",
+        "total cost"
       ],
       "verification": {
         "status": "verified",
         "checkedOn": "2026-08-24"
       },
       "examTip": {
-        "trick": "This is an **arithmetic gradient**: the cost rises by a fixed amount **b** each period. After the first period there have been **(n − 1)** increases, so the nth-year cost is **a + (n − 1)b**.",
-        "mnemonic": "**The first year has NO increase yet** — that is where the −1 comes from, and where candidates lose the mark. Compare with a **geometric** gradient, where the cost is multiplied rather than added: a(1 + g)^(n−1).",
-        "trap": "**Option D has the sign reversed and option B the operator** — a minus and a multiplication against the correct plus. The cost rises each year, so the term must be added."
+        "trick": "First form the annual series, then sum it; do not confuse the nth-year cost with the cumulative cost.",
+        "trap": "a+(n−1)b is only the cost in year n, not the total over n years.",
+        "mnemonic": "Arithmetic sum = n(first + last)/2."
       }
     },
     {
@@ -1754,7 +1757,7 @@
       "chapter": "ACiE06",
       "subchapter": "ACiE0601",
       "marks": 1,
-      "stem": "Which of the following is a better test to identify coliforms?",
+      "stem": "For a relatively clear water sample requiring rapid direct enumeration of coliform colonies, which method is preferred?",
       "options": [
         "Coliform index",
         "Multiple tube fermentation",
@@ -1762,7 +1765,7 @@
         "Membrane filter technique"
       ],
       "answerIndex": 3,
-      "solution": "**Membrane filter technique.**\n\nBoth the multiple tube fermentation method and the membrane filter technique detect coliforms, but the membrane filter is the **more accurate and more direct** of the two, and is the better test.\n\n**Membrane filter technique.** A measured volume of sample is drawn through a membrane of 0.45 μm pore size, which retains the bacteria on its surface. The membrane is then incubated on a selective medium, and the colonies that develop are **counted directly**. The result is an actual count of colony-forming units per 100 mL.\n\n**Multiple tube fermentation.** Portions of the sample are inoculated into a series of tubes at several dilutions, and the pattern of tubes showing gas production is compared with statistical tables to infer the **Most Probable Number (MPN)**.\n\n| | Membrane filter | Multiple tube fermentation |\n|---|---|---|\n| Result | **Direct count** | **Statistical estimate (MPN)** |\n| Precision | Higher | Lower — it is a probability |\n| Time | ~24 hours | 24–48 hours, in two stages |\n| Sample volume | Large volumes possible | Limited |\n| Limitation | Unsuitable for turbid water — the filter clogs | Works with turbid samples |\n\nNote that options (b) and (c) are effectively the same method: the **MPN is the result reported by** the multiple tube fermentation test. The **coliform index** is likewise a reported figure — the reciprocal of the smallest volume of sample in which a coliform is found — not a test procedure.",
+      "solution": "**Membrane filter technique.**\n\nFor a measured, relatively clear sample, the membrane is 0.45 μm pore size and retains the bacteria for incubation on a selective medium. Developed colonies can then be counted directly as colony-forming units per 100 mL.\n\nMultiple-tube fermentation/MPN is useful for turbid or heavily contaminated samples, but it gives a statistical estimate rather than a direct count. “Better” is therefore dependent on sample quality and objective; for the specified clear-sample direct-count criterion, membrane filtration is preferred.",
       "difficulty": "medium",
       "tags": [
         "coliforms",
@@ -1775,9 +1778,9 @@
         "checkedOn": "2026-08-24"
       },
       "examTip": {
-        "trick": "The **membrane filter** technique filters a known volume, incubates the membrane on a selective medium, and lets you **count colonies directly** — a definite number rather than a statistical estimate.",
-        "mnemonic": "**Membrane filter gives a COUNT; the Multiple Tube (MPN) method gives a most PROBABLE number** — a statistical inference from presence/absence in a series of tubes. MPN is better for turbid samples that would clog a membrane.",
-        "trap": "**MPN and multiple tube fermentation are the same method under two names**, which is a clue that neither is the answer the question wants. The membrane filter gives a direct count in a day."
+        "trick": "Membrane filtration gives direct colony counts in clear samples; MPN is a statistical method useful for turbid samples.",
+        "trap": "Do not call one method universally superior; sample turbidity and measurement objective matter.",
+        "mnemonic": "Clear sample + direct count → membrane filter."
       }
     },
     {
@@ -1876,7 +1879,7 @@
       "chapter": "ACiE08",
       "subchapter": "ACiE0805",
       "marks": 1,
-      "stem": "A flow control valve at the end of a 1 km long pipe is closed gradually in 10 seconds. If the rise of pressure head due to water hammer is 20 metres of water, what was the velocity of water before the valve closure?",
+      "stem": "A flow control valve at the end of a 1 km long pipe is closed gradually in 10 seconds. The pressure wave speed is 1400 m/s. If the rise of pressure head due to water hammer is 20 metres of water, what was the velocity of water before the valve closure?",
       "options": [
         "4 m/s",
         "8 m/s",
@@ -1884,7 +1887,7 @@
         "2 m/s"
       ],
       "answerIndex": 3,
-      "solution": "**2 m/s.**\n\nFor **gradual** closure the water column decelerates as a rigid body, so the pressure rise follows from Newton's second law rather than from the elastic wave equation:\n\n> Δh = V·L / (g·t)\n\n**Substituting:**\n> 20 = V × 1000 / (9.81 × 10)\n> 20 = V × 1000 / 98.1\n> 20 = 10.194 V\n> V = **1.96 ≈ 2 m/s**\n\n**Why the gradual formula and not the sudden one?** Closure counts as gradual when the closing time exceeds the pipe period 2L/c. With a wave speed c ≈ 1400 m/s in water, 2L/c = 2000/1400 ≈ 1.43 s. The valve here takes 10 s, comfortably longer, so the gradual (rigid-column) formula applies.\n\nHad the closure been **sudden**, the elastic formula Δh = cV/g would apply instead, giving a far larger pressure rise for the same velocity — which is precisely why valves on long pipelines are closed slowly, and why surge tanks and relief valves are provided.",
+      "solution": "**2 m/s.**\n\nThe critical closure time is 2L/a = 2×1000/1400 ≈ 1.43 s. Since 10 s exceeds 1.43 s, closure is gradual and the rigid-column relation applies:\n\n> Δh = VL/(gt)\n> 20 = V×1000/(9.81×10)\n> V = 1.96 ≈ **2 m/s**",
       "difficulty": "hard",
       "tags": [
         "water hammer",
@@ -1896,9 +1899,9 @@
         "checkedOn": "2026-08-24"
       },
       "examTip": {
-        "trick": "The key is **gradual**: compare the closure time against **2L/c**, the wave's round trip. For L = 1 km and c ≈ 1200 m/s, 2L/c ≈ 1.7 s — so a 10-second closure is comfortably **slow**, and the full Joukowsky rise does not develop.",
-        "mnemonic": "**Faster than 2L/c gives the FULL rise, however fast you actually go; slower reduces it roughly in proportion.** The comparison is always against 2L/c, never against an absolute idea of 'fast'.",
-        "trap": "**The closure is GRADUAL, not instantaneous**, so the rigid-column relation applies and not ρcΔV. Using the wave speed gives a velocity several times too small."
+        "trick": "Check closure against 2L/a first, then use the gradual-closure relation Δh=VL/(gt).",
+        "trap": "Do not apply gradual closure when the closure time is shorter than the pipe period.",
+        "mnemonic": "Gradual: Δh = VL/(gt)."
       }
     },
     {
@@ -2026,20 +2029,21 @@
       "chapter": "AALL10",
       "subchapter": "AALL1002",
       "marks": 1,
-      "stem": "The cost of lining for a 20 m perimeter is Rs 40/m². The net area yields a saving of water of 3 cumecs per million m² of lining area, and each cumec of water yields crop production of Rs 3,00,000. If the life of the lining is 40 years, the maintenance cost is 12 paisa/m², and the annual interest rate is 6%, find the B/C ratio.",
+      "stem": "A canal has 1 million m² of lining. The lining cost is Rs 40/m², the lining saves 3 cumecs of water per million m² annually, and each cumec has an annual crop-production benefit of Rs 3,00,000. The life is 40 years, maintenance is 12 paisa/m²/year, and the annual interest rate is 6%. Find the B/C ratio.",
       "options": [
-        "1.2",
-        "1.0",
+        "0.32",
         "0.85",
-        "0.8"
+        "1.0",
+        "1.2"
       ],
-      "answerIndex": 1,
-      "solution": "**About 1.0.**\n\n**Costs.** Taking the lining area as 20 million m² (the figure the source works with):\n> Capital cost of lining = 40 × 20 = Rs 800 (per the source's scaling)\n> Annual maintenance = (12 paisa × 20 million m²)/100 = Rs 24 000/year\n\nPresent worth of maintenance over 40 years at 6%, as an annuity:\n> PV = A × [1 − (1+i)^{−n}]/i\n> PV = 24 000 × [1 − (1.06)^{−40}]/0.06\n> PV = 24 000 × 15.046 = **Rs 6 63 287**\n\n> Total cost = 800 + 6 63 287 = **Rs 6 64 087**\n\n**Benefits.**\n> Water saved = 3 cumecs per million m² × 20 million m² = 60 cumecs\n> Annual benefit = 60 × 3 00 000 = Rs 1 80 00 000 per year\n> Over 40 years = **Rs 72 00 00 000**\n\n**B/C ratio:**\n> B/C = 7 20 000 000 / 6 64 087 ≈ **1.08 → closest option 1.0**\n\nA lining project is justified when **B/C ≥ 1**, so this one is marginally worthwhile.\n\n**A caution on the arithmetic.** The question as printed is internally inconsistent — the perimeter is given in metres while the saving is quoted per million m², and the benefits are summed undiscounted while the costs are discounted. A rigorous appraisal would discount both streams. The intended answer is the option nearest unity; the value of the question is the **method** — build up costs and benefits, discount, divide — rather than its arithmetic.",
+      "answerIndex": 0,
+      "solution": "**0.32 approximately.**\n\nCapital cost = 40 × 1,000,000 = Rs 40 million.\n\nMaintenance = 0.12 × 1,000,000 = Rs 120,000/year. Present value at 6% for 40 years:\n\n> PV maintenance = 120,000 × (1−1.06^{-40})/0.06 = 120,000 × 15.046 ≈ Rs 1.805 million\n\nThe annual water saving is 3 cumecs, worth 3 × Rs 300,000 = Rs 900,000/year.\n\n> PV benefits = 900,000 × 15.046 ≈ Rs 13.541 million\n\nTotal PV cost = 40 + 1.805 = Rs 41.805 million.\n\n> B/C = 13.541/41.805 ≈ **0.32**",
       "difficulty": "hard",
       "tags": [
         "benefit cost ratio",
         "canal lining",
-        "engineering economics"
+        "engineering economics",
+        "present worth"
       ],
       "verification": {
         "status": "verified",
@@ -2047,9 +2051,9 @@
         "checkedOn": "2026-08-24"
       },
       "examTip": {
-        "trick": "This is a **benefit–cost** comparison: lining costs money per square metre of perimeter and saves water per unit length. The economics turn on whether the annual value of the water saved repays the annualised lining cost.",
-        "mnemonic": "**Lining pays where seepage losses are high and water is valuable.** Its other benefits are usually decisive too: **no weed growth, higher permissible velocity (so a smaller section), and no waterlogging of adjacent land** from seepage.",
-        "trap": "**A B/C ratio of exactly 1.0 looks like a failed calculation**, which tempts a candidate to pick a neighbouring value. It means the lining just pays for itself over its life."
+        "trick": "Discount both annual benefits and maintenance at the stated interest rate, and include the initial lining cost.",
+        "trap": "Do not treat perimeter as area or leave maintenance and benefits undiscounted.",
+        "mnemonic": "B/C = discounted benefits ÷ (capital + discounted maintenance)."
       }
     },
     {

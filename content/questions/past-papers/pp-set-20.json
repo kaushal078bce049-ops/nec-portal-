@@ -683,7 +683,7 @@
       "chapter": "AALL10",
       "subchapter": "AALL1002",
       "marks": 1,
-      "stem": "For a single project, net present value and internal rate of return lead to:",
+      "stem": "For a single project with conventional cash flows and a unique IRR, net present value and internal rate of return lead to:",
       "options": [
         "Opposite decisions",
         "A decision on cost only",
@@ -691,12 +691,12 @@
         "The same accept-or-reject decision"
       ],
       "answerIndex": 3,
-      "solution": "**The same accept-or-reject decision.** NPV is positive exactly when the IRR exceeds the discount rate, so for one project the two agree. They can rank competing projects differently.",
+      "solution": "**The same accept-or-reject decision.** For conventional cash flows with a unique IRR, NPV is positive exactly when the IRR exceeds the discount rate. The methods can rank mutually exclusive projects differently.",
       "difficulty": "medium",
       "examTip": {
-        "trap": "The two are famous for disagreeing — but only when ranking mutually exclusive projects, not when judging one.",
-        "trick": "NPV > 0 and IRR > i are the same statement.",
-        "mnemonic": "One project, one answer."
+        "trap": "This equivalence requires conventional cash flows and a unique IRR; ranking projects or non-conventional cash flows can complicate the comparison.",
+        "trick": "For one conventional project, compare NPV with zero or the unique IRR with the discount rate.",
+        "mnemonic": "Conventional cash flows, unique IRR: NPV and IRR agree."
       },
       "verification": {
         "status": "verified"
@@ -755,7 +755,7 @@
       "chapter": "ACiE07",
       "subchapter": "ACiE0701",
       "marks": 1,
-      "stem": "The ratio of the base period to the delta gives the:",
+      "stem": "Using ? = 8.64B/D, where ? is depth in metres and B is base period in days, which quantity is D (in ha/cumec)?",
       "options": [
         "Delta",
         "Kor period",
@@ -763,12 +763,12 @@
         "Frequency of irrigation"
       ],
       "answerIndex": 2,
-      "solution": "**Duty.** Duty, delta and base period are tied by Δ = 8.64B/D, so the duty follows from the base period divided by the depth applied.",
+      "solution": "**Duty.** Rearranging ? = 8.64B/D gives D = 8.64B/?, with B in days and ? in metres; D is the duty in ha/cumec.",
       "difficulty": "medium",
       "examTip": {
-        "trap": "Delta appears in the question itself, which makes it the reflex answer.",
-        "trick": "Duty is an area per unit discharge — the only one of the four that is a ratio of the other two.",
-        "mnemonic": "Base period over delta is duty."
+        "trap": "The factor 8.64 is required when converting the base-period-to-delta ratio into duty.",
+        "trick": "Rearrange ? = 8.64B/D to obtain D = 8.64B/?.",
+        "mnemonic": "Duty = 8.64 ? base period / delta."
       },
       "verification": {
         "status": "verified"
@@ -1813,18 +1813,18 @@
       "marks": 1,
       "stem": "Whether a solid waste is classed as hazardous does NOT depend on its:",
       "options": [
-        "Concentration",
+        "Ignitability",
         "Colour",
-        "Quantity",
-        "Type"
+        "Corrosivity",
+        "Reactivity"
       ],
       "answerIndex": 1,
-      "solution": "**Colour.** Hazard is judged on what the waste is, how concentrated it is and how much of it there is. Appearance has no bearing.",
+      "solution": "**Colour.** In common hazardous-waste classification, ignitability, corrosivity and reactivity are hazard characteristics; colour alone is not a classification criterion.",
       "difficulty": "medium",
       "examTip": {
-        "trap": "Colour is often a sign of contamination, which makes it feel like a criterion.",
-        "trick": "Ask which property could not change the harm done.",
-        "mnemonic": "Hazard is chemistry, not colour."
+        "trap": "Ignitability, corrosivity and reactivity are recognized hazard characteristics; colour by itself is not.",
+        "trick": "Separate chemical/physical hazard characteristics from appearance.",
+        "mnemonic": "Hazard characteristics include ignitability, corrosivity and reactivity?not colour."
       },
       "verification": {
         "status": "verified"
@@ -1931,20 +1931,20 @@
       "chapter": "ACiE02",
       "subchapter": "ACiE0204",
       "marks": 1,
-      "stem": "Rankine's theory of earth pressure is applied to a:",
+      "stem": "In Rankine active earth-pressure analysis, wall friction is assumed to be:",
       "options": [
-        "Cantilever retaining wall",
-        "Gravity wall",
-        "Semi-gravity wall",
-        "Buttress wall"
+        "Zero (smooth wall)",
+        "Equal to the soil friction angle",
+        "Greater than the soil friction angle",
+        "Dependent on the wall?s roughness"
       ],
       "answerIndex": 0,
-      "solution": "**Cantilever retaining wall.** Rankine assumes a smooth vertical back, which the virtual back of a cantilever wall provides.",
+      "solution": "**Zero (smooth wall).** Rankine active earth-pressure theory assumes no friction at the wall-soil interface; wall friction is not determined by whether the retaining wall is cantilever, gravity, semi-gravity or buttress.",
       "difficulty": "medium",
       "examTip": {
-        "trap": "Coulomb's theory, which allows for friction on an inclined face, is the one used for gravity walls.",
-        "trick": "Rankine for a vertical smooth back, Coulomb for anything else.",
-        "mnemonic": "Rankine: cantilever."
+        "trap": "Rankine theory assumes a smooth wall; do not identify it by a particular structural retaining-wall type.",
+        "trick": "Rankine active pressure: wall friction ? = 0.",
+        "mnemonic": "Rankine: smooth wall, zero ?."
       },
       "verification": {
         "status": "verified"

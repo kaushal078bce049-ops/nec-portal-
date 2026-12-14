@@ -371,7 +371,7 @@
       "chapter": "ACiE04",
       "subchapter": "ACiE0405",
       "marks": 1,
-      "stem": "The influence line diagram for any response quantity in a statically determinate beam or frame consists of:",
+      "stem": "The influence line diagram for a support reaction, shear force, or bending moment in a statically determinate beam or frame consists of:",
       "options": [
         "Parabolic curves",
         "Triangular curves only",
@@ -379,7 +379,7 @@
         "Circular arcs"
       ],
       "answerIndex": 2,
-      "solution": "**Straight-line segments.** By Müller-Breslau's principle the influence line is the deflected shape of the released structure, and releasing a determinate structure produces a rigid-body movement — straight lines.",
+      "solution": "**Straight-line segments.** For these force-response quantities in a statically determinate beam or frame, the influence line is piecewise linear between load positions; displacement influence lines are not generally straight-line segments.",
       "difficulty": "medium",
       "examTip": {
         "trap": "Indeterminate structures give curved influence lines, which is where the parabola belongs.",
@@ -515,7 +515,7 @@
       "chapter": "ACiE07",
       "subchapter": "ACiE0702",
       "marks": 1,
-      "stem": "The ratio of the critical shear stress to the product of the unit weight of water and the bed gradient, for coarse bed material, is taken as about:",
+      "stem": "The ratio of the critical shear stress to (?s ? ?w)d for coarse non-cohesive bed material is taken as about:",
       "options": [
         "0.006",
         "0.6",
@@ -523,7 +523,7 @@
         "0.0006"
       ],
       "answerIndex": 2,
-      "solution": "**0.06.** The dimensionless critical shear stress for coarse non-cohesive material in fully turbulent flow is about 0.056, taken as 0.06 in design.",
+      "solution": "**0.06.** The dimensionless critical shear stress, ?c/[(?s ? ?w)d], for coarse non-cohesive material is about 0.056, commonly taken as 0.06.",
       "difficulty": "medium",
       "examTip": {
         "trap": "The three distractors differ from the answer only by a factor of ten — the decimal place is the whole question.",
@@ -587,20 +587,20 @@
       "chapter": "ACiE01",
       "subchapter": "ACiE0101",
       "marks": 1,
-      "stem": "Compared with OPC, concrete made with Portland Pozzolana Cement and loaded at an early age is most likely to fail in:",
+      "stem": "Compared with OPC, PPC generally develops strength:",
       "options": [
-        "Compression",
-        "Bearing",
-        "Tension",
-        "Torsion"
+        "More rapidly at early ages",
+        "At the same rate at all ages",
+        "More slowly at early ages",
+        "More slowly at all ages"
       ],
       "answerIndex": 2,
-      "solution": "**Tension.** PPC gains strength more slowly because the pozzolanic reaction needs the lime released by the first hydration, and the tensile capacity is the last to arrive.",
+      "solution": "**More slowly at early ages.** The pozzolanic reaction in PPC develops over time, so its early-age strength generally develops more slowly than OPC; later strength depends on the materials and curing.",
       "difficulty": "medium",
       "examTip": {
-        "trap": "PPC catches OPC up and passes it by ninety days — it is late, not weak.",
-        "trick": "Slow pozzolanic reaction, late tensile strength.",
-        "mnemonic": "PPC is late, not weak."
+        "trap": "Slower early-age strength gain does not mean PPC must have lower later-age strength.",
+        "trick": "Compare the rate of strength development at early ages, not the cement?s ultimate strength.",
+        "mnemonic": "PPC: slower early strength, not necessarily lower later strength."
       },
       "verification": {
         "status": "verified"
@@ -883,11 +883,11 @@
         "100 m"
       ],
       "answerIndex": 1,
-      "solution": "**120 m.** SSD = 0.278·V·t + V²/(254f). With V = 80 km/h, t = 2.5 s and f = 0.35 this gives roughly 56 + 72 m, and IRC adopts 120 m as the design value.",
+      "solution": "**120 m.** The IRC design value for an 80 km/h design speed is 120 m. Using the usual 2.5 s reaction time and f = 0.40, the calculation is 0.278 ? 80 ? 2.5 + 80?/(254 ? 0.40) ? 56 + 63 = 119 m, rounded to the adopted 120 m.",
       "difficulty": "medium",
       "examTip": {
-        "trap": "The braking term alone is about 72 m and the lag term about 56 m, and each is close enough to a listed option to catch a candidate who stops halfway.",
-        "trick": "Lag plus braking, then round to the code value.",
+        "trap": "The lag distance is about 56 m; include braking distance too and use the adopted IRC design value.",
+        "trick": "Add lag and braking distance, then use the IRC design value.",
         "mnemonic": "80 km/h needs 120 m."
       },
       "verification": {
@@ -1094,9 +1094,9 @@
       "stem": "Which of the following is prohibited for a registered professional engineer?",
       "options": [
         "Accepting a kickback for awarding a public contract",
-        "Sealing drawings prepared under their own supervision",
-        "Giving impartial technical evidence in court",
-        "Reporting a structural safety hazard to the regulator"
+        "Disclosing a potential conflict of interest and withdrawing from the affected decision",
+        "Applying the published bid-evaluation criteria consistently to every tender",
+        "Declining and recording a gift offered by a bidder"
       ],
       "answerIndex": 0,
       "solution": "**Accepting a kickback for awarding a public contract.** A registered engineer must act with integrity and hold public safety paramount, so taking a bribe or favour over a public contract is a direct breach. The other three are professional duties.",

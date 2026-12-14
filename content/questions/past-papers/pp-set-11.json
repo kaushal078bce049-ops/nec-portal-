@@ -492,7 +492,7 @@
       "chapter": "ACiE09",
       "subchapter": "ACiE0904",
       "marks": 1,
-      "stem": "If the time mean speed is 50 km/h, then the space mean speed is:",
+      "stem": "For a non-uniform set of vehicle speeds, if the time mean speed is 50 km/h, then the space mean speed is:",
       "options": [
         "More than 50 km/h",
         "Less than 50 km/h",
@@ -652,7 +652,7 @@
       "chapter": "ACiE06",
       "subchapter": "ACiE0601",
       "marks": 1,
-      "stem": "The maximum alkalinity value is at:",
+      "stem": "On the conventional 0–14 pH scale, the maximum alkalinity occurs at:",
       "options": [
         "pH = 14",
         "pH = 7",
@@ -847,13 +847,13 @@
       "marks": 1,
       "stem": "What is the function of the Nepal Engineering Council?",
       "options": [
-        "To make the profession effective by mobilizing it in a more systematic and scientific manner and also to register the engineers as per their qualifications",
+        "To register engineers by qualification and supervise the design and construction of public infrastructure projects on behalf of the government",
         "To make the engineering profession effective by mobilizing it in a more systematic and scientific manner and also to register the engineers as per their qualifications",
-        "To punish the engineering profession, mobilizing it in a more systematic and scientific manner and also to register the engineers as per their qualifications",
-        "All of the above"
+        "To prescribe national building codes, approve municipal construction permits, and inspect projects for compliance with structural standards",
+        "To represent engineers in collective bargaining, negotiate employment terms, and resolve disputes between engineers and their employers"
       ],
       "answerIndex": 1,
-      "solution": "**Option (b)** — to make the **engineering** profession effective by mobilizing it in a more systematic and scientific manner, and to register engineers according to their qualifications.\n\n> The source states the function in exactly these words.\n\n**This is a question about reading, not about knowledge** — the three statements are nearly identical, and the differences are single words:\n\n| Option | Difference |\n|---|---|\n| (a) | Says **\"the profession\"** — omits **\"engineering\"**, so it is unspecific |\n| **(b)** | **Complete and correct** ✓ |\n| (c) | Says **\"to PUNISH the engineering profession\"** — a plainly wrong purpose |\n| (d) | Cannot be right once (c) is wrong |\n\n> **Option (c) fails on substance, not wording.** A regulator's purpose is to **develop and safeguard** a profession, not to punish it — discipline is a *power* it holds in service of that purpose, never the purpose itself.\n\n> **That distinction is worth stating plainly**, because it is what separates a professional council from an enforcement agency: the Council exists to make good practice possible, and removes a license only when someone puts the public at risk.\n\n> **And once (c) is wrong, (d) falls automatically.** In a set of near-identical options, **finding the one clearly false statement collapses \"all of the above\" at once** — usually faster than comparing the rest word by word.\n\n**What the Council actually does:**\n\n| Function | Note |\n|---|---|\n| **REGISTER engineers** and issue **license** certificates | The core statutory function |\n| **Recognise engineering qualifications** | Which degrees qualify |\n| **Conduct the licensing examination** | The route to registration |\n| **Prescribe the CODE OF ETHICS** | Professional conduct |\n| **Disciplinary action** | Suspension, removal from the register |\n| Classify categories of engineer | By discipline and level |\n| **Report to the Government of Nepal** | Its line of accountability |\n\n> **\"Register engineers as per their qualifications\" is the phrase carrying the most weight.** Registration is **by category and level** — the Council does not merely admit or refuse, it defines **what each engineer is licensed to do.**\n\n> **That is what makes the COMPETENCE duty enforceable**: an engineer practising outside their registered category is in breach of the Act, not merely of good judgement.\n\n**Why engineering is regulated at all:**\n\n| Reason | Note |\n|---|---|\n| **PUBLIC SAFETY** | Failures kill people who never chose the risk |\n| **Information asymmetry** | **The client cannot judge the quality of the work** |\n| **Irreversibility** | A defective structure may not reveal itself for years |\n\n> **The information asymmetry is the classic justification.** A client commissioning a building cannot inspect the design or check the calculations — **licensing substitutes an institutional guarantee for a judgement the client cannot make.**\n\n**The principal duties in the code of conduct:** **competence** (practise only within your field and level), **public safety paramount** (above the client's interest and your own), **integrity**, **no conflict of interest**, **confidentiality**, and **no supplanting** an engineer already engaged.\n\n> **\"Public safety paramount\" is the clause that makes engineering a profession rather than a trade** — it requires refusing an instruction or reporting a danger even at commercial cost.",
+      "solution": "**Option (b).** Under the NEC Act, the Council promotes the systematic and scientific development of engineering and registers engineers according to their qualifications. Licensing alone, prescribing building codes and negotiating employment terms are not this statutory function.",
       "difficulty": "easy",
       "tags": [
         "Nepal Engineering Council",
@@ -867,9 +867,9 @@
         "checkedOn": "2026-08-30"
       },
       "examTip": {
-        "trick": "**Find the one clearly FALSE option and \"all of the above\" collapses with it.** Option (c) says \"to PUNISH the engineering profession\" — that alone settles the question without comparing the rest word by word.",
-        "trap": "**Options (a) and (b) differ by a single word** — (a) omits \"engineering\". In near-identical option sets, the difference is always one word, and it is worth finding before choosing.",
-        "mnemonic": "**Registration is BY CATEGORY AND LEVEL**, which is what makes the COMPETENCE duty enforceable — practising outside your registered category breaches the Act, not merely good judgement."
+        "trick": "The NEC is a statutory council responsible for registering engineers and promoting the profession.",
+        "trap": "Do not confuse the Council with a building-code authority or a trade union.",
+        "mnemonic": "NEC: professional development and qualification-based registration."
       }
     },
     {
@@ -948,8 +948,8 @@
         "Upa-Marga",
         "Path"
       ],
-      "answerIndex": 3,
-      "solution": "**Path**, according to the classification the source sets out.\n\n> The source gives the four urban categories: **arterial roads (Path), sub-arterial roads (Sadak), collector roads (Marg), local roads (Upa-Marg)** — classified for geometric design purposes by the function of the road and the traffic level.\n\n**The functional hierarchy itself is the durable part:**\n\n| Class | **MOBILITY** | **ACCESSIBILITY** | Function |\n|---|---|---|---|\n| **ARTERIAL** | **HIGHEST** | **LOWEST** | **Movement across the city** — long trips |\n| **SUB-ARTERIAL** | High | Low | Movement between districts |\n| **COLLECTOR** | Moderate | Moderate | **Collects traffic from local roads and feeds it to arterials** |\n| **LOCAL** | **LOWEST** | **HIGHEST** | **Direct ACCESS to property** |\n\n> **Mobility and accessibility are inversely related, and necessarily so.** Every access point — a junction, a driveway, a shopfront — is a place where vehicles slow, stop and turn, which is exactly what destroys through movement.\n\n> **So no road can maximise both**, and the hierarchy exists to let different roads specialise.\n\n**The COLLECTOR is the one worth understanding**, because its name states its job:\n\n> **It collects traffic from many local roads and delivers it to the arterial system.** Without it, local roads would connect directly to arterials, and the arterial's mobility would be destroyed by the sheer number of junctions.\n\n> **A well-designed network is a TREE**: property → local → collector → sub-arterial → arterial. **Skipping a level is the classic planning failure**, and it is why direct property access onto a highway is so damaging.\n\n**Ribbon development** is that failure in its commonest form:\n\n> **Shops and houses fronting directly onto an arterial road destroy its mobility function while it is still classified as an arterial.** Speeds fall, accidents rise, and the investment in a through route is lost.\n\n> **This is one of the most visible road problems in Nepal**, and it is why **control of the right of way** matters so much — encroachment is cheap to prevent and ruinous to reverse.\n\n**The rural classification** (Nepal Road Standard), which is separate:\n\n| Class | Right of way | Function |\n|---|---|---|\n| **National highway (NH)** | **50 m** | Major regions and the capital |\n| **Feeder road (F)** | **30 m** | District headquarters to the NH |\n| **District road (D)** | **20 m** | Within a district |\n| **Village road (V)** | **15 m** | Local access |\n\n> **Right-of-way width falls with class**, because a lower-class road needs no reserve for future widening.\n\n**The design consequences of class:**\n\n| Provision | Arterial | Local |\n|---|---|---|\n| Design speed | **High** | Low |\n| **Access control** | **Restricted or prohibited** | **Unrestricted** |\n| Junction spacing | **Wide** | Close |\n| Parking | **Prohibited or restricted** | Permitted |\n\n> **ACCESS CONTROL is the defining design tool** — it is what converts a road from one that serves frontage into one that serves movement, and it is applied more strictly the higher the class.",
+      "answerIndex": 1,
+      "solution": "**Marga.** In the standard Nepali urban-road hierarchy, arterial roads are Marga, sub-arterial roads are Upa-Marga, collector roads are Sadak, and local roads are Galli. “Path” is not the arterial-road term in this hierarchy.",
       "difficulty": "hard",
       "tags": [
         "urban road classification",
@@ -964,9 +964,9 @@
         "checkedOn": "2026-08-30"
       },
       "examTip": {
-        "trick": "**The functional hierarchy is the durable part**: arterial (highest mobility, lowest access) → sub-arterial → collector → local (highest access). The Nepali names sit on top of that structure.",
-        "trap": "**Ordinary usage and the classification table disagree here**, which is why this item is flagged. Learn the four-level *function* ladder; treat the name mapping as something to check against the current standard.",
-        "mnemonic": "**A good network is a TREE: property → local → collector → arterial.** Skipping a level is the classic failure — and **ribbon development** destroys a highway while it is still called one."
+        "trick": "Remember the hierarchy: Marga → Upa-Marga → Sadak → Galli.",
+        "trap": "Do not translate arterial as “Path” in the Nepali urban-road classification.",
+        "mnemonic": "Marga carries the main arterial traffic."
       }
     },
     {
@@ -1041,12 +1041,12 @@
       "stem": "The following readings are obtained from levelling: 4.25, 6.81, 2.35, 6.35, 6.25, 4.35, 2.6, with the instrument changed at the 3rd and 5th readings. The readings 2.35 and 6.25 are:",
       "options": [
         "Back sight and fore sight",
-        "Back sight and intermediate sight",
+        "Both are fore sights",
         "Intermediate sight and fore sight",
         "Both (b) and (c)"
       ],
-      "answerIndex": 0,
-      "solution": "**Back sight and fore sight** — the readings associated with a CHANGE POINT.\n\n**The three kinds of staff reading, which is the substance worth taking from this item:**\n\n| Reading | Definition |\n|---|---|\n| **BACK SIGHT (BS)** | **The FIRST reading after the instrument is set up** — always on a point of known elevation |\n| **INTERMEDIATE SIGHT (IS)** | **Any reading between the BS and the FS** from the same setup |\n| **FORE SIGHT (FS)** | **The LAST reading before the instrument is moved** |\n\n> **The classification depends entirely on the reading's POSITION IN THE SETUP, not on its value or on what it is taken to.**\n\n> **Every setup has exactly ONE back sight and ONE fore sight, and any number of intermediate sights in between.**\n\n**What happens at a CHANGE POINT:**\n\n> **A change point (or turning point) is a staff position on which BOTH a fore sight and a back sight are taken.**\n\n> **The FS is read from the old instrument position; the staff is held still; the instrument is moved; and the BS is read from the new position to the same point.**\n\n> **That is what carries the level forward** — the change point is the link between two setups, and it is why its elevation must be a firm, well-defined object.\n\n> **A change point on soft ground, or a staff that moves between the two readings, breaks the chain and the whole line after it is wrong.**\n\n**The arithmetic checks that follow:**\n\n> **ΣBS − ΣFS = Last RL − First RL**\n\n> **This check works because every intermediate sight cancels out** — it contributes to a reduced level but never to the rise or fall between setups.\n\n| Method | Check |\n|---|---|\n| **RISE AND FALL** | **ΣBS − ΣFS = Σrise − Σfall = Last RL − First RL** — **three checks, fully self-checking** |\n| **HEIGHT OF INSTRUMENT (collimation)** | **ΣBS − ΣFS = Last RL − First RL** only — **does NOT check intermediate sights** |\n\n> **That difference decides which method to use.** The **rise and fall** method checks every reading including the intermediates, so it is used where accuracy matters. **The height of instrument method is faster but leaves intermediate sights unverified** — acceptable for a longitudinal section with many IS readings, where speed matters more.\n\n**The other relations:**\n\n> **HI = RL of the point + BS**\n>\n> **RL of the next point = HI − FS (or IS)**\n\n**And the errors to control:**\n\n| Error | Remedy |\n|---|---|\n| **Collimation** | **BALANCE the backsight and foresight distances** — it cancels exactly |\n| **Curvature and refraction** | **Also cancels with balanced sights**; otherwise 0.0673 d² |\n| Staff not vertical | Reading always **too large** — use a staff bubble or wave the staff |\n| **Change point moves** | **Use a firm, well-defined point** |\n\n> **Balanced sight distances are the single most effective precaution in levelling** — collimation, curvature and refraction are all proportional to sight length, so equal backsight and foresight lengths cancel all three at every setup.\n\n> **Where balancing is impossible — across a river or ravine — RECIPROCAL LEVELLING achieves the same cancellation** by observing from near each end and averaging.\n\n**Permissible misclosure:** **±12√K mm** for ordinary work and **±3√K mm** for precise levelling, K in kilometres.",
+      "answerIndex": 1,
+      "solution": "**Both are fore sights.** The 3rd and 5th readings are taken at the change points immediately before the instrument is changed; each is a foresight from the setup being left. A backsight from the new setup would be recorded separately after each change.",
       "difficulty": "hard",
       "tags": [
         "levelling",
@@ -1061,9 +1061,9 @@
         "checkedOn": "2026-08-30"
       },
       "examTip": {
-        "trick": "**Classification depends on POSITION IN THE SETUP, not on the value.** One BS (first reading after setting up) and one FS (last before moving) per setup; everything between is an IS.",
-        "trap": "**A CHANGE POINT carries BOTH an FS and a BS** — read from the old position and the new, to the same staff position. That is what links two setups and carries the level forward.",
-        "mnemonic": "**Rise and fall is fully self-checking; height of instrument does NOT check intermediate sights.** And **balanced sight distances** cancel collimation, curvature and refraction at every setup."
+        "trick": "At an instrument change point, the old setup takes a foresight; the new setup then takes a separate backsight.",
+        "trap": "Do not label the foresight reading itself as the backsight from the next setup.",
+        "mnemonic": "FS before change; BS after change."
       }
     },
     {
@@ -1712,7 +1712,7 @@
       "chapter": "ACiE03",
       "subchapter": "ACiE0303",
       "marks": 1,
-      "stem": "The drag coefficient of a complete structure such as an aircraft includes:",
+      "stem": "Which type of drag results from the interaction of airflow around separate components of an aircraft?",
       "options": [
         "Form drag",
         "Pressure drag",
@@ -1808,7 +1808,7 @@
       "chapter": "ACiE04",
       "subchapter": "ACiE0403",
       "marks": 1,
-      "stem": "A column has a slenderness ratio of 25. It fails under load by:",
+      "stem": "For an axially loaded RCC column classified as short under IS 456, the predominant failure mode is:",
       "options": [
         "Crushing",
         "Bending",
@@ -1816,7 +1816,7 @@
         "Buckling"
       ],
       "answerIndex": 0,
-      "solution": "**Crushing.**\n\n> The source gives the classification: **SHORT columns are those whose slenderness ratio is less than 32, or whose length-to-diameter ratio is less than 8. Such columns are always subjected to DIRECT COMPRESSIVE STRESS only. LONG columns have a slenderness ratio of more than 120, or a length-to-diameter ratio of more than 30.**\n>\n> **Modes of failure: in SHORT columns the failure occurs by CRUSHING the material under the compression yield stress; in LONG columns the failure occurs by BUCKLING — lateral deflection of the bar; INTERMEDIATE columns fail in combined buckling and crushing.**\n\n**Applying it: λ = 25 < 32, so the column is SHORT and fails by CRUSHING.** ✓\n\n**The three ranges and their failure modes:**\n\n| Column | Slenderness λ | Failure | Governed by |\n|---|---|---|---|\n| **SHORT** | **< 32** | **CRUSHING** | **MATERIAL strength (f_y or f_ck)** |\n| **INTERMEDIATE** | 32 – 120 | **Combined crushing and buckling** | Both |\n| **LONG** | **> 120** | **BUCKLING** | **STIFFNESS (E and I)** |\n\n> **The distinction is between STRENGTH and STIFFNESS**, and it is worth stating plainly:\n\n> **A short column fails when the material runs out of strength. A long column fails while the material is still perfectly sound** — it simply becomes unstable and deflects sideways.\n\n> **That is why using a higher-grade steel does NOT help a long column**: buckling depends on **E**, and **E is essentially the same (200 GPa) for every grade of structural steel.**\n\n> **A stronger steel raises the crushing load and does nothing for the buckling load** — one of the most useful practical facts in the topic.\n\n**Euler's formula and its limits:**\n\n> **P_cr = π²EI / L_e²**\n\n> **Euler's theory applies ONLY to LONG columns.** For a short column it predicts a critical stress **above the material's own yield strength**, which is meaningless — the column crushes long before it could reach that load.\n\n> **RANKINE's formula bridges the two ranges**, tending to the crushing load for short columns and to Euler's for long ones:\n>\n> **1/P = 1/P_c + 1/P_E**\n\n**The effective lengths:**\n\n| End conditions | **L_e** | Relative capacity |\n|---|---|---|\n| **Both FIXED** | **0.5 L** | **4 ×** |\n| One fixed, one hinged | **0.7 L** | 2 × |\n| **Both HINGED** | **L** | 1 × |\n| **One fixed, one FREE** | **2 L** | **0.25 ×** |\n\n> **Because L_e is SQUARED, a fixed–fixed column carries SIXTEEN TIMES the load of a fixed–free one** of the same section and actual length.\n\n> **Bracing a frame is therefore among the cheapest ways to increase column capacity** — it changes nothing about the column, only its effective length, and the benefit is squared.\n\n**And the rule that must never be forgotten:**\n\n> **λ = L_e/r_min, using the MINIMUM radius of gyration.**\n\n> **A column buckles about its WEAK axis**, so I_min and r_min govern. **Using the strong-axis value overestimates the capacity, sometimes by a large factor — a real and dangerous error, not merely an examination trap.**\n\n**A caution about the thresholds:**\n\n> **The source uses λ < 32 for short columns**, which is the classical strength-of-materials boundary.\n\n> **IS 456 uses a different and stricter definition for reinforced concrete columns: SHORT if l_ex/D and l_ey/b are both LESS THAN 12.** That is a length-to-dimension ratio, not a slenderness ratio, and the two must not be confused.\n\n> **Different codes and different materials draw the line in different places** — the underlying physics is the same, but the number depends on which definition is in use, so check what a question is asking before applying a threshold.",
+      "solution": "**Crushing.** A short RCC column, classified using the effective-length-to-lateral-dimension limits in IS 456, is governed primarily by compressive failure. Slender columns are more susceptible to buckling and bending effects.",
       "difficulty": "medium",
       "tags": [
         "slenderness ratio",
@@ -1830,9 +1830,9 @@
         "checkedOn": "2026-08-30"
       },
       "examTip": {
-        "trick": "**λ = 25 < 32, so the column is SHORT and crushes.** Short columns fail on material STRENGTH; long ones fail on STIFFNESS while the material is still perfectly sound.",
-        "trap": "**Higher-grade steel does NOT help a long column** — buckling depends on E, which is ~200 GPa for every structural grade. It raises the crushing load and nothing else.",
-        "mnemonic": "**Always use r_MIN — a column buckles about its WEAK axis.** And note the thresholds differ: classical theory uses λ < 32, while **IS 456 calls an RC column short if l/D < 12**."
+        "trick": "Apply the code classification before choosing the column failure mode.",
+        "trap": "A slenderness ratio alone does not classify an unspecified column; material and code limits matter.",
+        "mnemonic": "Short RCC column: compression/crushing; slender column: buckling effects."
       }
     },
     {

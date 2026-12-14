@@ -42,7 +42,7 @@
       "chapter": "AALL10",
       "subchapter": "AALL1006",
       "marks": 1,
-      "stem": "The number of female members in the NEC committee 2079 is:",
+      "stem": "What is the statutory minimum number of female members required in the NEC committee?",
       "options": [
         "2",
         "3",
@@ -50,7 +50,7 @@
         "5"
       ],
       "answerIndex": 2,
-      "solution": "**Option (c), 4**, is the only defensible choice among those printed — but the question is defective and should be treated with caution.\n\n**What the source itself says.** The circulating answer sheet keys **(a), 2**, and then states in its explanation: *\"2079 committee has one female member only. But as per act there should be 4 female members.\"*\n\nThose two statements between them give **1** (the actual composition) and **4** (the statutory requirement) — and **neither is 2**. The keyed letter matches nothing in its own explanation.\n\n**Resolving it as far as the options allow.** The figure 1 does not appear among the choices at all, so the question cannot be asking about the actual 2079 committee. The only figure from the explanation that *is* an option is **4**, the number the Act is said to require. On that reading the answer is (c), and the keyed (a) is simply wrong.\n\n**Why this question is worth little as revision.** The composition of a particular year's committee is volatile — it changes with each appointment cycle — and it is not the kind of durable fact the examination normally rewards. What *is* worth knowing is the standing framework:\n\n| Post | Qualification | Experience |\n|---|---|---|\n| **Chairman** | Bachelor's degree in engineering | **15 years** |\n| **Vice-chairman** | Bachelor's degree in engineering | **10 years** |\n| Five members | Nominated by the Government | — |\n| Five members | **Elected** by the Nepal Engineers' Association | — |\n| **Two members** | Nominated by **the Council itself** | — |\n| Registrar | **Member-Secretary** | — |\n\nplus the President of the Nepal Engineers' Association, one Campus Chief and one representative of the Institute of Engineering, Tribhuvan University.\n\nRegistration categories are the other reliably examined fact: **A — General Engineer, B — Professional Engineer, C — Foreign Engineer.**",
+      "solution": "**4.** The statutory requirement calls for four female members. This differs from any separately reported 2079 actual roster.",
       "difficulty": "hard",
       "tags": [
         "NEC",
@@ -63,7 +63,7 @@
         "checkedOn": "2026-08-24"
       },
       "examTip": {
-        "trick": "This is a factual composition question. Hold the Council's structure as a whole rather than isolated numbers.",
+        "trick": "Statutory requirement = 4 female members.",
         "mnemonic": "**Chairman (bachelor's + 15 years) and vice-chairman (+10 years) nominated by Government; five engineers nominated by Government; TWO nominated by the Council itself.** The Act is **2055 BS** and the Regulations **2057**.",
         "trap": "**This is a figure for one particular committee in one particular year**, so nothing in the question allows it to be reasoned out. It also changes with each reconstitution."
       }
@@ -77,11 +77,11 @@
       "options": [
         "Shear reinforcement only",
         "Compression reinforcement only",
-        "Both of these",
-        "None of the above"
+        "Both concrete and shear reinforcement",
+        "Neither concrete nor shear reinforcement"
       ],
-      "answerIndex": 0,
-      "solution": "**Shear reinforcement only.**\n\n> At the **ultimate** limit state the diagonal crack has already opened through the section, so the concrete's own contribution — aggregate interlock across the crack and the uncracked compression zone — can no longer be relied on. What remains to carry the diagonal tension is the **shear reinforcement crossing the crack**: the vertical or inclined stirrups, and bent-up bars where provided.\n\n> **Compression reinforcement runs parallel to the beam axis.** It does not cross the diagonal crack, so it adds nothing to shear resistance; its job is to increase the moment capacity and to control long-term deflection.\n\n**In design terms:** the code writes **Vu = Vc + Vs** at working level, but once the section is at ultimate shear failure the stirrups are what is still acting.",
+      "answerIndex": 2,
+      "solution": "**Both concrete and shear reinforcement.** IS 456 combines the concrete shear resistance τ_c b d with the shear reinforcement contribution where required.",
       "difficulty": "medium",
       "tags": [
         "shear failure",
@@ -95,9 +95,9 @@
         "notes": "Re-keyed from \"Both of these\" to \"Shear reinforcement only\"."
       },
       "examTip": {
-        "trick": "The steel that resists shear is the steel that **crosses the diagonal crack**, and only the stirrups do that.",
-        "mnemonic": "**Diagonal crack, diagonal steel — stirrups.**",
-        "trap": "**'Both of these' is the reflex answer** on any question offering it, and compression steel sounds like it ought to help. It runs the wrong way to."
+        "trick": "IS 456 combines concrete and shear reinforcement contributions.",
+        "mnemonic": "Concrete plus reinforcement.",
+        "trap": "Do not say concrete contributes nothing at ultimate."
       }
     },
     {
@@ -388,13 +388,13 @@
       "marks": 1,
       "stem": "Project performance consists of:",
       "options": [
-        "Time",
-        "Cost",
-        "Quality",
-        "All of the above"
+        "Time, scope, and procurement",
+        "Cost, staffing, and risk",
+        "Quality, safety, and scope",
+        "Time, cost, and quality together"
       ],
       "answerIndex": 3,
-      "solution": "**All of the above.**\n\nTime, cost and quality are the three dimensions against which a project is judged — the **project management triangle** (or \"iron triangle\"). A project delivered late, over budget, or not meeting its specification has failed on one axis however well it did on the others, so performance means all three together.\n\n| Dimension | Question | Measured by |\n|---|---|---|\n| **Time** | Was it finished on schedule? | **Schedule variance**; SPI = EV/PV |\n| **Cost** | Was it within budget? | **Cost variance**; CPI = EV/AC |\n| **Quality** | Does it meet the specification? | Conformance to specification, defect rate |\n\n**Why the triangle is the useful idea rather than just a list.** The three are **interdependent**, and cannot be optimised independently:\n\n- **Compressing time** (crashing the schedule) normally **raises cost** — overtime, extra plant, more crews — and, if pushed too far, degrades **quality**.\n- **Cutting cost** tends to lengthen the programme or reduce quality.\n- **Raising quality** generally costs more and takes longer.\n\nSo a change to any one forces a change in at least one other. Recognising which of the three is the client's true priority is the central judgement in managing a project — and stating it explicitly at the outset avoids most later disputes.\n\nModern practice extends the triangle to include **scope** at its centre, and often **safety** and **environmental performance** as further axes — on a construction site, safety is not negotiable against the other three.\n\n**Where the measurement comes from.** **Earned Value Management** puts numbers on the first two dimensions from a single set of records:\n\n> CPI = **Earned Value / Actual Cost** — below 1.0 means over budget\n> SPI = **Earned Value / Planned Value** — below 1.0 means behind schedule\n\nThose two indices together give an early, quantitative warning that the project is drifting, long before the drift is obvious from the bar chart. Quality, by contrast, has to be assured through the specification, testing regime and inspection — which is why the measurement conventions and material tests examined elsewhere in this paper are part of project performance too, not a separate concern.",
+      "solution": "**Time, cost, and quality together.** These are the three principal dimensions of the project performance triangle.",
       "difficulty": "easy",
       "tags": [
         "project performance",
@@ -408,7 +408,7 @@
       },
       "examTip": {
         "trap": "\"All of the above\" — read every option. Project performance is genuinely measured on several axes at once.",
-        "trick": "The classic triple constraint is **time, cost and quality/scope**, with **safety** and **stakeholder satisfaction** now added as equals rather than afterthoughts.",
+        "trick": "Iron triangle: time, cost, quality.",
         "mnemonic": "**Time, cost, quality — you cannot fix all three independently.** Compressing the programme costs money or quality; that trade-off is what **crashing analysis** quantifies."
       }
     },
@@ -448,15 +448,15 @@
       "chapter": "ACiE01",
       "subchapter": "ACiE0101",
       "marks": 1,
-      "stem": "The presence of sand in brick earth prevents:",
+      "stem": "Which defect caused by uneven drying or firing shrinkage is reduced by adding sand to brick earth?",
       "options": [
-        "Cracking of bricks",
-        "Shrinkage of bricks",
+        "Efflorescence",
+        "Charring",
         "Warping of bricks",
-        "None of these"
+        "Loss on ignition"
       ],
       "answerIndex": 2,
-      "solution": "**Warping of bricks.**\n\nSand acts as a **non-plastic filler** in the brick earth. Clay alone shrinks a great deal as it dries and again as it fires, and because that shrinkage is never perfectly uniform across a brick, the brick **twists and warps out of shape**. Sand grains do not shrink, so they break up the clay mass, keep the shrinkage moderate and even, and hold the brick to its moulded form during drying and burning.\n\nThe result is a brick of **regular shape and uniform size** — which matters practically, because bricks must be dimensionally consistent to lay to a modular course.\n\nThe constituents of a good brick earth, and what each contributes:\n\n| Constituent | % | Function |\n|---|---|---|\n| **Silica (sand)** | **50 – 60** | **Prevents warping, cracking and shrinkage**; gives uniform shape. Excess makes the brick brittle |\n| **Alumina (clay)** | 20 – 30 | Gives **plasticity** for moulding. Excess causes shrinkage and warping |\n| Lime | 5 (max) | Prevents shrinkage; binds particles on burning. Excess melts the brick and distorts it |\n| Iron oxide | 5 – 7 | Gives the **red colour**; helps fuse the particles |\n| Magnesia | < 1 | Yellow tint; reduces shrinkage |\n\nSo silica and alumina work against one another, and the quality of a brick depends on their **balance**: too much clay and the brick warps and shrinks, too much sand and it crumbles.\n\nThe harmful ingredients, examined alongside: **lime in excess** (melts and distorts), **iron pyrites** (oxidise and split the brick), **alkalis** (cause efflorescence — white salt deposits on the finished wall), **pebbles and gravel** (prevent uniform mixing and weaken the brick), and **organic matter** (burns out leaving pores).\n\nThe manufacturing sequence in which sand's role plays out: **preparation of clay** (unsoiling, digging, weathering, blending, tempering) → **moulding** → **drying** → **burning** in a clamp or kiln. Warping would occur at the drying and burning stages, which is precisely where the sand is doing its work.",
+      "solution": "**Warping of bricks.** Sand acts as a non-plastic filler and moderates uneven drying and firing shrinkage, thereby reducing warping.",
       "difficulty": "medium",
       "tags": [
         "brick earth",
@@ -470,7 +470,7 @@
       },
       "examTip": {
         "trap": "\"Increases strength\" is wrong in the way that matters — sand is a non-plastic filler and slightly **reduces** fired strength. Its purpose is dimensional control.",
-        "trick": "Ask what pure clay does on drying: it shrinks enormously and cracks. Sand is there to prevent that.",
+        "trick": "Sand limits uneven shrinkage and warping.",
         "mnemonic": "**Sand is the SHRINKAGE BRAKE in brick earth** — too little and the brick warps and cracks, too much and it crumbles. The other ingredients: **alumina** gives plasticity, **iron oxide** gives the red colour, **lime** in excess makes the brick melt and lose shape."
       }
     },
@@ -944,15 +944,15 @@
       "chapter": "ACiE03",
       "subchapter": "ACiE0302",
       "marks": 1,
-      "stem": "A floating body attains stable equilibrium if its metacentre is:",
+      "stem": "A floating body attains stable equilibrium if the metacentre is above the:",
       "options": [
-        "At the centroid",
-        "Above the centroid",
-        "Below the centroid",
-        "Anywhere"
+        "Centre of buoyancy",
+        "Centre of gravity (G)",
+        "Water surface",
+        "Keel only"
       ],
       "answerIndex": 1,
-      "solution": "**Above the centroid** (that is, above the centre of gravity G).\n\nWhen a floating body tilts slightly, the submerged shape changes and the **centre of buoyancy B** shifts sideways. The **metacentre M** is where the new line of action of the buoyant force crosses the original centreline. Stability then depends entirely on whether M lies above or below G:\n\n| Position of M | GM | Couple produced | Equilibrium |\n|---|---|---|---|\n| **Above G** | **Positive** | **Righting** — restores the body | **Stable** |\n| Coincident with G | Zero | None | Neutral |\n| Below G | Negative | Overturning | **Unstable** |\n\nWith **M above G**, the upward buoyant force through the shifted B and the downward weight through G form a couple that pushes the body **back** to upright. If M falls below G the same couple acts in the tilting direction and the body capsizes.\n\n**Computing the metacentric height:**\n\n> **GM = BM − BG = I/V − BG**\n\nwhere I is the second moment of area of the **water-plane section** about the axis of tilt and V the displaced volume. So a **wide** hull has a large I and is stiff; a narrow one is tender. Experimentally,\n\n> GM = (w·x)/(W·tan θ)\n\nby shifting a known weight w a distance x across the deck and measuring the tilt θ.\n\n**The design tension**, which the examination likes: a **large** GM gives strong stability but a short, violent rolling period,\n\n> T = 2π√(k²/(g·GM))\n\nuncomfortable and hard on the structure. A **small** positive GM gives an easy roll but little margin. GM is therefore chosen as a compromise rather than maximised.\n\nNote the contrast with a **fully submerged** body — a submarine or a balloon — where the displaced shape does not change on tilting, so the metacentre concept does not apply at all. There stability requires simply that **B lie above G**.\n\nThe same fact is examined from the formula side in Set 3 Q37 and Set 2 Q86.",
+      "solution": "**Above the centre of gravity (G).** Stable floating equilibrium requires GM > 0, with M above G.",
       "difficulty": "easy",
       "tags": [
         "metacentre",
@@ -965,9 +965,9 @@
         "checkedOn": "2026-08-24"
       },
       "examTip": {
-        "trap": "Applying the **submerged**-body rule (B above G) to a **floating** body is the standard error. Almost every ship floats with **B below G** and is perfectly stable.",
-        "trick": "For a floating body **B MOVES** as it heels, because the displaced volume changes shape. That is what creates the metacentre.",
-        "mnemonic": "**GM = BM − BG, with BM = I/V and I ∝ beam³** — which is why a wide raft is stable and a log rolls. **Submerged bodies are the different case**: B is fixed, BM = 0, so B really must be above G — hence a submarine's ballast in the keel."
+        "trick": "Stability criterion: M above G, GM > 0.",
+        "mnemonic": "Metacentre above gravity point = stable.",
+        "trap": "The centre of buoyancy is not generally G."
       }
     },
     {
@@ -1042,11 +1042,11 @@
       "options": [
         "Cornice",
         "Coping",
-        "Frieze",
+        "Corbel",
         "Lintel"
       ],
       "answerIndex": 2,
-      "solution": "**Option (c) is the keyed answer, but the question is defective: the correct term is \"corbel\", which is not offered.**\n\n**What the source itself says.** The answer sheet keys (c), frieze — and then, in the same explanation, defines: *\"Corbel: it is a projecting stone that is usually provided to serve as support for roof truss, beam, weather shed, etc.\"* That is a verbatim description of the stem, and it names **corbel**, which does not appear among the four options.\n\nThe source's own definitions of the terms that *are* offered:\n\n| Term | What it actually is |\n|---|---|\n| **Corbel** | **A projecting stone supporting a roof truss, beam or weather shed** ← what the stem describes |\n| **Frieze** | A course of stone immediately **below the cornice**, along the external face — decorative, supports nothing |\n| **Cornice** | A projecting **ornamental** course near the top of a wall, or at a wall–ceiling junction |\n| **Coping** | A course on the **exposed top** of an external wall, to shed water and prevent seepage |\n| **Lintel** | A beam **across an opening**, carrying the masonry above it |\n| String course | A horizontal projecting course, to throw rainwater off the face |\n\nSo none of the four options is correct. A **frieze** is a decorative band, not a bracket; a **cornice** projects but is ornamental; a **coping** caps a wall; a **lintel** spans an opening rather than projecting from a wall.\n\n**What to carry forward.** The useful distinction is between the projecting members and what each does: a **corbel** carries a concentrated load (truss, beam), a **cornice** and **string course** throw water clear of the face, a **coping** protects the wall top, and a **lintel** spans an opening. The word \"projecting\" alone does not settle it — the question is what the projection *carries*.\n\nThe keyed answer is retained so the paper matches the original sitting, but this item is flagged: it has no correct option, and the owner should replace it or add \"corbel\" as a choice.",
+      "solution": "**Corbel.** A corbel is a projecting masonry or stone support used to carry a beam or truss.",
       "difficulty": "hard",
       "tags": [
         "corbel",
@@ -1060,9 +1060,9 @@
         "checkedOn": "2026-08-24"
       },
       "examTip": {
-        "trick": "Sort the entablature and support terms by position: the **corbel or bracket** projects to support a load; the **frieze** is a decorative horizontal band; the **cornice** is the projecting crown moulding.",
-        "mnemonic": "**A corbel/bracket CARRIES; a frieze and cornice DECORATE.** A corbel is designed as a short deep cantilever — and because its span/depth is small it fails in **shear-friction**, not flexure, which is why its detailing rules are special.",
-        "trap": "**A cornice, a coping and a lintel are all real masonry features**, so every option reads as plausible. The frieze is the projecting course that carries the truss end."
+        "trick": "Projecting support = corbel.",
+        "mnemonic": "Corbel projects to carry the load.",
+        "trap": "A frieze is ornamental, not a projecting support."
       }
     },
     {
@@ -1163,15 +1163,15 @@
       "chapter": "ACiE05",
       "subchapter": "ACiE0504",
       "marks": 1,
-      "stem": "The minimum cube strength of concrete used for a pre-stressed member is:",
+      "stem": "The minimum cube strength of concrete used for a post-tensioned pre-stressed member is:",
       "options": [
-        "50 kg/cm²",
-        "150 kg/cm²",
-        "250 kg/cm²",
-        "350 kg/cm²"
+        "300 kg/cm² (approximately M30)",
+        "350 kg/cm² (approximately M35)",
+        "360 kg/cm² (approximately M36)",
+        "400 kg/cm² (approximately M40)"
       ],
       "answerIndex": 3,
-      "solution": "**350 kg/cm²**, that is **M35**.\n\nThe conversion is the arithmetic the question turns on:\n> 1 N/mm² = 10 kg/cm²\n> so **35 N/mm² = 350 kg/cm²** ✓\n\nIS 1343 requires a minimum grade of **M40 for post-tensioned** and **M30 for pre-tensioned** work in current practice; the figure of M35 quoted here is the traditional general minimum, and it is the value the options are built around.\n\n**Why prestressed concrete demands such high strength**, which is the substance of the question:\n\n| Reason | Explanation |\n|---|---|\n| **High local stresses at transfer** | The full prestress is delivered into a small anchorage or transfer zone; low-grade concrete would crush |\n| **Lower creep and shrinkage** | Both are **losses of prestress**. Dense, high-strength concrete creeps and shrinks less, so more of the prestress survives |\n| **Higher modulus of elasticity** | Reduces the elastic shortening loss |\n| **Better durability** | The tendons are highly susceptible to corrosion; a dense, impermeable cover is essential |\n| **Early strength gain** | Transfer can occur sooner, speeding production of precast units |\n\nThe second and third rows are the important ones: the time-dependent losses — creep, shrinkage and relaxation — consume **15 to 20%** of the initial prestress (Set 2 Q91), and low-grade concrete would consume considerably more, leaving an unreliable margin.\n\n**The corresponding steel** is also high-strength: high-tensile wire or strand of about **1500 to 1900 N/mm²**, against 500 N/mm² for ordinary Fe 500 reinforcement. Prestressing is fundamentally a technique of **high-strength materials at both ends** — ordinary mild steel would relax too much and ordinary concrete would creep too much for the prestress to be worth applying.\n\nThe advantage bought by all this: the section is **pre-compressed**, so applied load must first overcome that compression before any tension — and hence any cracking — appears. The result is a crack-free member under service load, longer spans for the same depth, lighter sections, and no loss of stiffness from cracking.",
+      "solution": "**400 kg/cm² (approximately M40).** IS 1343 specifies M40 for post-tensioned prestressed concrete; pre-tensioned work has M30.",
       "difficulty": "medium",
       "tags": [
         "prestressed concrete",
@@ -1184,9 +1184,9 @@
         "checkedOn": "2026-08-24"
       },
       "examTip": {
-        "trick": "Prestressed concrete needs **high-strength concrete** for three reasons at once: it must resist the large **transfer** stresses at the anchorage, it must have **low creep and shrinkage** (which cause prestress loss), and it must have a **high modulus** to limit elastic shortening.",
-        "mnemonic": "**Minimum M35 for post-tensioned and M40 for pre-tensioned work in IS 1343.** Prestressing steel is also very high strength (1500–1900 N/mm²) — necessary because the **losses of 15–25%** would consume most of the prestress in ordinary mild steel.",
-        "trap": "**The options climb in even steps**, so the figure has to be recalled. Prestressed work needs a far stronger concrete than ordinary reinforced work because of the transfer stresses."
+        "trick": "Post-tensioned: M40; pre-tensioned: M30.",
+        "mnemonic": "Post = M40, pre = M30.",
+        "trap": "The minimum depends on prestressing method."
       }
     },
     {
@@ -2221,12 +2221,12 @@
       "stem": "If 'a' is the base amount of expenditure and 'b' is the increase in the operation cost each year over a period of 'n' years, the total cost of maintenance is:",
       "options": [
         "a + (n + 1)b",
-        "a + (n − 1)b",
+        "n*a + b*n*(n-1)/2",
         "a × (n − 1)b",
         "a − (n − 1)b"
       ],
       "answerIndex": 1,
-      "solution": "**a + (n − 1)b.**\n\nThis is a **uniform gradient (arithmetic) series**. The base amount a applies in the first year, and the increment b is added in every year *after* the first:\n\n| Year | Cost |\n|---|---|\n| 1 | a |\n| 2 | a + b |\n| 3 | a + 2b |\n| … | … |\n| **n** | **a + (n − 1)b** |\n\nSo the cost in the nth year is **a + (n − 1)b**.\n\n**The check that settles it in seconds.** Substitute **n = 1**. In the first year no increase has yet occurred, so the cost must be exactly a:\n\n| Option | Value at n = 1 | Verdict |\n|---|---|---|\n| (a) a + (n+1)b | a + 2b | ✗ |\n| **(b) a + (n−1)b** | **a** | **✓** |\n| (c) a × (n−1)b | 0 | ✗ — and dimensionally nonsense |\n| (d) a − (n−1)b | a | ✓ at n = 1, but then **decreases** — contradicts \"increase\" |\n\nOnly (b) passes both tests: it gives a at n = 1 **and** increases with n. That habit of testing a formula at its simplest case is worth carrying into the exam — it resolves most \"which expression\" questions faster than deriving them.\n\nSet 4 Q54 asks this identical question, which is a useful reminder that the papers repeat material across sittings.\n\n**Where the gradient series is used.** Maintenance and operating costs typically rise year on year — plant ages, efficiency falls, repairs grow — so the gradient series models them better than a uniform annual figure. To bring the stream to a single comparable value:\n\n> **Present worth:** P = A(P/A, i, n) + G(P/G, i, n)\n> **Equivalent uniform annual cost:** A_eq = A + G(A/G, i, n)\n\nwhere A is the base amount and G the gradient.\n\nThat equivalent annual cost is precisely what a **replacement analysis** needs: the EUAC of keeping an ageing machine **rises** as maintenance grows and its remaining value falls, while the EUAC of a new machine is constant. The economic life is the year in which the two cross — which is the practical reason this apparently trivial algebra matters.",
+      "solution": "The annual maintenance costs form an arithmetic progression: a, a+b, a+2b, ..., a+(n-1)b. The total over n years is the sum of those n terms: n/2 * [a + a+(n-1)b] = **n*a + b*n*(n-1)/2**. The expression a+(n-1)b is only the cost in the nth year, not the total cost. The first-year cost is a; the first increase b occurs in year 2.",
       "difficulty": "easy",
       "tags": [
         "gradient series",
@@ -2239,9 +2239,9 @@
         "checkedOn": "2026-08-24"
       },
       "examTip": {
-        "trick": "An **arithmetic gradient**: the cost rises by a fixed amount b each period. After the first period there have been **(n − 1)** increases, so the nth-year cost is **a + (n − 1)b**.",
-        "mnemonic": "**The FIRST year has no increase yet** — that is where the −1 comes from, and where the mark is lost. Contrast a **geometric** gradient, where the cost is **multiplied** by (1 + g) each year rather than added to.",
-        "trap": "**Option D reverses the sign and option C replaces the addition with a multiplication.** Maintenance cost rises each year, so the increment must be added to the base."
+        "trick": "List the yearly costs: a, a+b, a+2b, ?; the question asks for their sum, not only the nth-year cost.",
+        "mnemonic": "For n years, sum the arithmetic progression: n/2 ? (first + last).",
+        "trap": "a+(n?1)b is the nth-year cost only. Do not confuse it with the total maintenance cost."
       }
     },
     {
@@ -2406,15 +2406,15 @@
       "chapter": "ACiE04",
       "subchapter": "ACiE0404",
       "marks": 1,
-      "stem": "The simply supported beam 'A' of length l carries a central point load W. Another beam 'B' is loaded with a uniformly distributed load such that the total load on the beam is W. The ratio of maximum deflections between beams A and B is:",
+      "stem": "The simply supported beam A carries a central point load W and beam B carries a uniformly distributed load of total W. Find δ_A/δ_B:",
       "options": [
-        "5/8L",
-        "8/5L",
-        "5L/4",
-        "4L/5"
+        "5/8",
+        "8/5",
+        "5/4",
+        "4/5"
       ],
       "answerIndex": 1,
-      "solution": "**Option (b)** — the ratio is **8/5 = 1.6**.\n\n**The two deflections**, both expressed in terms of the **total** load W as the question specifies:\n\n> Beam A, central point load: δ_A = **WL³/(48EI)**\n> Beam B, UDL of total load W: δ_B = **5WL³/(384EI)**\n\n**The ratio:**\n> δ_A/δ_B = [WL³/48EI] ÷ [5WL³/384EI]\n> = 384/(48 × 5) = 384/240 = **1.6 = 8/5** ✓\n\nSo a **central point load deflects a beam 1.6 times as much** as the same total load spread uniformly — which makes physical sense, since the UDL places much of its weight near the supports where it does little bending.\n\n**A note on the printed options.** All four carry an **L**, but the ratio of two deflections is **dimensionless** — L cannot appear in it. The spurious L arises from the source's working, which used the **total load W** for beam A but the load **intensity w** for beam B (δ = 5wL⁴/384EI). Mixing a total load with an intensity leaves one stray power of L, giving 8/(5L). Since the question explicitly states that the *total* load on beam B is also W, the correct ratio is **8/5**, and option (b) is the intended answer with the L disregarded.\n\nThat consistency check — **is the answer dimensionally possible?** — is worth applying routinely; here it identifies the source's error immediately.\n\n**The standard deflection results**, worth holding as one table since the denominators are what get confused (all in terms of **total** load W):\n\n| Beam and loading | Maximum deflection |\n|---|---|\n| **Simply supported, central point load** | **WL³/48EI** |\n| **Simply supported, UDL** | **5WL³/384EI** |\n| Fixed both ends, central point load | WL³/192EI |\n| Fixed both ends, UDL | WL³/384EI |\n| Cantilever, point load at end | WL³/3EI |\n| Cantilever, UDL | WL³/8EI |\n\nTwo ratios worth noticing in that table. Comparing the simply supported and fixed cases under UDL gives **5:1** — fixing the ends reduces the deflection to one fifth, which is the structural value of continuity. And a cantilever under an end load deflects **16 times** as much as a simply supported beam of the same span under the same central load, which is why cantilevers are kept short and deep.",
+      "solution": "**8/5.** δ_A = WL³/(48EI) and δ_B = 5WL³/(384EI), so δ_A/δ_B = 8/5.",
       "difficulty": "hard",
       "tags": [
         "deflection ratio",
@@ -2428,9 +2428,9 @@
         "checkedOn": "2026-08-24"
       },
       "examTip": {
-        "trick": "**δ ∝ L³/I** for a central point load. Compare the two beams by forming the ratio of L³/I and solving for the length that gives equal deflection.",
-        "mnemonic": "**Deflection: L³ for a point load, L⁴ for a UDL, and I ∝ d³ for a rectangle.** Those three powers between them explain most of beam design — and why **depth** is always the most effective variable to change.",
-        "trap": "**Beam A deflects WL³/48EI and beam B 5WL³/384EI**, so the ratio is 8/5. Inverting it gives option A, which is the commonest error."
+        "trick": "Central point-load deflection: WL³/48EI; UDL total W: 5WL³/384EI.",
+        "mnemonic": "Beam A uses WL³/(48EI) and beam B uses 5WL³/(384EI), so the deflection ratio A-to-B is 8/5.",
+        "trap": "Ratios are dimensionless."
       }
     },
     {
@@ -2689,13 +2689,13 @@
       "marks": 1,
       "stem": "As per IS 456, the pitch of lateral ties in an RC column shall not exceed:",
       "options": [
-        "The least lateral dimension of the column",
-        "Twice the least lateral dimension",
-        "48 times the tie diameter",
-        "500 mm"
+        "The least of the least lateral dimension, 16 times the smallest longitudinal-bar diameter, and 300 mm",
+        "The least of the least lateral dimension, 12 times the smallest longitudinal-bar diameter, and 300 mm",
+        "The least of 1.5 times the least lateral dimension, 48 times the smallest longitudinal-bar diameter, and 300 mm",
+        "The least of the least lateral dimension, 16 times the tie diameter, and 450 mm"
       ],
       "answerIndex": 0,
-      "solution": "**The least lateral dimension of the column** — this being the first of three limits, all of which must be satisfied.\n\nIS 456 cl. 26.5.3.2 requires the pitch of lateral ties to be the **least** of:\n\n| Limit | Value |\n|---|---|\n| 1 | **The least lateral dimension** of the column |\n| 2 | **16 × the smallest diameter** of the longitudinal reinforcement |\n| 3 | **300 mm** |\n\nand the **tie diameter** must be at least the greater of **¼ of the largest longitudinal bar** or **6 mm**.\n\n**Worked example** — a 300 × 400 mm column with 20 mm main bars:\n> Least lateral dimension = 300 mm\n> 16 × 20 = 320 mm\n> Absolute limit = 300 mm\n> **Pitch = 300 mm**, tie diameter ≥ max(20/4, 6) = **6 mm**\n\n**What the ties are actually for.** They are not there to carry load in the ordinary sense, but to:\n\n- **Prevent buckling of the longitudinal bars** between tie levels. A slender bar in compression will buckle outward, spalling the cover; the ties provide lateral restraint at intervals. This is why the 16φ limit is tied to the *bar* diameter.\n- **Confine the concrete core**, so that under high compression it is restrained laterally and can sustain much greater axial strain before failing.\n- **Resist shear**, and hold the reinforcement cage in position during concreting.\n\nThe confinement function is decisive in **seismic** design. Confined concrete is far more **ductile** than unconfined concrete: it continues to carry load at large strains rather than crushing and spalling suddenly. That is why IS 13920 tightens the requirements greatly in the **confining zones** at the member ends:\n\n| | Ordinary (IS 456) | Ductile detailing (IS 13920) |\n|---|---|---|\n| Spacing in confining zone | Up to 300 mm | **≤ 100 mm** typically |\n| Hook angle | 90° acceptable | **135° hooks**, embedded into the core |\n| Tie form | Simple rectangular | **Closed hoops**, with cross-ties |\n\nThe **135° hook** matters more than it appears: a 90° hook opens out and the tie unravels once the cover spalls, precisely when confinement is most needed. This detail was a repeated cause of column failure in the 2015 Gorkha earthquake.\n\nThe related longitudinal-steel limits for columns: **minimum 0.8%** and **maximum 6%** of the gross area (4% preferred for practical placing), with a **minimum of 4 bars** in a rectangular column and **6 bars** in a circular one. And note from Set 1 Q24 that a **helically reinforced** circular column earns a 1.05 strength multiplier under IS 456 cl. 39.4 — a direct reward for the better confinement a continuous spiral provides.",
+      "solution": "**The least of the least lateral dimension, 16 times the smallest longitudinal-bar diameter, and 300 mm.** IS 456 cl. 26.5.3.2 requires the tie pitch not to exceed all three limits.",
       "difficulty": "medium",
       "tags": [
         "lateral ties",
@@ -2709,9 +2709,9 @@
         "checkedOn": "2026-08-24"
       },
       "examTip": {
-        "trick": "The **pitch of lateral ties** is the least of: **the least lateral dimension of the column**, **16 × the smallest longitudinal bar diameter**, and **300 mm**.",
-        "mnemonic": "**Least dimension, 16φ, or 300 mm — take the smallest.** Ties do three jobs: hold the bars in position, prevent the longitudinal bars **BUCKLING** outward, and **CONFINE** the core concrete. In a seismic zone the spacing is tightened drastically in the plastic hinge zones — which is where confinement earns its ductility.",
-        "trap": "**All four options are real limits in the same clause**, and the pitch is the LEAST of them. The question asks what it shall not exceed, which the smallest governs."
+        "trick": "Tie pitch ≤ least of least lateral dimension, 16d_b, and 300 mm.",
+        "mnemonic": "Dimension, 16 diameters, 300 mm — take the least.",
+        "trap": "A dimension-only limit is incomplete."
       }
     },
     {
@@ -2783,13 +2783,13 @@
       "marks": 1,
       "stem": "The most environmentally acceptable method of disposing of municipal solid waste in a controlled manner is:",
       "options": [
-        "Open dumping",
-        "Open burning",
-        "Discharge into a river",
+        "Unlined landfilling",
+        "Open dumping with periodic cover",
+        "Incineration without emissions control",
         "Sanitary landfilling"
       ],
       "answerIndex": 3,
-      "solution": "**Sanitary landfilling.**\n\nA sanitary landfill is an **engineered** facility — quite unlike the open dump it is routinely confused with. Waste is placed in prepared cells, compacted, and covered with earth daily, and the site is designed from the outset to contain its own pollution:\n\n| Component | Purpose |\n|---|---|\n| **Impermeable liner** (clay and/or geomembrane) | Prevents **leachate** reaching groundwater |\n| **Leachate collection and treatment** | Intercepts and treats the contaminated liquid draining from the waste |\n| **Gas venting or recovery** | Landfill gas is roughly 50% **methane** — explosive, and a potent greenhouse gas; it can be flared or used for energy |\n| **Daily earth cover** | Controls odour, flies, rodents, litter and fire |\n| Final capping and restoration | Sheds rainwater, permits after-use of the land |\n| Monitoring wells | Confirm that groundwater is not being contaminated |\n\nWhy the alternatives are unacceptable: **open dumping** (a) contaminates groundwater with uncontrolled leachate and breeds disease vectors; **river discharge** (c) is straightforwardly illegal and destroys the water source; **open burning** (b) releases dioxins and particulates and is prohibited.\n\n**Where landfilling sits in the hierarchy**, which is the more important point. Landfill is the **last** resort, not the first:\n\n> **Reduce → Reuse → Recycle → Recover (compost, energy) → Dispose (landfill)**\n\nSince the organic fraction of Nepali municipal waste is high — **60 to 70%** — **composting** is particularly appropriate, and it both diverts the bulk of the waste stream and produces a saleable soil conditioner. Waste-to-energy incineration is generally unsuited to waste of such high moisture and low calorific value.\n\n**The two decomposition regimes** matter for design:\n\n| Phase | Duration | Products |\n|---|---|---|\n| **Aerobic** | Days to weeks | CO₂, water, heat |\n| **Anaerobic** | **Years to decades** | **Methane**, CO₂, organic acids; strong leachate |\n\nThe long anaerobic phase is why a closed landfill needs **post-closure care and monitoring for decades**, and why gas management is not optional.\n\nIn Nepal these requirements fall under the **Solid Waste Management Act 2068**, which places the duty on local bodies, and the **Environment Protection Act 2076**, under which a landfill requires an **EIA**. The practical difficulty is the familiar one: siting. A landfill needs impermeable ground, a deep water table, distance from settlement and surface water, and secure road access — and it invariably meets local opposition, which is why Kathmandu's disposal arrangements have remained unresolved for so long.",
+      "solution": "**Sanitary landfilling.** It provides controlled placement, compaction, cover, and environmental safeguards.",
       "difficulty": "easy",
       "tags": [
         "solid waste",
@@ -2802,7 +2802,7 @@
         "checkedOn": "2026-08-24"
       },
       "examTip": {
-        "trick": "Rank disposal methods by environmental control: **open dumping** (worst — uncontrolled leachate and gas), **open burning** (air pollution), **incineration** (needs control and produces ash), **sanitary landfill** (engineered liner, leachate collection, gas capture, daily cover).",
+        "trick": "Controlled engineered landfill = sanitary landfilling.",
         "mnemonic": "**A SANITARY landfill is engineered; a DUMP is not — the difference is the liner, the leachate collection and the daily cover.** Above it in the waste hierarchy sit **reduce, reuse, recycle and compost**; landfill is the last resort, not the first choice.",
         "trap": "**Open dumping and sanitary landfilling both put waste in the ground**, which makes them easy to conflate. A sanitary landfill is lined, compacted, covered daily and drained."
       }
@@ -2817,10 +2817,10 @@
         "Always equal to the crop period",
         "Independent of the crop period",
         "Always half the crop period",
-        "Slightly more than the crop period"
+        "Slightly less than the crop period"
       ],
       "answerIndex": 3,
-      "solution": "**Slightly more than the crop period.**\n\nThe two periods differ at both ends, and the distinction is precise:\n\n| Term | Definition |\n|---|---|\n| **Crop period** | From **sowing to harvesting** — the life of the crop in the field |\n| **Base period** | From the **first watering** (which precedes sowing, for land preparation) to the **last watering** before harvest |\n\nBecause the first watering is applied **before** sowing, the base period begins earlier than the crop period, and it therefore comes out **slightly longer**. The two are close enough that they are often taken as equal in rough calculations — but they are not identical, and the base period is the correct one for design.\n\n**Why the base period is what enters the formulae.** Irrigation supply is required over the whole watering season, not merely the growing season, so the base period is the B in\n\n> **Δ = 8.64 B / D**\n\nwhere Δ is the delta in metres, B the base period in **days** and D the duty in **hectares per cumec**. The constant 8.64 = 86,400 s per day ÷ 10,000 m² per hectare carries the unit conversion.\n\nTypical values:\n\n| Crop | Base period (days) | Delta (cm) |\n|---|---|---|\n| **Rice** | **120** | **100 – 125** |\n| Wheat | 120 | 40 |\n| Sugarcane | **360** | 90 – 100 |\n| Cotton | 200 | 50 |\n| Maize | 100 | 25 |\n\nNote the **inverse relationship** between duty and delta: a crop with a large delta (rice) has a correspondingly low duty, because one cumec then irrigates less land.\n\n**Where the kor requirement fits.** Within the base period there is a short critical spell soon after sowing — the **kor period** — when the crop needs its first and most important watering, of depth equal to the **kor depth**. Because this is the peak demand of the season, the **capacity of the outlet and distributary is fixed by the kor requirement**, not by the seasonal average. That is why the duty computed from kor figures is called the **outlet factor** (Set 3 Q65: kor depth 190 mm over 14 days gives 637 ha/cumec for rice).\n\nThe two cropping seasons in Nepal and northern India, examined alongside: **Kharif** (monsoon — rice, maize, cotton, sown June–July) and **Rabi** (winter — wheat, barley, mustard, sown October–November), with **Zaid** the short hot-weather season between them. The **intensity of irrigation** is the percentage of the culturable command area actually irrigated in a season, and the sum over both seasons can exceed 100% where land is double-cropped.",
+      "solution": "**Slightly less than the crop period.** The base period runs from first to last irrigation, with the last irrigation before harvest, so it is conventionally slightly less.",
       "difficulty": "medium",
       "tags": [
         "base period",
@@ -2833,9 +2833,9 @@
         "checkedOn": "2026-08-24"
       },
       "examTip": {
-        "trick": "**Crop period** is from sowing to harvest; **base period** is from the **first watering to the last** — which extends slightly beyond, because the first watering precedes sowing and the last precedes harvest.",
-        "mnemonic": "**Base period is slightly MORE than the crop period, and the two are often taken as equal in problems.** It matters because **Δ = 8.64B/D** uses the base period B — using the crop period instead gives a slightly low depth of water.",
-        "trap": "**'Always equal to the crop period' is the reflex answer.** The base period starts at the first watering and ends at the last, which stretches slightly past the crop's life."
+        "trick": "Base period is slightly less than crop period.",
+        "mnemonic": "Last irrigation before harvest.",
+        "trap": "Do not say the base period is longer."
       }
     },
     {
@@ -2938,13 +2938,13 @@
       "marks": 1,
       "stem": "The primary function of a trash rack at a hydropower intake is to:",
       "options": [
-        "Remove dissolved salts from the water",
-        "Dissipate the energy of the incoming flow",
-        "Measure the discharge diverted",
+        "Screen coarse bed load and fine sediment before it enters the intake channel, while allowing floating debris to pass",
+        "Control the quantity of water admitted to the headrace by throttling the intake opening during changes in demand",
+        "Dissipate excess energy at the intake by converting the incoming flow to a lower velocity before it enters the headrace",
         "Prevent floating debris and large objects from entering the waterway"
       ],
       "answerIndex": 3,
-      "solution": "**To prevent floating debris and large objects from entering the waterway.**\n\nA trash rack is a screen of steel bars set across the intake opening. It intercepts logs, branches, leaves, plastic and any other coarse material carried by the river, which would otherwise:\n\n- **block the penstock** or the turbine's guide vane passages;\n- **damage the runner** on impact;\n- accumulate and progressively **choke the intake**, starving the plant of water.\n\nDesign parameters:\n\n| Parameter | Value |\n|---|---|\n| **Bar spacing** | Governed by the turbine — roughly **1/20 of the runner blade spacing**; commonly 50–150 mm |\n| **Approach velocity** | **0.6 – 1.2 m/s** — slow enough to limit head loss, fast enough that the rack does not silt |\n| Inclination | 60° to 80° to the horizontal, so it can be raked |\n| Cleaning | Manual rake, or mechanical raking machine on larger plants |\n\nThe **bar spacing rule** is the important one: it is set by the machine to be protected, so a high-head **Pelton** with fine nozzles needs a much closer rack than a low-head **Kaplan** with wide blade passages.\n\n**Head loss** across the rack must be included in the energy balance, and it rises sharply as the rack blinds with debris — which is why differential level sensors across the rack trigger cleaning, and why a blocked rack is a real operational hazard rather than a nuisance.\n\n**Where it fits among the intake's defences**, each handling a different size fraction:\n\n| Device | Removes |\n|---|---|\n| **Trash rack** | **Floating debris, logs, large objects** |\n| **Gravel trap** | Coarse **bed load** — gravel and stones |\n| **Settling basin** | Finer **suspended sediment**, down to 0.1–0.2 mm |\n| Skimmer wall | Surface-floating material |\n\nSo the sequence is **coarse to fine**, and the trash rack is the first line. Why the other options are wrong follows directly: dissolved salts are not removed by any intake structure; discharge is measured by a weir or flume; and energy dissipation belongs to structures at a spillway toe.\n\n**Why the whole chain matters so much in Nepal.** Himalayan rivers carry hard **quartz and feldspar** — minerals harder than runner steel — and abrasion damage rises steeply with head. Passing that sediment through a high-head machine destroys the runner profile, cuts efficiency and forces the unit out of service for repair. Hence the settling basin is designed to remove particles down to **0.1 mm for a Pelton** (Set 3 Q50, Q70), and the trash rack and gravel trap upstream of it exist so that the basin is not overwhelmed by material it was never intended to handle.",
+      "solution": "**Prevent floating debris and large objects from entering the waterway.** A trash rack protects the intake and turbines from coarse debris.",
       "difficulty": "easy",
       "tags": [
         "trash rack",
@@ -2957,7 +2957,7 @@
         "checkedOn": "2026-08-24"
       },
       "examTip": {
-        "trick": "A **trash rack** across an intake stops floating debris, branches and ice from entering the waterway and reaching the turbine or the pumps.",
+        "trick": "Trash rack = coarse-debris exclusion at intake.",
         "mnemonic": "**Bar spacing is set by what must be protected downstream** — coarse for a canal intake, fine for a turbine. It must be **cleaned**, mechanically or by hand: a blocked rack raises the head loss across it sharply, and a partly blocked one creates uneven approach flow and **vortices** at the intake.",
         "trap": "**Dissolved salts pass straight through a rack** of any spacing, which rules out option A on inspection. The rack stops what is large enough to damage the turbine."
       }
@@ -3093,13 +3093,13 @@
       "marks": 1,
       "stem": "An engineer who has a financial interest in a firm bidding for a project he is evaluating should:",
       "options": [
-        "Proceed, provided the evaluation is technically sound",
-        "Accept the assignment but reduce his fee",
-        "Keep the interest confidential to avoid embarrassment",
+        "Disclose the interest but continue with a second reviewer",
+        "Recuse only from scoring while advising the panel",
+        "Defer disclosure until after award",
         "Disclose the interest and withdraw from the evaluation"
       ],
       "answerIndex": 3,
-      "solution": "**Disclose the interest and withdraw from the evaluation.**\n\nThis is a **conflict of interest**, and the required response has two parts, both necessary:\n\n1. **Disclose** — promptly, fully and in writing, to the client or employer.\n2. **Withdraw** from the decision, so that judgement is exercised by someone with no personal stake in the outcome.\n\nDisclosure without withdrawal is insufficient here, because the engineer would still be deciding a matter in which he stands to gain. Withdrawal without disclosure is also insufficient, since the client cannot then assess whether earlier work was affected.\n\n**Why technical soundness is not the test.** Option (a) is the tempting answer and the wrong one. The objection to a conflict of interest is not that the engineer *will* decide dishonestly — he may well be scrupulous — but that **neither he nor anyone else can demonstrate that he did not**. Public confidence in the process depends on the appearance of impartiality as much as its reality, and once the interest is known the evaluation is worthless whatever its content. Option (c) compounds the fault by concealment, and (b) misunderstands the problem entirely: the issue is the **decision**, not the fee.\n\n**The governing principles**, from the NEC code of ethics and the professional codes generally:\n\n| Principle | Content |\n|---|---|\n| **Public safety paramount** | Hold the safety, health and welfare of the public above all |\n| **Faithful agent** | Act faithfully for each client, and **disclose all conflicts of interest** |\n| Integrity | Avoid deceptive acts; accept **no bribes, gifts or secret commissions** |\n| Competence | Practise only within your area of competence |\n| Objectivity | Public statements truthful and objective |\n\n**Other situations of the same kind**, worth recognising: accepting payment from **more than one party** for the same service without the knowledge of both; accepting **gifts or hospitality** from a contractor whose work you supervise or certify; **reviewing your own** design in the capacity of an independent checker; and taking on private work that competes with your employer's.\n\n**Consequences in Nepal.** The **Nepal Engineering Council Act 2055** makes professional misconduct a disciplinary matter, and the Council may **suspend or cancel registration** — which removes the right to practise. Public procurement adds a further layer: the **Public Procurement Act 2063** requires evaluation committee members to declare conflicts and stand down, and a tender evaluated by a conflicted official is liable to be **annulled**.\n\nThe general test to carry into practice: *if the interest would embarrass you were it discovered later, it must be disclosed now.*",
+      "solution": "**Disclose the interest and withdraw from the evaluation.** The engineer must disclose the financial conflict and withdraw from the affected decision process.",
       "difficulty": "easy",
       "tags": [
         "conflict of interest",
@@ -3112,9 +3112,9 @@
         "checkedOn": "2026-08-24"
       },
       "examTip": {
-        "trick": "A conflict of interest is not resolved by trying to be impartial — it is resolved by **disclosure and removal from the decision**. Remaining involved after disclosing is still a conflict.",
-        "mnemonic": "**Disclose AND withdraw — both, not either.** This follows from the first principle of every engineering code: **the safety, health and welfare of the PUBLIC is paramount**, above duty to client, employer or self. An engineer who cannot be seen to be impartial cannot serve that duty, however honest their intentions.",
-        "trap": "**'Proceed, provided the evaluation is technically sound' is the tempting answer** because it sounds professional. A conflict of interest is disqualifying however sound the work would have been."
+        "trick": "Conflict of interest: disclose and withdraw.",
+        "mnemonic": "Disclosure alone is not enough.",
+        "trap": "Partial participation or delayed disclosure does not resolve the conflict."
       }
     }
   ],

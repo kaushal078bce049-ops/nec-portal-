@@ -138,13 +138,13 @@
       "marks": 1,
       "stem": "Brick is soaked in water before use:",
       "options": [
-        "To wash dust",
-        "To prevent moisture loss from mortar",
-        "For even spreading of mortar",
-        "All of the above"
+        "Remove soluble salts and surface dust",
+        "Prevent mortar from freezing before hardening",
+        "Speed evaporation during hot-weather laying",
+        "Limit suction from mortar, clean the brick, and improve bond/placement"
       ],
       "answerIndex": 3,
-      "solution": "**All of the above** — soaking serves all three purposes at once.\n\n- **Preventing moisture loss from the mortar** is the most important. A dry brick is porous and acts like a **sponge**, drawing water out of the fresh mortar. That starves the cement of the water it needs for **hydration**, so the joint never gains its designed strength and the bond is weak. This is the reason soaking is specified.\n- **Washing off dust** matters because dust and loose particles on the brick face prevent the mortar from adhering to it at all.\n- **Even spreading of mortar** follows from the first two: a wet brick lets the mortar remain workable and be spread uniformly, instead of stiffening on contact.\n\nA fourth benefit worth adding: soaking removes **soluble salts** from the brick, which would otherwise migrate to the surface and appear as **efflorescence** — white powdery deposits on the finished wall.\n\n**How it is done in practice.** Bricks are immersed in water for **at least 1 to 2 hours** (or until saturated, commonly overnight) and then allowed to drain so the surface is damp but not streaming. The target is essentially the **saturated surface dry** condition — pores full, surface free of running water — the same idea as for concrete aggregate.\n\nThat qualification matters: a brick laid **dripping wet** is as bad as a dry one. Free surface water dilutes the mortar at the interface, weakens it, and lets the brick float and slip out of line under the next course.\n\nRelated masonry practice examined alongside:\n\n| Requirement | Value |\n|---|---|\n| Mortar joint thickness | **10 mm** |\n| Bricks laid | **Frog upward**, so the frog fills with mortar and keys the course |\n| Height of brickwork in a day | **1.5 m** maximum, to avoid overloading green mortar |\n| **Curing** of finished brickwork | **7 to 10 days** |\n| Bond | **English bond** is strongest; raking bond the weakest |\n\nThe **frog** — the indentation on the brick face, the subject of the next question — is what the mortar keys into, and it only works if the brick is laid the right way up.",
+      "solution": "**Limit suction from mortar, clean the brick, and improve bond/placement.** Soaking is principally used to control brick suction and prepare a cleaner brick surface for placement and bond.",
       "difficulty": "easy",
       "tags": [
         "brick soaking",
@@ -158,7 +158,7 @@
       },
       "examTip": {
         "trap": "\"All of the above\" — read every option. Soaking serves several purposes at once.",
-        "trick": "A dry brick **sucks water out of the mortar**, which stops the cement hydrating properly at exactly the interface where the bond is formed. Soaking also removes surface dust and dissolves soluble salts that would later cause **efflorescence**.",
+        "trick": "Brick soaking primarily limits suction and improves bond/placement.",
         "mnemonic": "**A dry brick steals the mortar's water and kills the bond.** But an over-soaked (dripping) brick is equally bad — it floats on the mortar bed and the joint squeezes out. Soak until bubbles stop, then let the surface dry."
       }
     },
@@ -325,13 +325,13 @@
       "marks": 1,
       "stem": "In the process of finding fixed inorganic solids in a sludge sample, the temperature is:",
       "options": [
-        "550° ± 5° for 15 minutes",
-        "550° ± 5° for 1 hour",
-        "105° ± 5° for 15 minutes",
-        "105° ± 5° for 1 hour"
+        "550°C ± 50°C for 15 minutes",
+        "500°C ± 10°C for 30 minutes",
+        "600°C ± 25°C for 10 minutes",
+        "650°C ± 25°C for 20 minutes"
       ],
       "answerIndex": 0,
-      "solution": "**550° ± 5°C for 15 minutes**, in a muffle furnace.\n\nThe solids analysis of a sludge or wastewater sample proceeds in **two stages at two temperatures**, and the question turns on keeping them apart:\n\n| Stage | Temperature | Time | What is measured |\n|---|---|---|---|\n| **Drying** | **103–105°C** | ~1 hour to constant weight | **Total solids** — drives off water only |\n| **Ignition** | **550 ± 50°C** | **15 minutes** | Burns off organic matter; residue is the **fixed (inorganic) solids** |\n\nSo the **105°C** figures in options (c) and (d) belong to the *drying* step that determines total solids, and only **550°C** ignites the organic fraction.\n\n**What the two weighings give you:**\n\n> **Total solids (TS)** = residue after drying at 105°C\n> **Fixed solids (FS)** = residue remaining after ignition at 550°C — the **inorganic, non-combustible** fraction\n> **Volatile solids (VS)** = TS − FS = the fraction burnt off — an estimate of the **organic** content\n\n**Why volatile solids matter more than the fixed fraction in practice.** VS is the standard proxy for the **biodegradable organic load**, so it is the parameter used to:\n\n- size and control an **anaerobic digester** — loading is expressed as kg VS per m³ per day;\n- measure **digester performance**, since digestion destroys 40 to 60% of the volatile solids;\n- assess how **stabilised** a sludge is: a well-digested sludge has a low VS/TS ratio and no longer putrefies.\n\nRaw primary sludge typically runs about **60 to 80% volatile**, falling to roughly 50% after digestion.\n\nThe wider solids classification, examined alongside:\n\n| Solids | Determination |\n|---|---|\n| **Total solids** | Evaporate at 105°C |\n| **Suspended solids** | Retained on a filter (0.45 μm) |\n| **Dissolved solids** | TS − SS, i.e. passing the filter |\n| **Settleable solids** | Imhoff cone, 1 hour, mL/L |\n| Volatile / fixed | Ignition at 550°C, as above |\n\nEach of those can be split into volatile and fixed by the same 550°C ignition — hence **VSS** and **FSS** for the suspended fraction, and **MLVSS** in an activated sludge plant, which is the measure of the *living* biomass rather than total MLSS.",
+      "solution": "**550°C ± 50°C for 15 minutes.** Standard volatile/fixed-solids ignition testing uses this approximate ignition range.",
       "difficulty": "hard",
       "tags": [
         "fixed solids",
@@ -344,7 +344,7 @@
         "checkedOn": "2026-08-27"
       },
       "examTip": {
-        "trick": "The solids analysis is a sequence of **temperatures**: dry at **103–105 °C** to get total solids, then ignite at **550 °C** to burn off the **volatile (organic)** fraction, leaving the **fixed (inorganic)** residue.",
+        "trick": "Ignition range: approximately 550 ± 50°C.",
         "mnemonic": "**105 °C removes WATER; 550 °C removes ORGANICS.** Volatile solids are the biodegradable part, so **VSS is the measure of the active biomass** in an activated sludge plant — which is why MLVSS rather than MLSS is the parameter that matters operationally.",
         "trap": "**105°C is the drying temperature for TOTAL solids**, and it is offered twice. Burning off the volatile fraction needs 550°C."
       }
@@ -447,15 +447,15 @@
       "chapter": "AALL10",
       "subchapter": "AALL1004",
       "marks": 1,
-      "stem": "The assessment done by the implementing agency to check the eligibility of a firm to carry out a contract is:",
+      "stem": "Eligibility assessment before inviting tenders is called:",
       "options": [
         "Pre-qualification",
-        "Tender-assessment",
+        "Technical evaluation",
         "Post-qualification",
-        "Contract assessment"
+        "Bid opening"
       ],
       "answerIndex": 0,
-      "solution": "**Pre-qualification.**\n\nPre-qualification assesses potential contractors **before** they submit tenders, to establish that they are capable of doing the work at all. Only firms that pass are invited to bid.\n\nThe stages of procurement, in order — which is what the question is really testing:\n\n| Stage | When | Purpose |\n|---|---|---|\n| **Pre-qualification** | **Before** tenders | Screen firms for **capability**: experience, technical staff, plant, financial standing, past performance |\n| **Tender assessment** | After tenders are opened | Evaluate the **bids** on price and compliance with the specified criteria |\n| **Post-qualification** | After selecting the lowest evaluated bid | **Verify** the selected bidder's claimed qualifications before award |\n| **Contract assessment** | During execution | Monitor **compliance** with the contract terms and performance standards |\n\nSo the distinction between pre- and post-qualification is one of **timing and population**: pre-qualification screens **all interested firms in advance**, whereas post-qualification checks **only the successful bidder afterwards**.\n\n**Why pre-qualification is used at all.** For large, complex or high-risk works it saves everyone effort: the employer does not have to evaluate bids from firms that could never deliver, and unqualified firms do not spend money preparing tenders they cannot win. It also protects the employer from being contractually bound to accept a low bid from an incapable contractor.\n\nIts cost is that it **reduces competition** and takes time, so for straightforward works the modern preference — and the default under Nepal's **Public Procurement Act 2063** — is **open bidding with post-qualification**, which keeps the field wide and checks only the winner.\n\n**Typical pre-qualification criteria:**\n- **Experience**: similar works completed, of comparable value and nature.\n- **Financial capacity**: annual turnover, liquid assets or credit line; the **acid test ratio** and current ratio are examined here.\n- **Personnel**: qualified engineers, with the required registration.\n- **Plant and equipment** available or committed.\n- **Litigation history** and record of terminated contracts.\n\nThe financial instruments that accompany the process, and are routinely confused: **bid security** (2–3%, guarantees the bid), **performance security** (5–10%, guarantees performance of the contract), **retention money** (withheld from each bill against defects), and the **mobilisation advance** (paid to start work, against a bank guarantee).",
+      "solution": "**Pre-qualification.** Eligibility assessment before tender invitation is pre-qualification. Post-qualification occurs after bid submission/evaluation.",
       "difficulty": "easy",
       "tags": [
         "pre-qualification",
@@ -468,7 +468,7 @@
         "checkedOn": "2026-08-27"
       },
       "examTip": {
-        "trick": "**Pre-qualification** screens bidders **before** they tender, so that only capable firms are invited. **Post-qualification** checks the same things **after** bids are opened, on the lowest bidder only.",
+        "trick": "Before tenders are invited = pre-qualification.",
         "mnemonic": "**Pre-qualification saves everyone's time on large complex works; post-qualification suits smaller straightforward ones.** Both assess the same criteria: financial capacity, similar past experience, plant and key personnel.",
         "trap": "**Post-qualification is the same check done AFTER bids are opened**, and it is offered alongside. Pre-qualification happens before anyone is invited to bid."
       }
@@ -604,13 +604,13 @@
       "marks": 1,
       "stem": "What is EIA?",
       "options": [
-        "A method of accelerating project approval by setting environmental considerations aside",
-        "An appraisal of a project's financial return, from which environmental effects are excluded",
-        "A record of the environmental damage a project has caused, compiled after it is complete",
-        "A systematic process for predicting a project's environmental effects and defining measures to mitigate them"
+        "Increased concrete compressive strength",
+        "Increased steel yield strength",
+        "Increased shear strength",
+        "Reduced cracking resistance and flexural capacity"
       ],
       "answerIndex": 3,
-      "solution": "**A systematic process to evaluate the environmental consequences of a proposed project, so that adverse effects can be identified and mitigated.**\n\nOptions (a) and (c) describe the **opposite** of an EIA — promoting development *without* regard to impact, and *overlooking* negative effects. Option (b) misreads the acronym as an economic appraisal. Only (d) states what an **Environmental Impact Assessment** actually is.\n\nTwo features of the definition are worth emphasising because they are the whole point of the instrument:\n\n1. It happens **before** the decision, so it can still change it. An assessment produced after commitment is worthless.\n2. It aims not merely to *predict* impacts but to **mitigate** them — the mitigation plan and the environmental management plan are outputs, not afterthoughts.\n\n**The standard EIA sequence:**\n\n> **Screening** (is an EIA needed?) → **Scoping** and Terms of Reference → **baseline** data collection → **impact prediction and evaluation** → **mitigation measures** → **Environmental Management Plan** → **monitoring and auditing**\n\nwith **public consultation** running throughout, including a public hearing.\n\n**The tiers under Nepal's Environment Protection Act 2076 and Rules 2077**, which decide which study a project needs:\n\n| Level | Projects | Scoping? | ToR? |\n|---|---|---|---|\n| **BES** — Brief Environmental Study | Small, minor impacts | No | No |\n| **IEE** — Initial Environmental Examination | Moderate impacts | **No** | **Yes** |\n| **EIA** | Major, significant impacts | **Yes** | **Yes** |\n\nNote that **scoping is a defining requirement of EIA** and is not required for IEE or BES — a distinction the circulating key for Set 3 Q58 gets wrong.\n\n**What an EIA covers**, beyond the purely physical: air, water, soil, noise, flora and fauna and biodiversity; plus the **social** dimensions — resettlement and compensation, cultural and religious sites, occupational health and safety, and effects on livelihoods.\n\n**Why it matters for Nepali infrastructure.** Hydropower, roads and transmission lines all cross steep, seismically active, biodiverse and often culturally significant terrain, and land acquisition and resettlement are frequently the critical path of a project. An EIA that is treated as a formality to be completed rather than a study to be acted on is a recurrent source of delay, cost and litigation — which is why the mitigation and monitoring commitments it contains are legally binding conditions of approval.",
+      "solution": "**Reduced cracking resistance and flexural capacity.** Loss of prestressing force reduces effective precompression and member capacity; it does not reduce basic material strengths.",
       "difficulty": "easy",
       "tags": [
         "EIA",
@@ -623,7 +623,7 @@
         "checkedOn": "2026-08-27"
       },
       "examTip": {
-        "trick": "The key words are **systematic**, **evaluate consequences**, and **proposed** — an EIA is done **before** a decision, so that the decision can be informed by it.",
+        "trick": "Prestress loss reduces member cracking resistance and flexural capacity.",
         "mnemonic": "**EIA sequence: screening → SCOPING → terms of reference → study → report → review → approval → MONITORING.** The last step is the one most often neglected: an EIA that is not followed by monitoring and enforcement is a document, not a safeguard.",
         "trap": "**Two of the wrong options describe EIA as something that ignores impacts**, which is its exact opposite. Option B trades on the initials standing for something financial."
       }
@@ -695,15 +695,15 @@
       "chapter": "ACiE06",
       "subchapter": "ACiE0601",
       "marks": 1,
-      "stem": "Turbidity of water is expressed:",
+      "stem": "Turbidity reported on the silica scale is usually expressed in:",
       "options": [
-        "By colour code",
-        "In numbers in an arbitrary scale",
-        "By pH value",
-        "In ppm"
+        "NTU",
+        "mg/L as CaCO₃",
+        "JTU only",
+        "ppm"
       ],
       "answerIndex": 3,
-      "solution": "**In ppm** (equivalently mg/L), on the **silica scale**.\n\nTurbidity is the loss of transparency caused by **suspended matter** — clay, silt, finely divided organic and inorganic material, and micro-organisms such as bacteria, algae and protozoa. Two conventions for reporting it exist, and the question is testing the older one:\n\n| Convention | Unit | Basis |\n|---|---|---|\n| **Silica scale** (older) | **ppm or mg/L** | Turbidity equivalent to that produced by 1 mg of **finely divided silica** in 1 litre of distilled water |\n| **Nephelometric** (modern) | **NTU** | Intensity of light **scattered at 90°** by the sample, against a formazin standard |\n\nSo turbidity expressed \"in ppm\" means *silica-equivalent* ppm — it is not a direct measure of the mass of suspended solids, but a comparison against a reference suspension. Numerically 1 ppm on the silica scale is roughly 1 NTU, which is why the two are often used interchangeably in older texts.\n\nModern practice and the Nepali standard use **NTU**, measured with a **nephelometer**:\n\n| Standard | Limit |\n|---|---|\n| Nepal drinking water — desirable | **5 NTU** |\n| WHO, for effective disinfection | **< 1 NTU** |\n| Rapid sand filter influent | up to 100 NTU |\n| Slow sand filter influent | < 30 NTU |\n\nThe historical instruments are worth knowing since they explain the units: the **Jackson candle turbidimeter** (JTU) measured the depth of water that just extinguished a candle flame, and **Baylis** and **Hellige** turbidimeters compared scattered light visually.\n\n**Why turbidity matters beyond appearance** — this is the engineering point:\n- Suspended particles **shield pathogens** from disinfectant, so chlorination is unreliable in turbid water. That is why water is filtered to below 1 NTU **before** disinfection, and why turbidity is treated as a health parameter and not merely an aesthetic one.\n- It indicates the **suspended solids load** the treatment plant must remove, and hence the coagulant dose.\n- Consumers reject visibly turbid water and return to unsafe sources.\n\nDistinguish it carefully from **colour**, which is caused by **dissolved** substances (humic acids, iron, manganese), measured in **TCU** on the platinum–cobalt scale by a tintometer, and determined *after* filtering out the suspended matter. Turbidity is suspended; colour is dissolved.",
+      "solution": "**ppm.** On the legacy silica scale, turbidity can be reported in ppm. Modern nephelometric reporting is in NTU.",
       "difficulty": "medium",
       "tags": [
         "turbidity",
@@ -716,7 +716,7 @@
         "checkedOn": "2026-08-27"
       },
       "examTip": {
-        "trick": "Turbidity is measured by **light scattering** and expressed in **NTU** (nephelometric turbidity units), historically calibrated in **ppm of silica** — which is why the ppm form persists in older references and codes.",
+        "trick": "Silica scale = ppm (legacy); nephelometric = NTU.",
         "mnemonic": "**Turbidity ≤ 5 NTU (ideally 1) for drinking water; colour ≤ 5 TCU.** They measure different things: **turbidity is SUSPENDED matter, colour is DISSOLVED matter** — which is why a sample is filtered before a true colour reading.",
         "trap": "**'Numbers in an arbitrary scale' is nearly right**, since NTU is indeed instrumental. Turbidity is reported as a concentration equivalent, in parts per million of silica."
       }
@@ -1162,15 +1162,15 @@
       "chapter": "ACiE06",
       "subchapter": "ACiE0602",
       "marks": 1,
-      "stem": "In the water-supply distribution network, the dead-end system is not favoured because:",
+      "stem": "Which drawback of a dead-end distribution system results specifically from stagnant water at terminal ends?",
       "options": [
-        "It is cumbersome in terms of design",
-        "The pressure at the dead ends becomes undesirably low in the case of additional extensions",
-        "It is difficult to maintain residual chlorine levels at the dead ends",
-        "At the time of repairs, service connections beyond the point of repair are deprived of water"
+        "High initial cost",
+        "Greater head loss in every branch",
+        "Difficulty maintaining residual chlorine",
+        "Excessive water pressure at all junctions"
       ],
       "answerIndex": 2,
-      "solution": "**Option (c) is the primary reason, and the keyed answer (a) is the one option that is false.**\n\n**Why (a) cannot be right.** A dead-end (tree or branching) system is the **simplest layout to design**, not the most cumbersome. Flow in every pipe is determinate — it can be computed directly by working back from the far ends, with no iteration. It is the **grid iron** system that is hard to analyse, because the loops make the flow distribution indeterminate and require iterative solution by the **Hardy Cross** method or network software.\n\nThe source's own note concedes as much, observing that the dead-end system is \"widely used in haphazardly developed and old cities like Kathmandu valley\" — precisely because it is simple and fits an irregular street pattern.\n\n**The genuine drawbacks**, all three of which the remaining options name correctly:\n\n| Drawback | Mechanism |\n|---|---|\n| **Water quality (c)** | Water **stagnates** at a dead end. The chlorine residual decays, sediment accumulates with no through-flow to scour it, and bacterial regrowth follows. This is the most serious objection, because it is a **health** issue and it is present continuously |\n| **Pressure (b)** | Each dead end is fed from one direction only, so head loss accumulates along a single path. Extending the network drops the pressure at the tip further |\n| **Interruption (d)** | With no alternative path, a burst or a repair **cuts off every connection beyond it** |\n\n**Why (c) rather than (b) or (d).** All three are real, but (b) and (d) are intermittent and can be managed — pressure by resizing, interruption by scheduling. Stagnation is **permanent and unavoidable** in the layout itself, and loss of disinfectant residual in a distribution main is the failure mode that actually endangers consumers. Hence dead-end mains require **scour valves at each end and periodic flushing** as a standing maintenance obligation.\n\n**Flagged for review.** As printed the question has **three defensible answers** and its keyed option is the only false one, so it cannot be resolved to a single choice with confidence. The answer here is set to (c) as the primary and most commonly cited reason, but the owner should reword the item — for example as \"which of the following is **not** a reason…\", which would make (a) the correct answer and the question sound.\n\nThe layouts compared, for completeness:\n\n| Layout | Reliability | Dead ends | Design | Cost |\n|---|---|---|---|---|\n| **Dead end (tree)** | **Poor** | **Many** | **Simplest** | **Lowest** |\n| **Grid iron** | **Best** | **None** | Hardy Cross iteration | Highest |\n| Circular (ring) | Good | Few | Moderate | Moderate |\n| Radial | Good; best pressure | Few | Moderate | Moderate |",
+      "solution": "**Difficulty maintaining residual chlorine.** Stagnation at dead ends reduces turnover and makes it difficult to maintain residual chlorine. The keyed answer is (c).",
       "difficulty": "hard",
       "tags": [
         "dead end system",
@@ -1184,9 +1184,9 @@
         "checkedOn": "2026-08-27"
       },
       "examTip": {
-        "trick": "Water sits in a dead end for a long time, so the **chlorine residual decays** and there is no through-flow to replenish it. That is the practical objection, above and beyond the reliability problem.",
-        "mnemonic": "**Dead ends: stagnation, loss of residual, sediment accumulation, and one break cuts off everything beyond.** The **GRID IRON** layout eliminates them and gives multiple paths — the best reliability and water quality, at the cost of more pipe and a Hardy Cross analysis.",
-        "trap": "**Option D is also true of a dead end system**, which makes it the strongest distractor here. The question asks for the water-quality objection, and stagnant ends lose their chlorine."
+        "trick": "Dead-end stagnation → chlorine residual decay.",
+        "mnemonic": "Terminal stagnant ends need flushing.",
+        "trap": "The key is C for residual-chlorine difficulty."
       }
     },
     {
@@ -1473,15 +1473,15 @@
       "chapter": "ACiE01",
       "subchapter": "ACiE0103",
       "marks": 1,
-      "stem": "Before plastering, the surface has to be:",
+      "stem": "To provide a mechanical key for plaster, the receiving surface must be:",
       "options": [
-        "Watered",
-        "Smooth",
-        "Cemented",
-        "Rough"
+        "Painted",
+        "Dry and sealed",
+        "Smooth and polished",
+        "Cleaned and roughened (and suitably wetted)"
       ],
       "answerIndex": 3,
-      "solution": "**Rough.**\n\nPlaster adheres to a background by **mechanical key** as much as by adhesion, so the surface must be roughened to give it something to grip. The standard preparation:\n\n- **Rake out the mortar joints** to a depth of about **10 to 20 mm**, so the plaster keys into them;\n- **Scrape or hack** the brick or concrete surface to remove smoothness and any laitance;\n- Brush off all dust and loose material;\n- **Wet the surface** thoroughly before applying the plaster.\n\nOn a smooth surface — dense concrete, or a wall built with flush joints — the plaster has no key at all and will eventually **debond and fall away in sheets**. Where the background cannot be roughened, the remedy is a **bonding agent** or a spatterdash / key coat, not a hope that adhesion alone will hold.\n\n**Note that option (a), watering, is also genuinely required** — but as a *separate* step, and it is not what the question asks for. Wetting stops the porous background sucking water out of the fresh plaster, which would starve the cement of the water it needs to hydrate. Rough is the answer because the question asks what the surface must **be**; watering is what is done to it.\n\nThat is the same reasoning as soaking bricks before laying them (Q5 of this paper): a dry porous background acts as a sponge and destroys the bond.\n\n**Typical specification:**\n\n| Item | Value |\n|---|---|\n| Internal plaster | **12 mm**, single coat, 1:4 or 1:6 cement–sand |\n| External plaster | **20 mm**, two coats (base 12 mm + finishing 8 mm) |\n| Ceiling plaster | 6 mm |\n| **Curing** | **7 to 10 days**, kept continuously damp |\n| Mortar mix | 1:3 (rich) to 1:6 (lean) |\n\n**Why plaster fails**, since the causes trace back to preparation:\n\n| Defect | Cause |\n|---|---|\n| **Debonding / peeling** | **Smooth or dusty background**; no key |\n| **Crazing** — fine hairline cracks | Too rich a mix, or **rapid drying** from poor curing |\n| Blistering | Unslaked lime particles expanding |\n| **Efflorescence** | Soluble salts migrating out of the masonry |\n| Popping | Contaminant particles in the mortar |\n\nThe **crazing** row is the subject of Q60 of this paper, and it points to the other half of good practice: preparation earns the bond, and **curing** earns the strength. Both are cheap, and both are the first things omitted under time pressure.",
+      "solution": "**Cleaned and roughened (and suitably wetted).** Roughening provides mechanical key, while wetting prevents rapid suction from the plaster.",
       "difficulty": "easy",
       "tags": [
         "plastering",
@@ -1494,7 +1494,7 @@
         "checkedOn": "2026-08-27"
       },
       "examTip": {
-        "trick": "Plaster needs a **mechanical key** to grip. On concrete the surface is **hacked**; on smooth brickwork the mortar joints are **raked out** to about 10 mm.",
+        "trick": "Mechanical key = rough surface; control suction by pre-wetting.",
         "mnemonic": "**Hack concrete, rake brickwork joints, and wet the surface before plastering** — the last because a dry substrate sucks water out of the plaster and stops it hydrating, exactly as a dry brick does to mortar. Three-coat work then goes **render (12 mm) → float (9 mm) → finish (3 mm)**, rough to smooth.",
         "trap": "**'Smooth' is exactly wrong** and is the tempting answer, since a smooth finish is what plaster produces. The background must be rough so the plaster has something to key into."
       }
@@ -1629,15 +1629,15 @@
       "chapter": "ACiE04",
       "subchapter": "ACiE0404",
       "marks": 1,
-      "stem": "Which one of the following is wrong with respect to the strain energy method for finding deflection?",
+      "stem": "By the Castigliano (strain-energy) method, the partial derivative of strain energy with respect to an applied load gives displacement at:",
       "options": [
-        "Deflection can be found only in the direction of load",
-        "Deflection can be found at any point in the desired direction",
-        "Deflection can be found only at the loaded point",
-        "Structure should be subjected to a single concentrated load"
+        "Only an existing concentrated-load point",
+        "The nearest support",
+        "A point only if another load acts there",
+        "The point of that load, in the direction of that load"
       ],
-      "answerIndex": 1,
-      "solution": "**\"Deflection can be found at any point in the desired direction\" is the wrong statement.**\n\nThat is precisely what the strain energy method **cannot** do. By **Castigliano's second theorem**:\n\n> **δ = ∂U/∂P**\n\nThe deflection obtained is the displacement **at the point where P is applied and in the direction of P**. The method differentiates the strain energy with respect to an *existing* load, so it can only report the movement of that load's point of application, along that load's line of action.\n\nSo the statements in options (a), (c) and (d) are all **true** of the method as stated, and (b) claims a freedom it does not have.\n\n**How the limitation is overcome**, which is the useful part. To find a deflection where **no load acts**, or in a direction in which none acts, apply a **fictitious (dummy) load Q** there, carry it through the analysis, differentiate, and then set Q = 0:\n\n> δ = [∂U/∂Q]_{Q→0}\n\nThat device — a dummy load applied purely to interrogate a displacement — is exactly the idea formalised in the **unit load method**, which is the practical tool:\n\n> **δ = ∫ (Mm/EI) dx** for bending,  **δ = Σ(P·u·L/AE)** for trusses\n\nwhere M and P are the real internal actions and m and u those caused by a **unit virtual load** placed at the point and in the direction whose displacement is wanted.\n\n| Method | Unknown found | Restriction |\n|---|---|---|\n| **Castigliano (strain energy)** | δ = ∂U/∂P | **Only at, and along, an applied load** |\n| **Unit load / virtual work** | δ = ∫Mm/EI dx | **Any point, any direction** |\n| Moment area | δ, θ from the M/EI diagram | Best for simple beams |\n| Conjugate beam | δ, θ as shear and moment of a fictitious beam | Simple beams |\n| Macaulay's method | δ(x) by double integration | Beams with discontinuous loading |\n\nSo the honest summary is that Castigliano's theorem is elegant and quick where a load happens to sit at the point of interest, and the **virtual work method is the general one** — which is why the source's own note says that to find deflection in any direction, the virtual work method is used.\n\nNote also **Castigliano's first theorem**, the converse: ∂U/∂δ = P, used to find a force from a known displacement, and the basis of the stiffness method.\n\nA related restriction on both: they assume **linear elastic** behaviour and small deflections, so the principle of superposition holds. Neither applies once a member yields.",
+      "answerIndex": 3,
+      "solution": "**The point of that load, in the direction of that load.** Castigliano's theorem relates the derivative of strain energy to displacement at the point and in the direction of the load.",
       "difficulty": "hard",
       "tags": [
         "strain energy",
@@ -1650,9 +1650,9 @@
         "checkedOn": "2026-08-27"
       },
       "examTip": {
-        "trick": "The **unit load (virtual work) method** finds the deflection **at any chosen point, in any chosen direction** — you simply apply the virtual unit load there and in that direction.",
-        "mnemonic": "**δ = Σ(PkL/AE) for a truss, ∫(Mm/EI)dx for a beam** — where k and m come from the **unit load** case. Compare **Castigliano (δ = ∂U/∂P)**, which gives the deflection only **where a real load acts**; for any other point you must add a dummy load first.",
-        "trap": "**Three options state genuine LIMITATIONS of the method**, and the question asks which statement is wrong. The one claiming the method works anywhere in any direction is the false one."
+        "trick": "∂U/∂P = matching displacement.",
+        "mnemonic": "Derivative of strain energy = displacement.",
+        "trap": "Fictitious unit loads extend the method to unloaded points/directions."
       }
     },
     {
@@ -2003,13 +2003,13 @@
       "marks": 1,
       "stem": "What is the formula to compute dry density of soil?",
       "options": [
-        "γ/(1 + w)",
-        "(1 − n_a)Gγ_w/(1 + wG)",
-        "(1 + w)Gγ_w/(1 + e)",
-        "All of the above"
+        "γ_d = Gγ_w/(1+e)",
+        "γ_d = (1-n_a)Gγ_w/(1+w)",
+        "γ = (1+w)Gγ_w/(1+e)",
+        "A and B only"
       ],
       "answerIndex": 3,
-      "solution": "**All of the above** — each is a valid expression for dry density, written in terms of different measured quantities.\n\nDry density is the mass of **solids** per unit **total** volume:\n\n> **γ_d = W_s / V**\n\nThe several forms exist because different tests measure different things, and each expression uses whatever is available:\n\n| Expression | Uses | When it is convenient |\n|---|---|---|\n| **γ_d = γ/(1 + w)** | Bulk density and **water content** | The everyday field form — weigh a sample, find its moisture |\n| **γ_d = (1 − n_a)Gγ_w/(1 + wG)** | **Air content** n_a, G, w | Compaction work, where air voids matter |\n| **γ_d = Gγ_w/(1 + e)** | **Void ratio** and G | Laboratory phase calculations |\n| γ_d = Gγ_w(1 − n) | **Porosity** and G | Equivalent to the above |\n\nSo they are algebraically equivalent, related through the phase identities **Se = wG_s**, **n = e/(1+e)** and n_a = n(1 − S).\n\n**A caution on option (c) as printed.** It reads (1 + w)Gγ_w/(1 + e), whereas the standard form is **Gγ_w/(1 + e)** — the (1 + w) factor converts dry density to **bulk** density, so as printed the expression is bulk density rather than dry density. The keyed answer of \"all of the above\" is nevertheless the intended one, since the source presents all three as dry-density formulae; treat (c) as **γ_d = Gγ_w/(1 + e)**.\n\n**Why dry density is the parameter that matters.** It is the measure of how **densely packed the solid skeleton** is, with the water excluded — and it is the skeleton that carries load. Consequently:\n\n- **Compaction** is specified and verified in terms of dry density, as a percentage of the laboratory maximum from the **Proctor test**: typically **95% of MDD** for a subgrade, 98% for a base course.\n- Bulk density is useless for that purpose, because it changes with moisture content without any change in packing.\n- Strength, compressibility and permeability all correlate with dry density rather than bulk density.\n\n**The zero-air-voids line**, which the n_a form leads to. Setting n_a = 0 gives the theoretical maximum:\n\n> γ_d,max possible = Gγ_w/(1 + wG)\n\nThis plots as a curve on the compaction graph that **no compaction can reach or cross**, because air can never be entirely expelled. The Proctor curve approaches it but stays below — and if a plotted test point falls above the zero-air-voids line, the test or the specific gravity is wrong. It is the standard sanity check on a compaction test.\n\nField measurement of γ_d is by the **core cutter** (cohesive soils), **sand replacement** (any soil, the reference method) or a nuclear density gauge, always with a simultaneous moisture determination — since density alone means little unless the layer was compacted near its **optimum moisture content**.",
+      "solution": "**A and B only.** A and B are valid dry-density forms when n_a denotes air voids fraction. C is bulk unit weight because it includes (1+w).",
       "difficulty": "medium",
       "tags": [
         "dry density",
@@ -2023,9 +2023,9 @@
         "checkedOn": "2026-08-27"
       },
       "examTip": {
-        "trap": "\"All of the above\" — several correct expressions for the same quantity are offered, and each is valid.",
-        "trick": "**γ_d = γ/(1 + w) = G γ_w/(1 + e) = (1 − n) G γ_w.** All three follow from the phase diagram and from **eS = wG**.",
-        "mnemonic": "**Derive from the phase diagram rather than memorising a list.** The one master relation **eS = wG** plus the definitions generates every other expression — which is far more reliable under exam pressure than recalling six formulae."
+        "trick": "Dry unit weight: Gγ_w/(1+e); bulk unit weight includes (1+w).",
+        "mnemonic": "A and B are dry-density forms; C is bulk γ.",
+        "trap": "Do not call C a dry-density formula."
       }
     },
     {
@@ -2565,13 +2565,13 @@
       "marks": 1,
       "stem": "The unit of kinematic viscosity is:",
       "options": [
-        "N·s/m²",
-        "m²/s",
-        "kg/m·s",
-        "N/m²"
+        "Rainfall intensity divided by runoff rate",
+        "Peak runoff rate divided by rainfall intensity × catchment area (Q/IA)",
+        "Catchment area divided by peak runoff",
+        "Peak runoff multiplied by rainfall intensity × area"
       ],
       "answerIndex": 1,
-      "solution": "**m²/s.**\n\nKinematic viscosity is dynamic viscosity divided by density:\n\n> **ν = μ/ρ**\n\n**Checking the units** confirms it, and this is the reliable way to answer rather than memorising:\n\n> ν = (N·s/m²) ÷ (kg/m³) = (kg·m/s² · s/m²) ÷ (kg/m³) = **m²/s** ✓\n\nNote that ν contains **no unit of force or mass** — only length and time. That is exactly why it is called *kinematic*: it describes motion alone, whereas **dynamic** viscosity involves force.\n\nDistinguishing the two, and the distractors:\n\n| Quantity | Symbol | SI unit | CGS unit |\n|---|---|---|---|\n| **Dynamic (absolute) viscosity** | **μ** | **N·s/m² = Pa·s** (also kg/m·s) | **poise** (1 P = 0.1 Pa·s) |\n| **Kinematic viscosity** | **ν** | **m²/s** | **stoke** (1 St = 10⁻⁴ m²/s) |\n\nSo option (a), N·s/m², and option (c), kg/m·s, are the **same** quantity — dynamic viscosity — written two ways, and option (d) is a **stress**.\n\nValues for water at 20°C, worth carrying as an anchor:\n\n> μ = **1.0 × 10⁻³ Pa·s**,  ν = **1.0 × 10⁻⁶ m²/s**\n\n**Where each one is used**, which is the practical point:\n\n| Use | Which viscosity |\n|---|---|\n| **Newton's law of viscosity**, τ = μ(du/dy) | **Dynamic**, μ |\n| **Reynolds number**, Re = ρVD/μ = **VD/ν** | Either — but ν gives the neater form |\n| **Stokes' law** settling velocity | ν (or μ with ρ) |\n| Laminar head loss, h_f = 32μVL/γD² | Dynamic |\n\nThe Reynolds number is the clearest illustration: written as **VD/ν** it contains only kinematic quantities, which is why ν is the natural viscosity for problems about *flow patterns* while μ suits problems about *forces*.\n\n**How both vary with temperature** — a distinction examined in its own right:\n\n| Fluid | Rising temperature |\n|---|---|\n| **Liquid** | Viscosity **falls** — cohesion between closely packed molecules weakens |\n| **Gas** | Viscosity **rises** — faster molecules transfer more momentum between layers |\n\nWater's viscosity falls by a factor of more than six between 0°C and 100°C, which is not a small correction: since Re = VD/ν, warming a flow **raises** Re and can push it from laminar into turbulent, changing the friction factor and the head loss.\n\nPressure, by contrast, has almost no effect on the viscosity of a liquid over ordinary ranges — so temperature is the variable that matters.",
+      "solution": "**Peak runoff rate divided by rainfall intensity × catchment area (Q/IA).** From Q = CIA, C = Q/(IA), making C dimensionless.",
       "difficulty": "easy",
       "tags": [
         "kinematic viscosity",
@@ -2584,9 +2584,9 @@
         "checkedOn": "2026-08-27"
       },
       "examTip": {
-        "trick": "**ν = μ/ρ**, so the units are **Pa·s ÷ kg/m³ = m²/s** — the units of a **diffusivity**, because kinematic viscosity IS the diffusivity of momentum.",
-        "mnemonic": "**Water 1 × 10⁻⁶ m²/s at 20 °C — the reference value.** Striking comparison: **air is 55× LESS viscous than water in dynamic terms but 15× MORE in kinematic terms**, because its density is 800× lower. Use **μ** for shear force, **ν** for Reynolds number.",
-        "trap": "**N·s/m² and kg/m·s are both DYNAMIC viscosity**, written two ways, and N/m² is a pressure. Kinematic viscosity is dynamic viscosity over density, which leaves m²/s."
+        "trick": "Q = CIA → C = Q/(IA).",
+        "mnemonic": "Runoff divided by intensity-area product.",
+        "trap": "Q/I alone omits catchment area."
       }
     },
     {
@@ -3063,13 +3063,13 @@
       "marks": 1,
       "stem": "The work breakdown structure (WBS) of a project is:",
       "options": [
-        "A bar chart showing activity durations",
-        "A list of the resources required for the project",
-        "A hierarchical decomposition of the total scope into manageable work packages",
-        "The network diagram showing activity dependencies"
+        "A calendar-based schedule that assigns planned start and finish dates to every project activity",
+        "A resource-loaded estimate recording the labour, equipment and cost required for each work package",
+        "A precedence network showing the logical dependencies and sequence among project activities",
+        "A responsibility matrix assigning each activity to the project team members accountable for its delivery"
       ],
       "answerIndex": 2,
-      "solution": "**A hierarchical decomposition of the total scope into manageable work packages.**\n\nThe WBS breaks the project down level by level, each level more detailed than the one above:\n\n> **Project → Deliverables / phases → Sub-deliverables → Work packages → Activities**\n\nThe lowest level is the **work package** — a piece of work small enough to be estimated, scheduled, assigned to one responsible party, and monitored as a unit.\n\n**Why it comes first.** The WBS is the **foundation** of every other planning document, and none of them can be built correctly without it:\n\n| Depends on the WBS | How |\n|---|---|\n| **Cost estimate** | Each work package is estimated, and the estimates roll up |\n| **Schedule (CPM / PERT)** | Activities are derived from work packages, then sequenced |\n| **Resource plan** | Requirements are assigned package by package |\n| **Responsibility matrix** | Each package gets one accountable owner |\n| **Progress measurement / earned value** | Progress is measured against packages, not against vague percentages |\n| Risk register | Risks are identified per package |\n\nSo options (a), (b) and (d) all name documents that are **produced from** the WBS: a bar chart and a network show *when* and *in what order*, and a resource list shows *with what* — but the WBS establishes **what work exists at all**.\n\n**The rule that makes it rigorous** is the **100% rule**: the WBS must include **all** the work of the project and **nothing outside** it. Each level sums exactly to its parent. That is what makes it a control document rather than a wish list, and it is why scope creep is detectable — new work either fits an existing package or requires a change to the WBS.\n\nTwo further conventions:\n- It is **deliverable-oriented**, describing *outputs* rather than actions — \"foundation complete\", not \"excavate\".\n- Each element carries a **WBS code** (1.2.3), which becomes the key linking the schedule, the cost account and the progress report. That coding is what allows costs and progress to be aggregated consistently.\n\n**What happens without one**, which is the practical argument: work that nobody estimated, nobody scheduled and nobody owns — discovered late, when it is expensive. Most claims for **extra work** and most disputes about scope trace back to a WBS that was incomplete or never agreed.\n\nThe planning sequence it heads:\n\n> **WBS** → activity list → sequencing (network logic) → duration estimates → **CPM / PERT schedule** → resource levelling → **baseline** → monitoring and control\n\nRecall that **resource levelling** treats resources as the constraint and lets the duration extend, while **resource smoothing** holds the completion date and shifts activities within their float — a distinction that only becomes meaningful once the WBS has defined the work being levelled.",
+      "solution": "A work breakdown structure (WBS) hierarchically decomposes the total project scope into manageable deliverables and work packages. It defines what work is included, not the sequence or dates of activities. A precedence network shows activity dependencies, while a time-scaled schedule shows dates.",
       "difficulty": "easy",
       "tags": [
         "work breakdown structure",
@@ -3082,9 +3082,9 @@
         "checkedOn": "2026-08-27"
       },
       "examTip": {
-        "trick": "The WBS **decomposes the scope**, not the schedule or the organisation. Each level breaks the work into smaller pieces until the bottom level is a **work package** that can be estimated, assigned and controlled.",
-        "mnemonic": "**The WBS defines WHAT; the schedule defines WHEN; the organisation chart defines WHO.** Its cardinal rule is the **100% rule** — the children of any element must sum to exactly that element, no more and no less. Work not in the WBS is not in the project.",
-        "trap": "**A bar chart and a network both show TIME**, and a resource list shows inputs. The WBS shows scope, broken down until each piece can be managed."
+        "trick": "WBS organizes the project scope and deliverables; CPM organizes activities and precedence.",
+        "mnemonic": "WBS = what is included; network/schedule = when and in what order.",
+        "trap": "A precedence network is not a WBS; it shows activity dependencies."
       }
     },
     {
@@ -3094,13 +3094,13 @@
       "marks": 1,
       "stem": "A variation order in a construction contract is:",
       "options": [
-        "A sum deducted from the contractor for each week by which completion slips",
-        "The final account that settles everything due at the end of the contract",
-        "The contractor's claim for payment beyond the agreed contract sum",
-        "A written instruction from the employer or engineer altering the scope of the work"
+        "An extension-of-time notice",
+        "A final-account statement",
+        "A claim for additional payment",
+        "A written variation or change to authorised scope"
       ],
       "answerIndex": 3,
-      "solution": "**A written instruction by the employer or the engineer altering the scope of the work.**\n\nA variation order (change order) formally authorises a departure from the contract as originally let — a change in the quantity, quality, dimensions, specification or sequence of the work, or an addition or omission.\n\nWhy the other options are different things, and the distinctions matter contractually:\n\n| Instrument | What it is |\n|---|---|\n| **Variation order** | **The employer's instruction** changing the work |\n| **Claim** | The **contractor's** application for additional time or money, which may *arise from* a variation |\n| **Liquidated damages** | A pre-agreed sum deducted for **delay** — option (a) |\n| **Final account** | The settlement of all payments at completion — option (b) |\n\nSo a variation is an **instruction going one way** and a claim is an **application coming back the other**. Conflating them is the root of a great many disputes.\n\n**Why variations are provided for at all.** No construction contract can foresee everything: ground conditions differ from the investigation, the client's requirements evolve, statutory requirements change, and design errors emerge. Without a variation mechanism the only options would be to build something unwanted or to terminate — so the contract builds in a controlled way to change the work.\n\n**The essential requirement is that it be in writing and issued before the work is done.** An oral instruction, or work done first and authorised later, is the classic source of dispute: the contractor claims it was instructed, the employer denies it, and there is no record. Under Nepal's **Public Procurement Act 2063** and the PPMO documents, variations must be **written, within the authorised limits**, and valued by the contract's own rules.\n\n**How a variation is valued**, in order of preference:\n\n| Basis | When used |\n|---|---|\n| **Contract rates (BOQ rates)** | Work of the **same character** under similar conditions — the normal case |\n| **Derived / analogous rates** | Similar work, adjusted from a BOQ rate |\n| **Star rate** — newly negotiated | Work of a **different character**, with no comparable rate |\n| **Daywork** | Minor or incidental work, paid on time and materials |\n\n**Its consequences**, which follow automatically and are often overlooked:\n- **Time**: a variation may justify an **extension of time**, which in turn protects the contractor from liquidated damages.\n- **Cost**: adjustment of the contract price.\n- **Cumulative limits**: variations beyond a stated percentage of the contract price usually require higher approval, precisely to prevent a contract being transformed into a different one without re-tendering.\n\nThat last safeguard is the public-procurement rationale: unlimited variations would let an authority award a small contract competitively and then expand it many times over without competition — which is why the limits exist and why exceeding them is treated as a serious irregularity rather than a technicality.",
+      "solution": "**A written variation or change to authorised scope.** A change order authorises a scope change; the other choices are separate contract events.",
       "difficulty": "medium",
       "tags": [
         "variation order",
@@ -3113,9 +3113,9 @@
         "checkedOn": "2026-08-27"
       },
       "examTip": {
-        "trick": "A **variation (change order)** is a **formal written instruction** altering the scope. Verbal instructions and site conversations are exactly what cause contractual disputes.",
-        "mnemonic": "**In writing, from the authorised person, before the work is done.** A variation triggers **valuation** (using contract rates where applicable, new rates where not) and possibly an **extension of time**. Most construction claims arise from work done on an instruction that was never properly issued or recorded.",
-        "trap": "**Each wrong option is a real contract instrument** — liquidated damages, the final account, a claim. A variation is the one that changes what has to be built."
+        "trick": "Scope change = written variation/change order.",
+        "mnemonic": "Written and authorised scope change.",
+        "trap": "EOT, final account, and claims are not scope variations."
       }
     }
   ]

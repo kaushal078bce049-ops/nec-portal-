@@ -138,7 +138,7 @@
   {
     "id": "QR-ACiE01-018",
     "chapter": "ACiE01",
-    "fact": "The minimum density of medium-density fiberboard is 600 to 800 kg/m³. [Prefer 960 kg/m³ in exam]",
+    "fact": "Medium-density fibreboard typically has a density of about 600–800 kg/m³; higher-density boards are classified separately.",
     "verification": {
       "status": "verified"
     }
@@ -386,7 +386,7 @@
   {
     "id": "QR-ACiE01-049",
     "chapter": "ACiE01",
-    "fact": "A projecting piece usually provided to support a truss is frieze.",
+    "fact": "A projecting masonry or concrete support for a truss is a corbel.",
     "verification": {
       "status": "verified"
     }
@@ -1018,7 +1018,7 @@
   {
     "id": "QR-ACiE01-128",
     "chapter": "ACiE01",
-    "fact": "The primary purpose of curing is to reduce the heat loss of concrete that is freshly placed to the atmosphere and reduce the temperature gradient across the cross-section of the concrete.",
+    "fact": "Curing maintains adequate moisture and temperature so hydration can continue and concrete can develop strength and durability.",
     "verification": {
       "status": "verified"
     }
@@ -1114,7 +1114,7 @@
   {
     "id": "QR-ACiE01-140",
     "chapter": "ACiE01",
-    "fact": "The moment of inertia of a solid hemisphere about its base is πR⁴/8.",
+    "fact": "The area moment of inertia of a semicircular area about its diametric base is `πR⁴/8`.",
     "verification": {
       "status": "verified"
     }

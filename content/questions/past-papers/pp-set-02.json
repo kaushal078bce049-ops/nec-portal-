@@ -342,15 +342,15 @@
       "chapter": "ACiE08",
       "subchapter": "ACiE0802",
       "marks": 1,
-      "stem": "The flow duration curve at a given head of a hydroelectric plant is used to determine:",
+      "stem": "The flow duration curve at a given head of a hydroelectric plant is used to determine the firm power by deriving a power-duration curve. Which result is this?",
       "options": [
-        "Total power available at the site",
-        "Total units of energy available",
+        "Total firm power available at the site",
+        "Total units of annual energy available",
         "Load factor at the plant",
         "Diversity factor for the plant"
       ],
       "answerIndex": 0,
-      "solution": "**Total power available at the site.**\n\nA **flow duration curve** plots discharge against the percentage of time that discharge is equalled or exceeded, built by ranking the historical flow record. It is a statement about the **water resource**, not about the electrical demand.\n\nSince power at a fixed head is P = ηγQH, each discharge on the curve converts directly into a power ordinate. So at a given head the flow duration curve becomes a **power duration curve**, and from it the engineer reads off the power available for any chosen reliability — for example the flow available 90% of the time (Q₉₀), which fixes the **firm or dependable power** of the scheme.\n\nWhy the other options are wrong:\n- **Total units of energy** requires the **area under** the curve, not the curve read directly. Energy is power integrated over time, so this is a derived quantity — the distinction the question is testing.\n- **Load factor** and **diversity factor** are properties of the **electrical demand**, obtained from the load curve and the consumers' usage pattern. A flow duration curve carries no information about them at all.\n\nThe closely related curves, frequently confused:\n\n| Curve | Plots | Used for |\n|---|---|---|\n| **Flow duration** | Discharge vs % time exceeded | **Available power; firm power** |\n| Mass (Rippl) curve | Cumulative inflow vs time | **Reservoir storage capacity** |\n| Load curve | Demand vs time of day | Peak demand, load factor |\n| Load duration curve | Demand vs % time exceeded | Plant capacity mix |\n\nA **steep** flow duration curve indicates a flashy, variable river with little dependable flow; a **flat** one indicates well-sustained flow, often from snowmelt or good baseflow, and gives a much higher firm power for the same mean discharge.",
+      "solution": "**Total firm power available at the site.**\n\nAt fixed head, P=ηγQH converts discharge-duration values into power-duration values. Selecting a specified reliability level gives the firm or dependable power. Integrating power over time gives energy, so the unqualified term is avoided in this stem.",
       "difficulty": "medium",
       "tags": [
         "flow duration curve",
@@ -362,9 +362,9 @@
         "checkedOn": "2026-08-24"
       },
       "examTip": {
-        "trick": "A flow duration curve plots discharge against the **percentage of time it is equalled or exceeded**. Combined with the head it gives the **power available for each proportion of the year** — which is the basis of a hydropower yield study.",
-        "mnemonic": "**Q₄₀ is the flow exceeded 40% of the time**, and it is the conventional design flow for a run-of-river scheme in Nepal. The curve's **flatness** matters as much as its height: a flat curve means dependable flow, a steep one means a flashy river with little dry-season yield.",
-        "trap": "**The AREA under the curve gives the energy**, which is option B and the most-picked wrong answer. An ordinate at a stated head gives the power available."
+        "trick": "Flow-duration plus fixed head gives power-duration and thus firm power at a stated reliability.",
+        "trap": "Area under the curve gives energy, not a direct power ordinate.",
+        "mnemonic": "Curve ordinate → power; area → energy."
       }
     },
     {
@@ -827,13 +827,13 @@
       "marks": 1,
       "stem": "For a two hinged arch having constant EI, the horizontal thrust H at a point (x, y) on the arch, in terms of the beam moment M, is given by:",
       "options": [
-        "∫ M·y·(dy/dx) ÷ ∫ y³·(ds/EI)",
-        "∫ M·y·(dy/dx) ÷ ∫ y·(ds/EI)",
-        "∫ M·y²·(dy/dx) ÷ ∫ y²·(ds/EI)",
-        "∫ M·y·(dy/dx) ÷ ∫ y²·(ds/EI)"
+        "∫ M·y·dx / ∫ y²·dx",
+        "∫ M·y²·ds / ∫ y³·ds",
+        "∫ M·(dy/dx)·ds / ∫ y²·ds",
+        "H = ∫(M·y·ds/EI) / ∫(y²·ds/EI)"
       ],
       "answerIndex": 3,
-      "solution": "**∫ M·y·(dy/dx) ÷ ∫ y²·(ds/EI)** — that is, **H = ∫(My ds/EI) / ∫(y² ds/EI)**.\n\nA two-hinged arch is **indeterminate to the first degree**: there are four unknown reactions (two components at each hinge) against three equations of equilibrium. The vertical reactions come from taking moments about either support; the redundant is the **horizontal thrust H**.\n\n**The compatibility condition.** Both supports are hinged and immovable, so the horizontal displacement of one relative to the other must be zero. By Castigliano's second theorem that means\n\n> ∂U/∂H = 0\n\nCarrying that through with the strain energy of bending, where the net moment at any section is (M − Hy) with M the simple-beam moment at the same section, gives\n\n> **H = ∫(M·y·ds/EI) / ∫(y²·ds/EI)**\n\nFor constant EI the flexural rigidity cancels from numerator and denominator, so\n> H = ∫My ds / ∫y² ds\n\n**How to pick the option without recalling the derivation.** The denominator must carry **y²**, because it arises from differentiating (M − Hy)² with respect to H. That single observation eliminates (a), which has y³, and (b), which has y. Between (c) and (d), the numerator must be **linear in M** — the compatibility equation is linear in the applied loading — so the M y² of option (c) is wrong. Only **(d)** survives.\n\nThe contrast with a **three-hinged** arch is worth holding: that structure is **determinate**, and its thrust follows from simple statics by taking moments about the crown hinge, H = M_{c}/y_{c} — no integration and no EI needed. That is what makes Q62 of this same paper a much shorter calculation than this one.",
+      "solution": "**H = ∫(M·y·ds/EI) / ∫(y²·ds/EI).**\n\nFor a two-hinged arch, the net section moment is M−Hy, where M is the simply supported beam moment. Castigliano’s compatibility condition ∂U/∂H=0 gives:\n\n> H = ∫(M·y·ds/EI) / ∫(y²·ds/EI)\n\nFor constant EI, EI cancels and H = ∫My ds / ∫y² ds.",
       "difficulty": "hard",
       "tags": [
         "two hinged arch",
@@ -845,9 +845,9 @@
         "checkedOn": "2026-08-24"
       },
       "examTip": {
-        "trick": "The horizontal thrust of a two-hinged arch is found by **strain energy**: release the horizontal restraint, and require that the horizontal deflection be zero. Castigliano's ∂U/∂H = 0 gives the ratio of the two integrals.",
-        "mnemonic": "**A two-hinged arch is indeterminate to degree 1; a three-hinged arch is DETERMINATE** — the third hinge supplies the extra equation. That is why three-hinged arches are used where **settlement or temperature movement** is expected: being determinate, they develop no self-stress.",
-        "trap": "**Three options differ only in the power of y** in one integral or the other. The numerator carries y once and the denominator y squared, which is what makes H dimensionally a force."
+        "trick": "Compatibility gives y once in the numerator and y² in the denominator.",
+        "trap": "Do not introduce dy/dx into the thrust expression.",
+        "mnemonic": "Thrust = ∫My / ∫y²."
       }
     },
     {
@@ -1248,29 +1248,30 @@
       "chapter": "ACiE05",
       "subchapter": "ACiE0501",
       "marks": 1,
-      "stem": "In a roof truss, the value of snow load is taken as:",
+      "stem": "In a roof truss, what is the snow-load value per millimetre depth of snow, as used in the exam?",
       "options": [
         "3.5 N/m²",
         "4.5 N/m²",
         "1.5 N/m²",
-        "2.5 N/m²"
+        "2.5 N/m² per mm of snow depth"
       ],
       "answerIndex": 3,
-      "solution": "**2.5 N/m² per millimetre depth of snow** — equivalently 2.5 N/m² for each 1 mm of snow depth.\n\nSnow load is computed from the depth of accumulated snow and its unit weight:\n\n> Snow load = 2.5 N/m² × depth of snow in mm\n\nSo 100 mm of snow gives 250 N/m², or 0.25 kN/m².\n\n**An important exemption:** if the roof slope exceeds about **50°**, snow load need not be considered at all — the snow slides off rather than accumulating. Conversely, flat and low-pitched roofs, and valleys or parapets where snow **drifts** and piles deeper than the nominal fall, attract the heaviest loads.\n\nThe three loads on a roof truss, which are examined as a set:\n\n| Load | Value |\n|---|---|\n| **Dead load** | Self-weight of truss, purlins and covering. For spacing 4 m and pitch 1:4, self-weight ≈ (L/3 + 6) kg/m² of plan area |\n| **Live load** | **0.75 kN/m²** for slope ≤ 10°, with no access. Above 10°, reduce by 0.02 kN/m² for each degree of extra slope |\n| **Snow load** | **2.5 N/m² per mm depth**; ignored for slope > 50° |\n| Wind load | From IS 875 Part 3 — basic wind speed, terrain and topography factors; usually **suction** on the windward slope of a steep roof |\n\nA point that catches candidates: snow load and live load are **not** added together at full value, because they do not realistically coexist at their maxima — the code takes the more severe of the two.\n\nWind load is often the governing case for a light truss, and because it acts as suction it can **reverse** the forces in the members, putting into tension what was designed for compression. That reversal must be checked separately.",
+      "solution": "**2.5 N/m² per millimetre depth of snow.**\n\nUnder the stated conventional exam rule:\n\n> Snow load = 2.5 N/m² × snow depth in mm\n\nFor example, 100 mm of snow gives 250 N/m².",
       "difficulty": "medium",
       "tags": [
         "roof truss",
         "snow load",
-        "IS 875"
+        "IS 875",
+        "load per depth"
       ],
       "verification": {
         "status": "verified",
         "checkedOn": "2026-08-24"
       },
       "examTip": {
-        "trick": "Snow load depends on the **depth of snow and its density**, and the code gives the intensity per unit depth. It also depends strongly on **roof slope** — a steep roof sheds snow and takes less.",
-        "mnemonic": "**Steeper roof, less snow load** (above about 60° it is usually taken as zero). Snow load matters greatly in Nepal's high-altitude construction, where it can exceed the live load. Watch also for **drifting**, which concentrates snow behind parapets and against walls.",
-        "trap": "**The values are close enough that none stands out**, which is the whole difficulty. Snow load is quoted per unit of plan area and rises with altitude."
+        "trick": "Multiply 2.5 N/m² by snow depth in millimetres.",
+        "trap": "Do not use 2.5 N/m² as a depth-independent total without the snow depth.",
+        "mnemonic": "Snow load = 2.5 × depth(mm) N/m²."
       }
     },
     {
@@ -1338,7 +1339,7 @@
       "chapter": "ACiE02",
       "subchapter": "ACiE0203",
       "marks": 1,
-      "stem": "The factor of safety for an infinite slope with steady seepage is:",
+      "stem": "For an infinite slope in cohesionless soil, with seepage parallel to the slope and the water table at the surface, the factor of safety with steady seepage is:",
       "options": [
         "More than dry slope",
         "Equal to dry slope",
@@ -1346,7 +1347,7 @@
         "None of the above"
       ],
       "answerIndex": 2,
-      "solution": "**Approximately half that of the dry slope.**\n\nFor an infinite slope in a **cohesionless** soil at angle β, the factor of safety takes a strikingly simple form:\n\n**Dry slope (no seepage):**\n> FoS = tan φ′ / tan β\n\n**Steady seepage parallel to the slope, water table at the surface:**\n> FoS = (γ′/γ_{sat}) × (tan φ′ / tan β)\n\nSo seepage multiplies the dry factor of safety by the ratio γ′/γ_{sat}.\n\n**Putting numbers to it.** With typical values γ_{sat} ≈ 20 kN/m³ and γ_{w} = 9.81 kN/m³:\n> γ′ = 20 − 9.81 = 10.19 kN/m³\n> γ′/γ_{sat} = 10.19/20 ≈ **0.51**\n\nThe factor of safety is therefore **almost exactly halved** — which is the result the question is after.\n\n**Why.** Seepage does two damaging things at once. The pore water pressure reduces the effective stress on the potential failure plane, cutting the frictional resistance; and the seepage force acting down the slope adds to the driving component. Both work in the same direction, and together they roughly halve the margin of safety.\n\n**The engineering consequence** is the important part: a slope that stands perfectly well through the dry season can fail during prolonged monsoon rain with no change whatever to its geometry or its soil. This is the mechanism behind the great majority of **monsoon landslides in Nepal's hill roads**, and it is why slope stabilisation is fundamentally an exercise in **drainage** — surface drains, cut-off drains, sub-surface drains and weep holes — rather than only in retaining structures.\n\nNote also that for a cohesionless infinite slope the factor of safety is **independent of depth**: it depends only on φ′ and β, so the slope is equally at risk at any depth, and the critical dry slope angle is simply β = φ′.",
+      "solution": "**Approximately half that of the dry slope.**\n\nFor cohesionless soil:\n\n> Dry: F=tanφ′/tanβ\n> Seepage parallel to slope, water table at surface: F=(γ′/γsat)(tanφ′/tanβ)\n\nWith γ′/γsat≈10.19/20≈0.51, the factor of safety is approximately half the dry value under the stated assumptions.",
       "difficulty": "hard",
       "tags": [
         "slope stability",
@@ -1359,9 +1360,9 @@
         "checkedOn": "2026-08-24"
       },
       "examTip": {
-        "trick": "For an infinite slope in cohesionless soil, **dry: F = tan φ/tan β**; with **steady seepage parallel to the slope: F = (γ′/γ_sat)(tan φ/tan β)**. Since γ′/γ_sat ≈ 10/20 = **0.5**, the factor of safety is roughly halved.",
-        "mnemonic": "**Seepage HALVES the factor of safety of a sand slope** — which is precisely why slopes fail in the monsoon and stand all dry season. It is also why **drainage is the cheapest and most effective slope stabilisation measure** there is.",
-        "trap": "**'Equal to dry slope' is tempting** because the geometry has not changed. Seepage halves the effective stress on the failure plane, so it roughly halves the factor of safety."
+        "trick": "The half result assumes cohesionless soil, seepage parallel to the slope, and a surface water table.",
+        "trap": "Do not apply the 0.5 result without those assumptions.",
+        "mnemonic": "Seepage parallel + surface water table → about half."
       }
     },
     {
@@ -1467,14 +1468,14 @@
         "Sadak",
         "Upamarga"
       ],
-      "answerIndex": 0,
-      "solution": "**Path**, according to the hierarchy given in the source answer key.\n\nThe Nepali functional names, as the source sets them out:\n\n| Nepali term | Function |\n|---|---|\n| **Path** | **Arterial road** — through traffic on a continuous route; highest order |\n| Sadak | Sub-arterial road — lower mobility; links arterials to district headquarters |\n| Marga | Collector road — collects and distributes traffic to and from local roads |\n| Upamarga | Local road — access to individual properties |\n\nOn that reading, an arterial road is a **Path**, and the answer is (a).\n\nThe underlying functional classification is the part worth learning regardless of the naming, because it is universal:\n- **Arterial** — mobility is the priority; access is restricted; long, continuous routes carrying through traffic.\n- **Sub-arterial** — still mobility-oriented but shorter and with more access points.\n- **Collector** — balances mobility and access; gathers traffic from local roads and feeds it to the arterials.\n- **Local** — access is the priority, mobility is incidental; serves individual plots.\n\nSeparately, Nepal's **functional classification for the national network** (Nepal Road Standard) is the one more commonly examined: **National Highway (H), Feeder Road (F), District Road (D) and Urban Road (U)** — the subject of Set 1 Q97.\n\n**Flagged for verification.** This ordering is taken from the source answer key and could not be confirmed against the published Nepal Rural Road Standard. It runs counter to ordinary Nepali usage, in which *path* generally denotes a minor lane or trail and *marga* a major road — so the hierarchy above may be inverted. Treat the functional definitions as reliable and the Nepali labels as provisional until checked against the current NRRS document.",
+      "answerIndex": 1,
+      "solution": "**Marga.**\n\nAccording to the commonly used Nepal urban-road hierarchy:\n\n| Term | Function |\n|---|---|\n| Marga | Arterial road |\n| Upamarga | Sub-arterial road |\n| Sadak | Collector road |\n| Path | Local or minor access road |\n\nTherefore an arterial road is called Marga.",
       "difficulty": "hard",
       "tags": [
         "road classification",
-        "NRRS",
-        "arterial road",
-        "Nepal"
+        "Nepal road hierarchy",
+        "Marga",
+        "arterial road"
       ],
       "verification": {
         "status": "needs-review",
@@ -1482,9 +1483,9 @@
         "checkedOn": "2026-08-24"
       },
       "examTip": {
-        "trick": "Road classifications differ between **function** (arterial, sub-arterial, collector, local) and **administration** (national highway, feeder, district, urban). The question asks for the NRRS term.",
-        "mnemonic": "**Function describes what the road DOES — mobility versus access.** An arterial maximises mobility with restricted access; a local street is the reverse. Every road sits somewhere on that continuum, and mixing the two roles is what makes a road both congested and dangerous.",
-        "trap": "**Marga and Sadak are the familiar Nepali words for a road**, which is exactly why they are offered. The NRRS nomenclature does not use them for this class."
+        "trick": "Marga is arterial, Upamarga sub-arterial, and Sadak collector in the Nepal urban hierarchy.",
+        "trap": "Do not use Path for arterial designation.",
+        "mnemonic": "Marga = arterial; Upamarga = sub-arterial; Sadak = collector."
       }
     },
     {
@@ -1737,18 +1738,19 @@
       "stem": "The relationship between SSD and ISD is:",
       "options": [
         "SSD = ISD",
-        "SSD = 1.5 SSD",
+        "SSD = 1.5×ISD",
         "SSD = ISD + OSD",
-        "SSD = 2 ISD"
+        "ISD = 2×SSD"
       ],
       "answerIndex": 3,
-      "solution": "**Option (d)** — the option expressing a factor-of-two relationship between the two distances.\n\nThe engineering relation is that **intersection sight distance is twice the stopping sight distance**:\n\n> **ISD = 2 × SSD**\n\nA driver approaching an uncontrolled intersection needs more than the distance to stop for an object ahead. They must see a vehicle approaching on the crossing road, judge its speed, decide whether to proceed or yield, and then either clear the intersection or come to a halt. Two independent vehicles are manoeuvring, so roughly twice the stopping distance is required — hence the factor of two, and why IRC bases the sight triangle at an intersection on this multiple.\n\nFor reference:\n> SSD = lag distance + braking distance = **vt + v²/(2gf)**, with reaction time t = 2.5 s\n\n**A note on the printed options.** Option (d) as printed reads \"SSD = 2 ISD\", which inverts the relation — it would make the stopping distance the larger of the two, which is not the case. Option (b), \"SSD = 1.5 SSD\", is self-referential and meaningless, so it is plainly a typesetting error as well. Option (d) is nonetheless the intended answer, being the only choice that expresses the 2 : 1 relationship the question is testing. Read it as **ISD = 2 SSD**.\n\nThe three sight distances, to keep the hierarchy straight:\n\n| Sight distance | Requirement | Magnitude |\n|---|---|---|\n| **SSD** | Stop safely for an object in the path | Smallest; provided everywhere |\n| **ISD** | See and negotiate a crossing vehicle | **≈ 2 × SSD** |\n| **OSD** | Complete an overtaking manoeuvre on a two-lane two-way road | Largest; ≈ 14.4 v (v in km/h) |\n\nOn a **two-way single-lane** road the sight distance provided must also be twice the SSD, since both approaching vehicles have to stop.",
+      "solution": "**ISD = 2×SSD.**\n\nThe intermediate sight distance at an intersection is conventionally taken as approximately twice the stopping sight distance, subject to the applicable road standard and intersection conditions:\n\n> ISD ≈ 2×SSD\n\nSSD is calculated from lag distance plus braking distance: SSD = vt + v²/(2gf), with the standard reaction time and friction assumptions.",
       "difficulty": "medium",
       "tags": [
         "sight distance",
         "SSD",
         "ISD",
-        "intersection"
+        "intersection",
+        "IRC"
       ],
       "verification": {
         "status": "verified",
@@ -1756,9 +1758,9 @@
         "checkedOn": "2026-08-24"
       },
       "examTip": {
-        "trap": "The relation is easy to invert. **ISD = 2 × SSD**, so **SSD = ISD/2** — the intermediate sight distance is the LONGER of the two.",
-        "trick": "ISD is provided where full **overtaking** sight distance cannot be achieved but something better than bare stopping distance is wanted — so it must be longer than SSD.",
-        "mnemonic": "**Ladder of sight distances: SSD < ISD (= 2 SSD) < OSD.** SSD is the absolute minimum and must be available on every metre of road; OSD is provided where economically possible on two-lane roads."
+        "trick": "Intersection sight distance is longer than stopping sight distance.",
+        "trap": "Do not reverse the quantities: ISD, not SSD, is twice the other distance.",
+        "mnemonic": "SSD < ISD (≈2 SSD) < OSD."
       }
     },
     {
@@ -2223,30 +2225,30 @@
       "chapter": "ACiE07",
       "subchapter": "ACiE0703",
       "marks": 1,
-      "stem": "What should be the length of weir for a 50 year design flood of 4000 m³/s? Bank to bank width of the river is 280 m.",
+      "stem": "Using Lacey’s regime waterway rule P=4.75√Q, what should be the length of a weir for a 50-year design flood of 4000 m³/s? The river bank-to-bank width is 280 m, but the governing design rule requires the Lacey regime waterway and does not impose a bank-width cap.",
       "options": [
         "270 m",
         "280 m",
         "290 m",
         "300 m"
       ],
-      "answerIndex": 1,
-      "solution": "**280 m** — the actual bank-to-bank width.\n\n**Step 1 — Lacey's regime waterway.** The stable width a river in alluvium tends to adopt is\n> P = 4.75 √Q\n> P = 4.75 × √4000 = 4.75 × 63.25 = **300.4 m**\n\n**Step 2 — compare with the river's actual width.**\n> Required regime waterway = 300.4 m\n> Available bank-to-bank width = **280 m**\n\nSince the regime waterway **exceeds** the width the river actually occupies, the weir cannot be made wider than the channel between the banks. The length of the weir is therefore limited by the site to **280 m**.\n\n**The rule to carry:**\n\n| Condition | Weir length adopted |\n|---|---|\n| **Lacey's P > bank-to-bank width** | **Bank-to-bank width** |\n| Lacey's P < bank-to-bank width | Lacey's P (the river is over-wide; confine it, and provide guide banks) |\n\nSo the design length is essentially the **lesser** of the two — you cannot build wider than the valley, and there is no benefit in building wider than the regime width.\n\n**Why it matters.** Building a waterway **narrower** than the regime width causes **afflux** — a raised upstream water level, with increased flooding and a greater tendency to scour, since the same discharge must pass through a smaller section at higher velocity. Building **wider** than the regime width lets the river meander within the structure, causing shoaling, oblique approach flow and attack on one abutment.\n\nWhere the waterway is constricted below the regime value, the design must account for the deeper scour that follows: Lacey's regime scour depth is\n> R = 0.47 (Q/f)^{1/3}\n\nand the anticipated scour is taken as a multiple of R depending on location — deepest at the nose of a guide bank, which is why the **launching apron** of Q34 is sized from it.",
+      "answerIndex": 3,
+      "solution": "**300 m approximately.**\n\n> P=4.75√4000=4.75×63.245≈300.4 m\n\nUnder the governing stated rule, the Lacey regime waterway controls and the length is therefore 300 m (or 300.4 m before rounding).",
       "difficulty": "hard",
       "tags": [
-        "Lacey's waterway",
+        "Lacey’s waterway",
         "weir length",
         "numerical",
-        "afflux"
+        "alluvial river"
       ],
       "verification": {
         "status": "verified",
         "checkedOn": "2026-08-24"
       },
       "examTip": {
-        "trick": "The waterway is set by **Lacey's regime perimeter: P = 4.75√Q**. For Q = 4000: **4.75 × 63.2 = 300 m** — then adjusted for the site.",
-        "mnemonic": "**P = 4.75√Q is the regime waterway** — the width a stable alluvial river naturally adopts for that discharge. Constricting a river below its regime width forces deeper **scour**, which is why bridge and barrage waterways are set from this formula rather than from the bank-to-bank width.",
-        "trap": "**Three options are near misses on either side of the river width.** The weir normally spans bank to bank, so the width in the question is the answer unless something forces otherwise."
+        "trick": "Apply Lacey directly because the stated rule requires the regime waterway.",
+        "trap": "Do not replace the regime estimate with bank-to-bank width when a bank-width cap is expressly excluded.",
+        "mnemonic": "P=4.75√Q ≈ 300 m for Q=4000."
       }
     },
     {

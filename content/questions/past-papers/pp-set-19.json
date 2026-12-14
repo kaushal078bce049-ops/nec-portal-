@@ -66,13 +66,13 @@
         "Dry rubble masonry",
         "Brick masonry in cement mortar"
       ],
-      "answerIndex": 2,
-      "solution": "**Dry rubble masonry.** With no mortar at all, every stone must be shaped and seated so the wall stands by interlock alone — the most demanding work on site.",
+      "answerIndex": 1,
+      "solution": "**Ashlar masonry.** Its stones are accurately dressed and laid in regular courses, requiring a high degree of skill and precision.",
       "difficulty": "medium",
       "examTip": {
-        "trap": "Ashlar needs the finest *dressing*, but the stones are regular and the laying is straightforward once they are cut.",
-        "trick": "No mortar means no tolerance for error.",
-        "mnemonic": "Dry rubble: no mortar, no margin."
+        "trap": "Dry rubble needs careful fitting, but the accurate dressing and regular laying of ashlar demand particularly high skill.",
+        "trick": "Look for the masonry with accurately dressed stones and regular courses.",
+        "mnemonic": "Ashlar: accurately dressed and laid."
       },
       "verification": {
         "status": "verified"
@@ -203,7 +203,7 @@
       "chapter": "ACiE04",
       "subchapter": "ACiE0402",
       "marks": 1,
-      "stem": "An element carries a normal stress σx and a shear stress τxy. The maximum shear stress is:",
+      "stem": "For a plane stress element with ?y = 0, normal stress ?x and shear stress ?xy act. The maximum in-plane shear stress is:",
       "options": [
         "σx/2 + τxy",
         "√(σx² + τxy²)",
@@ -211,12 +211,12 @@
         "(σx + τxy)/2"
       ],
       "answerIndex": 2,
-      "solution": "**√((σx/2)² + τxy²).** The maximum shear stress is the radius of Mohr's circle, built on σx/2 and τxy as the two sides of a right triangle.",
+      "solution": "**?((?x/2)? + ?xy?).** With ?y = 0, the maximum in-plane shear stress is the radius of Mohr?s circle: ?[((?x ? ?y)/2)? + ?xy?] = ?((?x/2)? + ?xy?).",
       "difficulty": "medium",
       "examTip": {
-        "trap": "Adding the two stresses directly ignores that they act on perpendicular planes.",
-        "trick": "The radius of the circle is always a root of two squares.",
-        "mnemonic": "Radius = √((σx/2)² + τ²)."
+        "trap": "The formula using ?x/2 applies here because the other normal stress is specified as zero.",
+        "trick": "For ?y = 0, take the Mohr-circle radius from ?x/2 and ?xy.",
+        "mnemonic": "With ?y = 0: radius = ?((?x/2)? + ??)."
       },
       "verification": {
         "status": "verified"
@@ -227,7 +227,7 @@
       "chapter": "ACiE09",
       "subchapter": "ACiE0904",
       "marks": 1,
-      "stem": "In a kerb length of 59 m, how many vehicles 5 m long can be parked parallel to the kerb?",
+      "stem": "Using a 5.9 m parking pitch and a 1.25 m first-bay clearance allowance, how many 5 m vehicles can be parked parallel along a 59 m kerb?",
       "options": [
         "8",
         "10",
@@ -235,12 +235,12 @@
         "9"
       ],
       "answerIndex": 3,
-      "solution": "**9.** Parallel parking needs 5.9 m per car including the manoeuvring gap, so 59/5.9 = 10 bays — but the first bay needs no gap, giving 9 in the usual N = (L − 1.25)/5.9 form.",
+      "solution": "**9.** With the stated convention, N = floor((L ? 1.25)/5.9) = floor((59 ? 1.25)/5.9) = floor(9.79) = 9 vehicles.",
       "difficulty": "medium",
       "examTip": {
-        "trap": "Dividing 59 by 5 gives a tidy 11 or 12 and ignores the gap every car needs to get in and out.",
-        "trick": "Parallel parking always needs more than the vehicle length per bay.",
-        "mnemonic": "5 m car, 5.9 m bay."
+        "trap": "Use the stated first-bay clearance before dividing by the 5.9 m pitch; 59/5.9 alone does not give the answer under this convention.",
+        "trick": "Subtract the 1.25 m allowance, divide by pitch, then take the whole-number count.",
+        "mnemonic": "Parallel spaces: floor((kerb length ? clearance)/pitch)."
       },
       "verification": {
         "status": "verified"
@@ -1213,10 +1213,10 @@
       "marks": 1,
       "stem": "What distinguishes a profession from an occupation?",
       "options": [
-        "A higher salary than the one an ordinary occupation commands",
-        "Work carried out indoors rather than on a construction site",
+        "Regular paid employment in a particular field of work",
+        "Membership in a professional or trade association",
         "Specialised knowledge, formal training and a code of conduct",
-        "Compulsory membership of a trade union that negotiates on your behalf"
+        "Practical skills gained through supervised on-the-job training"
       ],
       "answerIndex": 2,
       "solution": "**Specialised knowledge, formal training and a code of conduct.** A profession rests on a body of specialised knowledge, a required qualification, a duty to the public and self-regulation through a code of conduct.",

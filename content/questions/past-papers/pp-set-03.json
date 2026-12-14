@@ -227,15 +227,15 @@
       "chapter": "ACiE02",
       "subchapter": "ACiE0204",
       "marks": 1,
-      "stem": "The formula for area ratio of a soil sampler is:",
+      "stem": "The formula for area ratio of a soil sampler is, with D₁ the outer cutting-edge diameter and D₂ the inner cutting-edge diameter:",
       "options": [
         "[(D₁² − D₂²)/D₁²] × 100",
         "[(D₂² − D₁²)/D₁²] × 100",
         "[(D₂² − D₁²)/D₂²] × 100",
         "[(D₁² − D₂²)/D₂²] × 100"
       ],
-      "answerIndex": 1,
-      "solution": "**A_r = [(D₂² − D₁²)/D₁²] × 100**, where D₁ is the **inner** and D₂ the **outer** diameter of the cutting edge.\n\nThe ratio measures how much soil the sampling tube must displace relative to the volume of sample it recovers. The numerator (D₂² − D₁²) is proportional to the **cross-sectional area of the tube wall** — the metal that has to push soil aside — and the denominator D₁² is proportional to the **area of the sample** collected.\n\n**Two checks settle the answer without recalling the formula.**\n\n*Sign.* Since D₂ > D₁ always, any expression with (D₁² − D₂²) in the numerator is **negative**. An area ratio cannot be negative, so options (a) and (d) are impossible on inspection.\n\n*Denominator.* The ratio is defined against the **sample** recovered, so the denominator must be D₁², the inner area. That eliminates (c) and leaves **(b)**.\n\n**Why it matters.** The displaced soil is forced sideways and compresses the surrounding ground, and some drags into the tube along the walls, remoulding the specimen:\n\n| Sampler | Area ratio | Sample |\n|---|---|---|\n| **Thin-walled Shelby tube** | **≈ 10%** | **Undisturbed** — fit for strength and consolidation tests |\n| **Split-spoon (SPT)** | **≈ 110%** | **Disturbed** — classification and index tests only |\n\nSo **A_r ≤ 10%** is the requirement for undisturbed sampling, with up to 20% accepted for stiff soils. The companion ratios are **inside clearance** (D₃ − D₁)/D₁ of 0.5 to 3%, and **outside clearance** (D₂ − D₄)/D₄ of 0 to 2%.\n\n**Correction to the circulating key.** The answer sheet keys (a), but its own explanation immediately beneath prints (D₂² − D₁²)/D₁² — which is option (b), not (a). Option (a) would give a negative area ratio and is impossible. The answer is (b).",
+      "answerIndex": 3,
+      "solution": "**A_r = [(D₁² − D₂²)/D₂²] × 100**, where D₁ is the **outer** and D₂ the **inner** cutting-edge diameter. The numerator represents the sampler-wall area and the denominator represents the sample area.",
       "difficulty": "medium",
       "tags": [
         "area ratio",
@@ -248,9 +248,9 @@
         "checkedOn": "2026-08-24"
       },
       "examTip": {
-        "trick": "**A_r = (D_o² − D_i²)/D_i² × 100** — the ratio of the soil the sampler wall **displaces** to the soil it **collects**.",
-        "mnemonic": "**Under 10% for undisturbed sampling.** A thin-walled Shelby tube achieves it; a **split spoon is around 100%**, which is exactly why an SPT sample is a **disturbed** sample and can never be used for a strength or consolidation test.",
-        "trap": "**Two options divide by the wrong diameter and two reverse the subtraction.** The ratio measures how much soil the sampler displaces, so the difference must be positive and divided by the inner area."
+        "trick": "**A_r = (Dₒ² − Dᵢ²)/Dᵢ² × 100** — outer minus inner, divided by the inner area.",
+        "mnemonic": "Outer minus inner over inner.",
+        "trap": "Reverse subtraction gives a negative ratio; division by the outer area uses the wrong reference area."
       }
     },
     {
@@ -260,13 +260,13 @@
       "marks": 1,
       "stem": "Compaction depends on:",
       "options": [
-        "Number of repetitions",
-        "Weight of roller",
-        "Speed of roller",
-        "All of the above"
+        "Pass count alone determines density",
+        "Roller weight has no effect once moisture is optimum",
+        "Roller speed has no effect on compaction",
+        "Pass count, roller weight, and speed jointly affect compaction"
       ],
       "answerIndex": 3,
-      "solution": "**All of the above.**\n\nField compaction is the product of how much energy is delivered to the layer and how well that energy is transmitted, and each option controls part of it:\n\n- **Number of passes** — density rises with each pass, steeply at first and then with diminishing returns. Beyond about 8 to 10 passes little further gain is achieved, and over-rolling can begin to break down the aggregate.\n- **Weight of roller** — a heavier machine applies greater contact pressure and its influence reaches deeper into the layer.\n- **Speed of roller** — the roller must be slow enough for the load to act on each point for long enough. Rolling too fast leaves the layer under-compacted; **2 to 5 km/h** is the usual range.\n\nSince all three govern the result, (d) is the answer.\n\nThe other factors that belong on the same list, and are examined alongside:\n\n| Factor | Effect |\n|---|---|\n| **Moisture content** | The most important of all — maximum dry density is reached only at the **optimum moisture content** |\n| Compactive effort | Higher energy raises the maximum dry density **and lowers** the OMC |\n| **Layer thickness** | 150–300 mm loose; a thicker layer will not compact at the bottom |\n| Soil type | Well-graded coarse soils reach higher densities than uniform or highly plastic soils |\n| Type of roller | **Vibration** for cohesionless soils, **kneading** for cohesive ones |\n\n**The moisture point deserves emphasis** because it dominates everything else. The Proctor test (IS 2720 Parts 7 and 8) establishes the OMC and the maximum dry density in the laboratory; field compaction is then specified as a percentage of that value — typically **95% of MDD** for a subgrade and 98% for a base course — and verified by the core cutter or sand replacement method.\n\nRolling a soil far from its OMC wastes effort entirely: too dry and the particles will not slip past one another, too wet and the pore water cannot escape fast enough to let them.",
+      "solution": "**Pass count, roller weight, and speed jointly affect compaction.** Compaction is controlled by delivered effort and contact time: more passes, greater roller weight, and suitable roller speed each influence field density, subject to moisture, layer thickness, and soil type.",
       "difficulty": "easy",
       "tags": [
         "compaction",
@@ -280,7 +280,7 @@
       },
       "examTip": {
         "trap": "\"All of the above\" rewards reading every option. Compaction genuinely depends on the water content, the compactive effort, the soil type and the method.",
-        "trick": "Two of these have a systematic effect worth knowing: **more compactive energy pushes the curve UP and to the LEFT** (higher dry density at a lower optimum moisture content).",
+        "trick": "**Number of passes × roller weight × speed** are all operating factors; remember also moisture and layer thickness.",
         "mnemonic": "**More energy: higher and drier.** Standard Proctor to modified Proctor is a 4.5-fold increase in energy, and every compaction curve shifts that way."
       }
     },
@@ -291,13 +291,13 @@
       "marks": 1,
       "stem": "C_m is also called:",
       "options": [
-        "Cohesion value of soil",
+        "Mobilized cohesion of soil",
         "Applied shear stress",
         "Direct stress on soil",
         "Shear strength of soil"
       ],
-      "answerIndex": 1,
-      "solution": "**Applied shear stress** — the **mobilised cohesion**.\n\n> C_{m} = c / F_{c}\n\nwhere c is the soil's available cohesion and F_{c} the factor of safety with respect to cohesion.\n\nThe distinction is between what the soil **can** provide and what is actually **being called upon**:\n\n| Quantity | Meaning |\n|---|---|\n| **c** — cohesion | The soil's **available** strength, a material property from the shear test |\n| **C_m** — mobilised cohesion | The portion **actually being used** to resist the applied loading |\n\nBecause C_{m} is the part of the strength actually engaged, it equals the **shear stress the soil is being asked to carry** — hence \"applied shear stress\". Option (a) names the total available cohesion, and option (d) the total shear strength; both are what C_{m} is divided *out of*, not what it is.\n\n**Where the concept is used.** Slope stability analysis by the **friction circle** and φ_{u} = 0 methods works in terms of mobilised strength. The factor of safety can be defined separately for each component:\n\n> F_{c} = c/c_{m}  and  F_{φ} = tan φ / tan φ_{m}\n\nand when the two are made equal the common value is the **factor of safety with respect to strength**:\n\n> F_{s} = (c + σ′ tan φ)/(c_{m} + σ′ tan φ_{m})\n\nA slope is stable when the mobilised strength required for equilibrium is comfortably less than the available strength — with F_{s} of about **1.4 for a permanent slope** and 1.25 for a temporary one.\n\nThe related term worth pairing with this is **Taylor's stability number**, S_{n} = C_{m}/(γH), which is precisely mobilised cohesion normalised by unit weight and slope height, and is read from charts against slope angle and φ.",
+      "answerIndex": 0,
+      "solution": "**Mobilized cohesion of soil.** C_m = c/F_c, so C_m is the portion of the available cohesion actually mobilized to resist loading. It is not the applied shear stress itself, direct stress, or the total shear strength.",
       "difficulty": "hard",
       "tags": [
         "mobilised cohesion",
@@ -310,9 +310,9 @@
         "checkedOn": "2026-08-24"
       },
       "examTip": {
-        "trick": "Read what the symbol represents in the mobilised-strength context — the shear stress actually **applied**, as distinct from the shear **strength** available.",
-        "mnemonic": "**Factor of safety = strength AVAILABLE ÷ stress APPLIED.** Keeping those two apart is the whole of stability analysis: the soil's strength does not change with the loading, but the demand on it does.",
-        "trap": "**'Shear strength of soil' is the AVAILABLE value**, not the mobilised one, and the two are routinely swapped. C_m is what the soil is actually being asked to supply."
+        "trick": "**C_m = mobilized cohesion = c/F_c**.",
+        "mnemonic": "C_m is cohesion called into action, not applied shear stress.",
+        "trap": "Do not confuse mobilized cohesion with the total available cohesion c or total shear strength."
       }
     },
     {
@@ -353,13 +353,13 @@
       "marks": 1,
       "stem": "Mat foundation is provided when:",
       "options": [
-        "Heavy load has to be transferred",
-        "Isolated footing covers more than 50% area",
-        "Weak soil",
-        "All of the above"
+        "Widely spaced columns on sound rock with light loads",
+        "Small isolated pads suitable for a small plan area",
+        "Individual pads occupying a small percentage of the plan area",
+        "Closely spaced heavy columns, weak soil, and/or isolated footings covering more than 50% of the area"
       ],
       "answerIndex": 3,
-      "solution": "**All of the above** — the three conditions usually arrive together.\n\nA mat (raft) is a single large slab covering most or all of the plan area, carrying every column and wall as one unit. It becomes the right choice when:\n\n- **The soil is weak or compressible.** Spreading the load over the whole footprint keeps the bearing pressure low enough for the ground to carry, and the raft's stiffness distributes it.\n- **Isolated footings would cover more than about 50% of the plan area.** Once individual footings grow that large they nearly touch, and the excavation, formwork and reinforcement of one continuous slab costs less than many separate ones. This is the standard economic rule of thumb.\n- **Column loads are heavy**, so the required area per column is large — which is simply the same condition arriving from the loading side rather than the soil side.\n\nThey are not independent tests but three symptoms of one situation, so (d) is the answer.\n\nThe further reasons a raft is chosen:\n\n| Reason | Mechanism |\n|---|---|\n| **Reduce differential settlement** | The raft's flexural stiffness makes the structure settle more nearly uniformly |\n| Erratic soil, soft pockets | The slab **bridges** local weakness |\n| Basement below the water table | A continuous slab resists **uplift and buoyancy**, and can be made watertight |\n| **Compensated (floating) foundation** | Weight of excavated soil offsets the building weight, so the **net** pressure increase — and hence settlement — is small or zero |\n\nTypes: flat plate; plate thickened under columns; **beam-and-slab**; cellular; and pile-supported raft, which combines shallow and deep action.\n\nDespite its size a raft remains a **shallow** foundation, since its depth of embedment is small relative to its width — the point tested directly in Set 2 Q44.",
+      "solution": "**Closely spaced heavy columns, weak soil, or isolated footings covering more than 50% of the plan area** are conditions favouring a mat foundation. A raft spreads load and limits differential settlement.",
       "difficulty": "easy",
       "tags": [
         "raft foundation",
@@ -372,7 +372,7 @@
       },
       "examTip": {
         "trap": "\"All of the above\" again — read every option. A mat suits low bearing capacity, large loaded area, closely spaced heavy columns, and where differential settlement must be controlled.",
-        "trick": "The economic threshold: a raft pays when individual footings would cover **more than about half the plan area**.",
+        "trick": "A mat is selected for weak soil, heavy/close columns, or overlapping isolated-footing areas.",
         "mnemonic": "**A raft SPREADS the load and TIES the structure together** — the second benefit, cutting **differential** settlement, is often the decisive one, because differential movement is what cracks buildings, not total settlement."
       }
     },
@@ -603,10 +603,10 @@
         "Decrease in compressive strength",
         "Decrease in tensile strength",
         "Decrease in shear strength",
-        "All of the above"
+        "Reduced cracking resistance and flexural capacity"
       ],
       "answerIndex": 3,
-      "solution": "**All of the above.**\n\nPrestress is a **pre-applied compression** that improves the member's behaviour in several ways at once. Losing part of it therefore degrades all of them together.\n\n| Aspect | What the prestress does | Effect of losing it |\n|---|---|---|\n| **Flexural / tensile capacity** | Pre-compresses the tension face so applied load must first overcome it before any tension appears | Cracking occurs at a **lower load**; the member loses its crack-free range |\n| **Shear capacity** | Axial compression **confines** the concrete and flattens the principal tensile stress trajectories, raising diagonal-tension resistance | Shear strength **falls** |\n| **Compressive capacity** | The section works wholly in compression under service load | With tension re-appearing, the effective compressive section is **reduced** |\n\nAdd to these the loss of **camber** and the increase in deflection, and reduced fatigue and durability performance, since cracks admit moisture to the tendons.\n\n**The losses themselves**, and their totals per IS 1343:\n\n| Loss | Pre-tensioning | Post-tensioning |\n|---|---|---|\n| Elastic shortening | **Yes** | No for a single cable; partial for multiple |\n| Creep of concrete | Yes | Yes |\n| Shrinkage of concrete | Yes (larger — younger concrete) | Yes (smaller) |\n| Relaxation of steel | Yes | Yes |\n| **Friction / wobble in duct** | No | **Yes** |\n| **Anchorage slip** | No | **Yes** |\n| **Total** | **≈ 20%** | **≈ 15%** |\n\nThe losses divide into **immediate** (elastic shortening, anchorage slip, friction) and **time-dependent** (creep, shrinkage, relaxation).\n\n**How the losses are contained in practice**, which is the design consequence: use **high-strength concrete of grade M30 or above**, which creeps and shrinks less; use **low-relaxation strand**; **over-tension** initially so that the design prestress remains after losses; and delay transfer until the concrete has gained sufficient strength. That is also why prestressed concrete cannot be built with ordinary low-grade materials — the losses would consume too much of the prestress to leave a reliable margin.",
+      "solution": "**Reduced cracking resistance and flexural capacity.** Prestress loss reduces effective precompression, so cracking begins at a lower load and flexural capacity/utilization is adversely affected. It does not reduce the intrinsic compressive, tensile, or shear strength of the constituent materials.",
       "difficulty": "medium",
       "tags": [
         "prestressed concrete",
@@ -618,9 +618,9 @@
         "checkedOn": "2026-08-24"
       },
       "examTip": {
-        "trap": "\"All of the above\" — read every option. Loss of prestress reduces the effective force, and every consequence follows from that.",
-        "trick": "Group the losses by when they act: **immediate** (elastic shortening, anchorage slip, friction) and **time-dependent** (creep, shrinkage, relaxation).",
-        "mnemonic": "**Total loss 15–20% pre-tensioned, 20–25% post-tensioned.** Note **friction and anchorage slip belong to POST-tensioning only**, and elastic shortening loss is **zero for a single post-tensioned tendon** — because it is stressed against the already-shortened concrete."
+        "trick": "Prestress loss reduces member capacity and crack resistance; it does not change concrete or steel material strengths.",
+        "mnemonic": "Less precompression → earlier cracking → lower effective member capacity.",
+        "trap": "Do not describe prestress loss as a reduction in constituent material strength."
       }
     },
     {
@@ -968,7 +968,7 @@
       "chapter": "ACiE03",
       "subchapter": "ACiE0304",
       "marks": 1,
-      "stem": "Coefficient of friction for laminar flow is:",
+      "stem": "Fanning friction factor for laminar flow is:",
       "options": [
         "16/Re",
         "24/Re",
@@ -976,7 +976,7 @@
         "64/Re"
       ],
       "answerIndex": 0,
-      "solution": "**16/Re.**\n\nThis question turns on a definition that trips up almost everyone, because **two different quantities are both written f** and they differ by a factor of 4.\n\n| Quantity | Symbol | Head loss written as | Laminar value |\n|---|---|---|---|\n| **Darcy friction factor** | f | h_f = **f**LV²/(2gD) | **64/Re** |\n| **Coefficient of friction** | f′ (Fanning) | h_f = **4f′**LV²/(2gD) | **16/Re** |\n\nThe two are related by **f = 4f′**, so 64/Re ÷ 4 = **16/Re**.\n\nThe question asks for the **coefficient of friction**, so the answer is **16/Re**. Had it asked for the *friction factor*, the answer would be 64/Re — which is exactly why option (d) is there.\n\n**Where the values come from.** For laminar flow the Hagen–Poiseuille result gives\n> h_f = 32μVL/(γD²)\n\nEquating this to fLV²/(2gD) and substituting Re = ρVD/μ yields f = 64/Re directly.\n\nThe practical consequences of that inverse dependence:\n- In **laminar** flow, h_f ∝ **V** (first power), because f ∝ 1/V cancels one power of V².\n- In **turbulent** flow, h_f ∝ **V²** approximately, since f varies only weakly with Re. For smooth pipes, f ≈ 0.316/Re^{0.25} (Blasius).\n- Laminar friction is **independent of pipe roughness** — the viscous sublayer covers the wall entirely. Roughness matters only in turbulent flow, which is why the Moody diagram has a single laminar line but a family of turbulent curves.\n\nFlow regimes by Reynolds number: **laminar below 2000**, transitional 2000 to 4000, **turbulent above 4000**.\n\nWhen reading any friction problem, check which form of the head-loss equation is intended — the presence or absence of the 4 tells you which f is meant.",
+      "solution": "**16/Re.** For the Fanning coefficient, the laminar result is f′=16/Re. The Darcy friction factor is 64/Re; it differs by a factor of four.",
       "difficulty": "hard",
       "tags": [
         "coefficient of friction",
@@ -990,9 +990,9 @@
         "checkedOn": "2026-08-24"
       },
       "examTip": {
-        "trap": "**64/Re is the DARCY friction factor; 16/Re is the FANNING coefficient.** Both are correct in their own convention, and mixing them costs a factor of four.",
-        "trick": "The tell is which form of the head-loss equation is being used: **h_f = fLV²/2gD** goes with 64/Re; **h_f = 4f′LV²/2gD** goes with 16/Re.",
-        "mnemonic": "**Darcy 64, Fanning 16, and f = 4f′.** In laminar flow the **roughness is irrelevant** in either convention — the fluid moves in orderly layers and never feels the wall texture."
+        "trick": "Fanning 16/Re; Darcy 64/Re.",
+        "mnemonic": "Fanning = 16; Darcy = 64.",
+        "trap": "Check which convention is stated; 64/Re is the Darcy factor."
       }
     },
     {
@@ -1374,13 +1374,13 @@
       "marks": 1,
       "stem": "What is the purpose of providing free board?",
       "options": [
-        "Stability against overturning and safety against gully erosion",
-        "Stability against overturning and safety against frost crack",
-        "u/s slope erosion control",
-        "d/s slope erosion control"
+        "Stability against overturning",
+        "Stability against frost crack",
+        "Prevent overtopping and allow for waves/surges",
+        "Control downstream slope erosion"
       ],
-      "answerIndex": 1,
-      "solution": "**Option (b)** is the keyed answer.\n\n**What freeboard actually does.** Freeboard is the vertical distance between the design water level and the top of the structure — the crest of a canal bank, an embankment or a dam. Its purposes are:\n\n- **Preventing overtopping**, which is the primary reason. The margin absorbs wave action, wind set-up, surges from sudden gate operation, and the simple uncertainty in the estimated design flood.\n- **Protecting the embankment.** Overtopping of an earth bank causes erosion of the crest and downstream face, and can breach it entirely within minutes. The freeboard keeps the saturation line and the water surface below the crest, which preserves the **stability** of the section — the sense in which the keyed option's \"stability against overturning\" can be read.\n- Allowing for **settlement** of the embankment over time, and for silting of the bed which raises water levels.\n\nTypical values: **0.3 m** for a small canal discharging under 1 m³/s, rising to **0.75 to 1.0 m** for a main canal; for a dam, computed from wave run-up using the fetch and design wind.\n\n**Flagged for review.** None of the four printed options states the real purpose of freeboard — preventing overtopping. The keyed option (b) pairs a defensible idea (stability) with **frost cracking**, which has little to do with freeboard and is a marginal concern in most of Nepal's canal systems; option (a) pairs the same idea with **gully erosion**, which is a surface-drainage problem on slopes rather than a freeboard issue. The two differ only in that second clause, and neither clause is the reason freeboard is provided. The keyed answer is retained so the paper matches the original sitting, but the question is poorly framed and the owner may prefer to replace it. What a candidate should carry forward is the correct principle stated above, not the choice between these options.",
+      "answerIndex": 2,
+      "solution": "**Prevent overtopping and allow for waves/surges.** Freeboard is the vertical allowance above design water level that accommodates waves, surges, settlement, and uncertainty, thereby preventing overtopping.",
       "difficulty": "hard",
       "tags": [
         "freeboard",
@@ -1394,9 +1394,9 @@
         "checkedOn": "2026-08-24"
       },
       "examTip": {
-        "trick": "A retaining structure's toe or base projection serves stability, and depth serves protection — so a single feature can address both **overturning** and **frost** at once.",
-        "mnemonic": "**A retaining wall is checked for FOUR things: overturning (FoS 2.0), sliding (1.5), bearing (3.0), and OVERALL slope stability (1.5).** The fourth is the one most often skipped — and on a Nepali hillside it frequently governs. The commonest actual cause of failure, though, is **blocked drainage**.",
-        "trap": "**The two erosion options describe what pitching and turfing do**, not freeboard. Freeboard is about the water not getting over the top in the first place."
+        "trick": "Freeboard = vertical safety allowance above design water level.",
+        "mnemonic": "Freeboard keeps water below the crest and prevents overtopping.",
+        "trap": "Freeboard is not primarily slope erosion or frost-crack control."
       }
     },
     {
@@ -1785,8 +1785,8 @@
         "EIA",
         "TOR"
       ],
-      "answerIndex": 2,
-      "solution": "**Option (c) is the keyed answer, but the key is at odds with the environmental legislation.**\n\n**What the law actually requires.** Under Nepal's Environment Protection Act 2076 and Rules 2077, the environmental study tiers and their procedural requirements are:\n\n| Level | Scope of project | Scoping required? | ToR required? |\n|---|---|---|---|\n| **BES** — Brief Environmental Study | Small, minor impacts | **No** | No |\n| **IEE** — Initial Environmental Examination | Moderate impacts | **No** | **Yes** |\n| **EIA** — Environmental Impact Assessment | Major, significant impacts | **Yes** | **Yes** |\n\nSo **scoping is a defining requirement of the EIA process**, not something absent from it. Scoping is the stage at which the significant issues, the study boundaries and the alternatives to be examined are identified, and the approved **Terms of Reference** is then prepared from it. An EIA cannot proceed without both.\n\nIt follows that EIA is the **one option where scoping *is* required** — so it cannot be the answer to a question asking where it is not.\n\n**What the source itself says.** The answer sheet keys (c) and annotates it \"ToR: BES/IEE, Scoping: EIA\". That note states plainly that scoping belongs to **EIA** — which contradicts the keyed letter. The key appears to answer the question \"in which is scoping *required*\", not the question as printed.\n\n**Why this is flagged rather than simply corrected.** Read as printed, the question has **two defensible answers**: scoping is not required for either **BES** or **IEE**. Since the item cannot be resolved to a single correct option, it is marked for review rather than re-keyed to an arbitrary one of the two. Option (d), ToR, is not a study type at all but a document produced within one.\n\nThe knowledge a candidate should carry forward is the table above, and the standard EIA sequence: **screening → scoping and ToR approval → baseline study → impact prediction → mitigation → environmental management plan → monitoring and auditing**, with public consultation throughout.",
+      "answerIndex": 0,
+      "solution": "**BES.** Under Nepal Environment Protection Act 2076 and Rules 2077, a Brief Environmental Study (BES) does not require scoping. IEE and EIA involve different study procedures, and scoping is a requirement for EIA.",
       "difficulty": "hard",
       "tags": [
         "EIA",
@@ -1801,9 +1801,9 @@
         "checkedOn": "2026-08-24"
       },
       "examTip": {
-        "trick": "**Scoping** determines which impacts a study must examine, and it is required for the fuller assessment, not for the preliminary screening-level one.",
-        "mnemonic": "**IEE (Initial Environmental Examination) is the shorter study for smaller projects; EIA is the full one for large or sensitive projects.** The sequence for an EIA runs **screening → scoping → terms of reference → study → report → review → approval → monitoring**.",
-        "trap": "**Scoping is what decides the terms of reference**, so it precedes the TOR rather than being skipped. The full EIA follows a scoping exercise that has already been done."
+        "trick": "BES is the brief study tier; scoping is not required.",
+        "mnemonic": "BES: brief, no scoping.",
+        "trap": "Scoping belongs to EIA; it is not the answer to asking where scoping is not required."
       }
     },
     {

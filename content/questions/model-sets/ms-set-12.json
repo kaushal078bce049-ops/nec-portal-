@@ -134,16 +134,16 @@
       "options": [
         "Lintel",
         "Coping",
-        "Frieze",
+        "Corbel",
         "Cornice"
       ],
       "answerIndex": 2,
-      "solution": "**frieze.** A projecting piece usually provided to support a truss is frieze.\n\nThis is a recall item from the NEC revision syllabus: the statement is the whole of it, and the other options are real terms from the same chapter, which is exactly why they look plausible.",
+      "solution": "**Corbel.** A corbel is a projecting structural feature that supports a beam or similar member.",
       "difficulty": "medium",
       "examTip": {
-        "trap": "The distractors here are genuine terms from this chapter, so none of them looks obviously wrong — you have to know the specific fact rather than eliminate on sight.",
-        "trick": "Fix the whole statement in memory, not the answer alone: \"A projecting piece usually provided to support a truss is frieze.\"",
-        "mnemonic": "A projecting piece usually → frieze"
+        "trap": "A frieze is an ornamental band; a corbel is the projecting support.",
+        "trick": "Projecting support → corbel.",
+        "mnemonic": "Corbel = bracket-like projection carrying a supported member."
       },
       "verification": {
         "status": "verified"
@@ -228,7 +228,7 @@
       "chapter": "ACiE01",
       "subchapter": "ACiE0101",
       "marks": 1,
-      "stem": "The shape made up of uniform triangles:",
+      "stem": "A solid with two congruent, parallel triangular bases and rectangular lateral faces is a:",
       "options": [
         "Cone",
         "Hexahedron",
@@ -236,12 +236,12 @@
         "Prism"
       ],
       "answerIndex": 3,
-      "solution": "**prism.** The shape made up of uniform triangles is prism.\n\nThis is a recall item from the NEC revision syllabus: the statement is the whole of it, and the other options are real terms from the same chapter, which is exactly why they look plausible.",
+      "solution": "**Prism.** A prism has two congruent, parallel bases; here the triangular bases and rectangular lateral faces specify a triangular prism.",
       "difficulty": "medium",
       "examTip": {
-        "trap": "The distractors here are genuine terms from this chapter, so none of them looks obviously wrong — you have to know the specific fact rather than eliminate on sight.",
-        "trick": "Fix the whole statement in memory, not the answer alone: \"The shape made up of uniform triangles is prism.\"",
-        "mnemonic": "The shape made up → prism"
+        "trap": "A prism is identified by its congruent, parallel bases and parallelogram lateral faces; rectangular sides specify a right prism.",
+        "trick": "Two congruent parallel triangular bases → triangular prism.",
+        "mnemonic": "Prism = congruent parallel bases joined by lateral faces."
       },
       "verification": {
         "status": "verified"
@@ -991,7 +991,7 @@
         "54 kN·m"
       ],
       "answerIndex": 3,
-      "solution": "**54 kN·m**, at the fixed end.\n\n> **M_max = wL²/2 = 12 × 3²/2 = 12 × 9/2 = 54 kN·m** ✓\n\n**Option (a), 18 kN·m**, is **wL²/6**; option (c), 36 kN·m, is **WL/2** using the total load W = 36 kN with the wrong lever arm; option (d), 13.5 kN·m, is **wL²/8** — the simply supported value, applied to a cantilever.\n\n**The physical route** confirms it: the total load is **W = 12 × 3 = 36 kN**, acting at its centroid **1.5 m** from the fixed end:\n\n> **M = 36 × 1.5 = 54 kN·m** ✓\n\n**Cantilever standard results:**\n\n| Loading | M_max (at the fixed end) | δ_max (at the free end) |\n|---|---|---|\n| **End point load W** | **WL** | **WL³/(3EI)** |\n| **UDL w** | **wL²/2** | **wL⁴/(8EI)** |\n| Triangular, maximum at the fixed end | wL²/6 | 11wL⁴/(120EI) |\n| Couple M at the free end | M (constant throughout) | ML²/(2EI) |\n\n**Comparison with a simply supported beam** of the same span and loading:\n\n| | Cantilever | Simply supported | Ratio |\n|---|---|---|---|\n| **M_max under UDL** | **wL²/2** | **wL²/8** | **4×** |\n| **δ_max under UDL** | **wL⁴/(8EI)** | **5wL⁴/(384EI)** | **9.6×** |\n\n> A cantilever carries **four times the moment** and **nearly ten times the deflection** of a simply supported beam of the same span and load. Cantilevers are structurally expensive, and their **deflection almost always governs**.\n\n**That is why cantilever span-to-depth limits are so much tighter**: IS 456 gives a basic span/depth of **7 for a cantilever** against **20 for a simply supported** beam — a factor of nearly three in required depth.\n\n**Practical points about cantilevers:**\n\n| Point | Note |\n|---|---|\n| **Tension is at the TOP** | **Main reinforcement goes in the TOP face** — the single most important detailing fact, and a classic site error |\n| **Deflection usually governs** | Not strength |\n| The **fixed end must genuinely be fixed** | The backspan must provide the restraining moment, with enough dead load to prevent uplift |\n| **No redundancy** | A cantilever is **determinate** — failure at the root is **total collapse**, with no alternative load path |\n| Sensitive to **construction loading** | Propping removal sequence matters |\n\n**The lack of redundancy deserves emphasis:**\n\n> A cantilever has **no alternative load path**. A continuous beam that yields at one section redistributes moment to others and gives warning; a cantilever that fails at its root **falls**. Balconies and canopies have collapsed for exactly this reason, usually because the top steel was misplaced to the bottom during construction.\n\nThat combination — top steel, no redundancy, and an error that is invisible once the concrete is poured — makes cantilever reinforcement one of the details most worth checking personally before a pour.\n\n**The backspan requirement** is the other common oversight: the fixing moment at the root must be equilibrated by the adjoining span. Where the backspan is short or lightly loaded, the cantilever can **lift the far support**, and the design must either provide sufficient dead load or physically tie the support down.",
+      "solution": "**54 kN·m**, at the fixed end.\n\n> **M_max = wL²/2 = 12 × 3²/2 = 12 × 9/2 = 54 kN·m** ✓\n\n**Option (a), 18 kN·m**, is **wL²/6**; Option (b), 36 kN·m, is WL/2 using the total load with the wrong lever arm; option (c), 13.5 kN·m, is the simply supported value.\n\n**The physical route** confirms it: the total load is **W = 12 × 3 = 36 kN**, acting at its centroid **1.5 m** from the fixed end:\n\n> **M = 36 × 1.5 = 54 kN·m** ✓\n\n**Cantilever standard results:**\n\n| Loading | M_max (at the fixed end) | δ_max (at the free end) |\n|---|---|---|\n| **End point load W** | **WL** | **WL³/(3EI)** |\n| **UDL w** | **wL²/2** | **wL⁴/(8EI)** |\n| Triangular, maximum at the fixed end | wL²/6 | 11wL⁴/(120EI) |\n| Couple M at the free end | M (constant throughout) | ML²/(2EI) |\n\n**Comparison with a simply supported beam** of the same span and loading:\n\n| | Cantilever | Simply supported | Ratio |\n|---|---|---|---|\n| **M_max under UDL** | **wL²/2** | **wL²/8** | **4×** |\n| **δ_max under UDL** | **wL⁴/(8EI)** | **5wL⁴/(384EI)** | **9.6×** |\n\n> A cantilever carries **four times the moment** and **nearly ten times the deflection** of a simply supported beam of the same span and load. Cantilevers are structurally expensive, and their **deflection almost always governs**.\n\n**That is why cantilever span-to-depth limits are so much tighter**: IS 456 gives a basic span/depth of **7 for a cantilever** against **20 for a simply supported** beam — a factor of nearly three in required depth.\n\n**Practical points about cantilevers:**\n\n| Point | Note |\n|---|---|\n| **Tension is at the TOP** | **Main reinforcement goes in the TOP face** — the single most important detailing fact, and a classic site error |\n| **Deflection usually governs** | Not strength |\n| The **fixed end must genuinely be fixed** | The backspan must provide the restraining moment, with enough dead load to prevent uplift |\n| **No redundancy** | A cantilever is **determinate** — failure at the root is **total collapse**, with no alternative load path |\n| Sensitive to **construction loading** | Propping removal sequence matters |\n\n**The lack of redundancy deserves emphasis:**\n\n> A cantilever has **no alternative load path**. A continuous beam that yields at one section redistributes moment to others and gives warning; a cantilever that fails at its root **falls**. Balconies and canopies have collapsed for exactly this reason, usually because the top steel was misplaced to the bottom during construction.\n\nThat combination — top steel, no redundancy, and an error that is invisible once the concrete is poured — makes cantilever reinforcement one of the details most worth checking personally before a pour.\n\n**The backspan requirement** is the other common oversight: the fixing moment at the root must be equilibrated by the adjoining span. Where the backspan is short or lightly loaded, the cantilever can **lift the far support**, and the design must either provide sufficient dead load or physically tie the support down.",
       "difficulty": "easy",
       "tags": [
         "cantilever",
@@ -1192,20 +1192,20 @@
       "chapter": "ACiE05",
       "subchapter": "ACiE0501",
       "marks": 1,
-      "stem": "The proportion of earthquake force transferred to the vertical structural elements is taken as:",
+      "stem": "In a simplified model with three equally stiff vertical seismic-resisting elements, the total lateral earthquake force is shared equally. What fraction is carried by each element?",
       "options": [
-        "1:3",
-        "1:4",
+        "1/3",
+        "1/4",
         "None of these",
-        "1:1"
+        "1/2"
       ],
       "answerIndex": 0,
-      "solution": "**1:3.** The capsule gives the proportion of the earthquake force transferred into the vertical structure as one to three.\n\n> The figure printed in the source is a stacked fraction, which is why it is met in several places written as a bare \"1 3\".",
+      "solution": "**1/3.** With three vertical resisting elements of equal lateral stiffness and equal force sharing, each carries one-third of the total lateral force.",
       "difficulty": "medium",
       "examTip": {
-        "trap": "The ratio is printed as a stacked fraction in the source and is easily read as the two separate numbers 1 and 3.",
-        "trick": "One part to three.",
-        "mnemonic": "**One in three to the vertical elements.**"
+        "trap": "Earthquake-force distribution depends on the system and stiffness; equal shares apply here only because the question explicitly assumes equal stiffness.",
+        "trick": "Three equally stiff elements → one-third of the total force each.",
+        "mnemonic": "Do not treat force-sharing ratios as universal without the structural-system assumptions."
       },
       "verification": {
         "status": "key-corrected",
@@ -1275,13 +1275,13 @@
         "Rigidity",
         "Proof stress"
       ],
-      "answerIndex": 0,
-      "solution": "**proof resilience.** The maximum load a beam can sustain before permanent deformation is called proof resilience.\n\nThis is a recall item from the NEC revision syllabus: the statement is the whole of it, and the other options are real terms from the same chapter, which is exactly why they look plausible.",
+      "answerIndex": 1,
+      "solution": "**Proof load.** The proof load is the maximum load a member can sustain without permanent deformation. Proof resilience is the energy absorbed up to the elastic limit.",
       "difficulty": "medium",
       "examTip": {
-        "trap": "The distractors here are genuine terms from this chapter, so none of them looks obviously wrong — you have to know the specific fact rather than eliminate on sight.",
-        "trick": "Fix the whole statement in memory, not the answer alone: \"The maximum load a beam can sustain before permanent deformation is called proof resilience.\"",
-        "mnemonic": "The maximum load a → proof resilience"
+        "trap": "Proof load is a load; proof resilience is energy.",
+        "trick": "Maximum load without permanent deformation → proof load.",
+        "mnemonic": "Do not confuse the proof load with proof resilience (energy)."
       },
       "verification": {
         "status": "verified"
@@ -1406,20 +1406,20 @@
       "chapter": "ACiE06",
       "subchapter": "ACiE0601",
       "marks": 1,
-      "stem": "The diameter of vent pipe used in VIP latrine:",
+      "stem": "In commonly used VIP-latrine design guidance, the vent pipe minimum internal diameter is:",
       "options": [
-        "70 mm",
-        "40 mm",
+        "75 mm",
+        "100 mm",
         "50 mm",
-        "90 mm"
+        "150 mm"
       ],
-      "answerIndex": 2,
-      "solution": "**50 mm.** The diameter of vent pipe used in VIP latrine is 50 mm.\n\nThis is a recall item from the NEC revision syllabus: the statement is the whole of it, and the other options are real terms from the same chapter, which is exactly why they look plausible.",
+      "answerIndex": 1,
+      "solution": "**100 mm.** Common VIP-latrine design guidance uses a vent pipe with a minimum internal diameter of about 100 mm; local specifications should be checked for project requirements.",
       "difficulty": "medium",
       "examTip": {
-        "trap": "The distractors here are genuine terms from this chapter, so none of them looks obviously wrong — you have to know the specific fact rather than eliminate on sight.",
-        "trick": "Fix the whole statement in memory, not the answer alone: \"The diameter of vent pipe used in VIP latrine is 50 mm.\"",
-        "mnemonic": "The diameter of vent → 50 mm"
+        "trap": "Use the specified design basis: a 50 mm vent is undersized for the commonly used VIP-latrine guidance.",
+        "trick": "Common VIP-latrine vent diameter → minimum 100 mm.",
+        "mnemonic": "Check the local standard where one is specified; the item asks for common guidance."
       },
       "verification": {
         "status": "verified"
@@ -1697,10 +1697,10 @@
       "marks": 1,
       "stem": "Excessive FLUORIDE in drinking water is of concern because it causes:",
       "options": [
-        "Immediate gastrointestinal illness",
-        "Dental fluorosis (mottling of the teeth) and",
-        "Blue baby syndrome in infants",
-        "Skin lesions and keratosis"
+        "Acute nausea and diarrhoea soon after ingestion, even at concentrations normally found in drinking water",
+        "Dental fluorosis (mottling of the teeth) and skeletal fluorosis at higher exposure.",
+        "Methemoglobinemia in infants (blue baby syndrome), usually associated with elevated nitrate levels in water",
+        "Skin lesions and hyperkeratosis after long-term exposure to arsenic-contaminated drinking water"
       ],
       "answerIndex": 1,
       "solution": "**DENTAL FLUOROSIS (mottling of the teeth) and, at higher concentrations and longer exposure, SKELETAL FLUOROSIS** — while a DEFICIENCY of fluoride causes dental caries, so the acceptable range is narrow.\n\n**The dose-response relationship, which is unusual among water quality parameters:**\n\n| Fluoride concentration | Effect |\n|---|---|\n| **Below about 0.5 mg/l** ← | **Increased incidence of DENTAL CARIES (tooth decay) — a deficiency** ← |\n| **0.5 to 1.0 mg/l** ← | **The OPTIMUM — maximum protection against caries with no visible fluorosis** ← |\n| **1.0 to 1.5 mg/l** ← | **The permissible upper range; mild dental mottling may appear** ← |\n| **1.5 to 4 mg/l** ← | **DENTAL FLUOROSIS — brown mottling and pitting of the enamel; permanent and cosmetic** ← |\n| **Above about 4 to 10 mg/l, over years** ← | **SKELETAL FLUOROSIS — the fluoride is deposited in bone, causing stiffness, pain, calcification of ligaments and eventually crippling deformity** ← |\n\n> **THE FACT THAT BOTH TOO LITTLE AND TOO MUCH ARE HARMFUL MAKES FLUORIDE UNIQUE AMONG THE COMMON WATER QUALITY PARAMETERS AND IT IS THE POINT OF THE QUESTION:**\n\n> **For turbidity, arsenic, coliforms and nearly everything else, less is better and zero is ideal.**\n\n> **For fluoride there is an OPTIMUM, and the standard therefore has a lower bound in effect as well as an upper one.**\n\n> **This is why some countries deliberately ADD fluoride to supplies that are deficient — fluoridation — while others must remove it from supplies that have too much: DEFLUORIDATION.**\n\n> **The same element, the same public health objective, and opposite treatment processes, depending only on the source's natural concentration.**\n\n**THE OTHER OPTIONS ARE ALL REAL CONDITIONS AND WORTH DISTINGUISHING:**\n\n| Condition | Cause |\n|---|---|\n| **BLUE BABY SYNDROME (methaemoglobinaemia)** ← | **NITRATE, above about 45 to 50 mg/l — the nitrate is reduced to nitrite in an infant's gut, which converts haemoglobin to methaemoglobin and impairs oxygen transport** ← (option b) |\n| **SKIN LESIONS and KERATOSIS** ← | **ARSENIC — arsenicosis** ← (option c) |\n| **Immediate gastrointestinal illness** ← | **Bacteriological contamination, or an acute chemical dose** ← (option a) |\n| **Discolouration and staining of fittings and laundry** | **IRON and MANGANESE, above 0.3 and 0.1 mg/l** ← |\n| **Dental and skeletal fluorosis** ← | **FLUORIDE — this question** ← |\n\n> **THE NITRATE CONDITION IN THE FIRST ROW DESERVES A NOTE BECAUSE IT SPECIFICALLY THREATENS INFANTS AND NOT ADULTS, which is unusual: an adult's stomach is acidic enough to prevent the bacterial reduction of nitrate to nitrite, and an adult's enzyme system reconverts any methaemoglobin formed.**\n\n> **A young infant's stomach is less acidic and its enzyme system immature, so the reduction proceeds and the methaemoglobin accumulates.**\n\n> **Hence a nitrate concentration entirely harmless to the rest of the household can be dangerous to a bottle-fed baby — and the danger is greatest where the formula is MADE UP with the water, since that is the infant's whole fluid intake.**\n\n> **Nitrate in groundwater usually indicates contamination from sewage, latrines or fertiliser, so a high nitrate reading is also a warning that the well may be bacteriologically contaminated — which makes it doubly significant as an indicator.**\n\n> **THE DEFLUORIDATION METHODS, FOR COMPLETENESS: the NALGONDA technique — coagulation with alum and lime followed by settling — is the cheapest and most widely used in South Asia; activated alumina adsorption, bone char and reverse osmosis are the alternatives.**\n\n> **All of them are more troublesome than the alternative of BLENDING with a low-fluoride source or switching source entirely, which is why the first response to a fluoride problem is always to look for another well rather than to build a treatment plant.**",
@@ -1776,20 +1776,20 @@
       "chapter": "ACiE07",
       "subchapter": "ACiE0701",
       "marks": 1,
-      "stem": "The crop with highest delta among rice, tobacco, wheat and banana:",
+      "stem": "Among millet, rice and wheat, which crop generally has the greatest irrigation delta (depth of water required over the base period)?",
       "options": [
         "Millet",
         "Rice",
-        "All",
+        "Maize",
         "Wheat"
       ],
       "answerIndex": 1,
-      "solution": "**rice.** The crop with highest delta among rice, tobacco, wheat and banana is rice.\n\nThis is a recall item from the NEC revision syllabus: the statement is the whole of it, and the other options are real terms from the same chapter, which is exactly why they look plausible.",
+      "solution": "**Rice.** Among these crops, rice generally has the greatest irrigation delta because it requires a larger depth of water over its base period.",
       "difficulty": "medium",
       "examTip": {
-        "trap": "The distractors here are genuine terms from this chapter, so none of them looks obviously wrong — you have to know the specific fact rather than eliminate on sight.",
-        "trick": "Fix the whole statement in memory, not the answer alone: \"The crop with highest delta among rice, tobacco, wheat and banana is rice.\"",
-        "mnemonic": "The crop with highest → rice"
+        "trap": "“All” was not a meaningful crop choice; compare the named crops and their irrigation demand.",
+        "trick": "Among millet, rice and wheat, rice generally has the greatest delta.",
+        "mnemonic": "Delta is the depth of irrigation water required over the crop base period."
       },
       "verification": {
         "status": "verified"
@@ -2380,10 +2380,10 @@
       "marks": 1,
       "stem": "The maximum moisture content on Bitumen:",
       "options": [
-        "0.15",
-        "0.2%",
-        "0.1%",
-        "0.13"
+        "0.15%",
+        "0.20%",
+        "0.10%",
+        "0.13%"
       ],
       "answerIndex": 1,
       "solution": "**0.2%.** The maximum moisture content on Bitumen is 0.2%.\n\nThis is a recall item from the NEC revision syllabus: the statement is the whole of it, and the other options are real terms from the same chapter, which is exactly why they look plausible.",
@@ -2452,10 +2452,10 @@
       "marks": 1,
       "stem": "The minimum weaving angle in the rotary section:",
       "options": [
-        "25%",
+        "25°",
         "15°",
-        "7 %",
-        "10%"
+        "7°",
+        "10°"
       ],
       "answerIndex": 1,
       "solution": "**15°.** The minimum weaving angle in the rotary section is 15°.\n\nThis is a recall item from the NEC revision syllabus: the statement is the whole of it, and the other options are real terms from the same chapter, which is exactly why they look plausible.",
@@ -2502,7 +2502,7 @@
       "options": [
         "30°",
         "45°",
-        "75%",
+        "75°",
         "90°"
       ],
       "answerIndex": 3,
@@ -2660,15 +2660,15 @@
       "chapter": "AALL10",
       "subchapter": "AALL1001",
       "marks": 1,
-      "stem": "In a reinforcement drawing, the notation '12 T 16 - 200' against a set of bars conventionally means:",
+      "stem": "In a reinforcement drawing, the notation “12 bars, T16, at 200 mm centres” (T denotes high-yield deformed steel) specifies:",
       "options": [
         "12 bars of 200 mm length spaced 16 mm apart",
         "Bars of grade 12 and 16 mm diameter, 200 of them",
         "A total steel area of 1216 mm² at 200 mm spacing",
-        "12 bars of high-yield (deformed) steel, 16 mm diameter, at 200 mm centres"
+        "12 high-yield deformed bars, each 16 mm diameter, at 200 mm centres"
       ],
       "answerIndex": 3,
-      "solution": "**12 bars of high-yield (deformed) steel, 16 mm diameter, at 200 mm centres.**\n\n**The notation decoded:**\n\n| Element | Meaning |\n|---|---|\n| **12** ← | **The NUMBER of bars** ← |\n| **T** ← | **The TYPE — T or H for high-yield deformed, R for plain round mild steel** ← |\n| **16** ← | **The bar DIAMETER in millimetres** ← |\n| **200** ← | **The SPACING, centre to centre, in millimetres** ← |\n| **A bar MARK number is usually added** ← | **Cross-referencing to the bar bending schedule** ← |\n\n> **THE ORDER — NUMBER, TYPE, DIAMETER, SPACING — IS THE CONVENTION TO HOLD AND IT IS CONSISTENT ACROSS BRITISH AND INDIAN PRACTICE, which is what makes the notation readable without a legend.**\n\n> **Some conventions write the spacing with a preceding symbol, as '12T16-200' or '12T16 @ 200 c/c', and the meaning is identical.**\n\n> **Where a bar is not repeated at a spacing — a single bar, or a group whose positions are shown individually — the spacing is omitted.**\n\n> **So '4T25' means four 25 mm high-yield bars whose positions the drawing shows, which is the usual notation for main bars in a beam or column.**\n\n**THE BAR BENDING SCHEDULE IS THE DOCUMENT THAT MAKES THE DRAWING BUILDABLE AND IT DESERVES DESCRIPTION:**\n\n| Column | Content |\n|---|---|\n| **Bar MARK** ← | **A unique reference, matched to the drawing** ← |\n| **Type and size** ← | ← |\n| **Number of members, and number of bars in each** ← | ← |\n| **Total number** ← | ← |\n| **Length of each bar** ← | **The CUTTING length, which differs from the drawn length** ← |\n| **Shape code and bending dimensions** ← | **A standard code identifying the bend geometry** ← |\n| **Total length and mass** ← | **From which the steel is ordered and paid** ← |\n\n> **THE FIFTH ROW CONTAINS A SUBTLETY THAT CAUSES REAL ERRORS AND IT IS WORTH SPELLING OUT: the CUTTING length of a bent bar is not the sum of the dimensions shown on the drawing.**\n\n> **Steel stretches slightly on the outside of a bend and compresses on the inside, so the neutral length round a bend is less than the sum of the two straight legs projected to their intersection.**\n\n> **The difference is the BEND DEDUCTION or bend allowance, and standard tables give it for each shape code and bar size.**\n\n> **Ignoring it produces bars cut systematically too long — which wastes steel, and which is why the bending schedule and not the drawing is the document the bar bender works from.**\n\n> **THE BAR MARK SYSTEM IN THE FIRST ROW IS THE MECHANISM THAT MAKES A LARGE JOB MANAGEABLE AND IT IS WORTH APPRECIATING: every bar type on the job has a unique mark.**\n\n> **The mark appears on the drawing, in the schedule, on the label tied to the bundle delivered to site, and in the fixing instructions.**\n\n> **So a steel fixer can find the right bundle for the right location without interpreting the drawing's geometry at all.**\n\n> **That traceability is what allows reinforcement to be cut and bent off site, delivered in sequence and fixed rapidly — and a job where the marks are inconsistent between the drawing and the schedule loses all of that benefit and reverts to cutting and bending on site by measurement, which is slower and far more error-prone.**",
+      "solution": "**12 high-yield deformed bars, each 16 mm diameter, at 200 mm centres.**\n\n**The notation decoded:**\n\n| Element | Meaning |\n|---|---|\n| **12** ← | **The NUMBER of bars** ← |\n| **T** ← | **The TYPE — T or H for high-yield deformed, R for plain round mild steel** ← |\n| **16** ← | **The bar DIAMETER in millimetres** ← |\n| **200** ← | **The SPACING, centre to centre, in millimetres** ← |\n| **A bar MARK number is usually added** ← | **Cross-referencing to the bar bending schedule** ← |\n\n> **THE ORDER — NUMBER, TYPE, DIAMETER, SPACING — IS THE CONVENTION TO HOLD AND IT IS CONSISTENT ACROSS BRITISH AND INDIAN PRACTICE, which is what makes the notation readable without a legend.**\n\n> **Some conventions write the spacing with a preceding symbol, as '12T16-200' or '12T16 @ 200 c/c', and the meaning is identical.**\n\n> **Where a bar is not repeated at a spacing — a single bar, or a group whose positions are shown individually — the spacing is omitted.**\n\n> **So '4T25' means four 25 mm high-yield bars whose positions the drawing shows, which is the usual notation for main bars in a beam or column.**\n\n**THE BAR BENDING SCHEDULE IS THE DOCUMENT THAT MAKES THE DRAWING BUILDABLE AND IT DESERVES DESCRIPTION:**\n\n| Column | Content |\n|---|---|\n| **Bar MARK** ← | **A unique reference, matched to the drawing** ← |\n| **Type and size** ← | ← |\n| **Number of members, and number of bars in each** ← | ← |\n| **Total number** ← | ← |\n| **Length of each bar** ← | **The CUTTING length, which differs from the drawn length** ← |\n| **Shape code and bending dimensions** ← | **A standard code identifying the bend geometry** ← |\n| **Total length and mass** ← | **From which the steel is ordered and paid** ← |\n\n> **THE FIFTH ROW CONTAINS A SUBTLETY THAT CAUSES REAL ERRORS AND IT IS WORTH SPELLING OUT: the CUTTING length of a bent bar is not the sum of the dimensions shown on the drawing.**\n\n> **Steel stretches slightly on the outside of a bend and compresses on the inside, so the neutral length round a bend is less than the sum of the two straight legs projected to their intersection.**\n\n> **The difference is the BEND DEDUCTION or bend allowance, and standard tables give it for each shape code and bar size.**\n\n> **Ignoring it produces bars cut systematically too long — which wastes steel, and which is why the bending schedule and not the drawing is the document the bar bender works from.**\n\n> **THE BAR MARK SYSTEM IN THE FIRST ROW IS THE MECHANISM THAT MAKES A LARGE JOB MANAGEABLE AND IT IS WORTH APPRECIATING: every bar type on the job has a unique mark.**\n\n> **The mark appears on the drawing, in the schedule, on the label tied to the bundle delivered to site, and in the fixing instructions.**\n\n> **So a steel fixer can find the right bundle for the right location without interpreting the drawing's geometry at all.**\n\n> **That traceability is what allows reinforcement to be cut and bent off site, delivered in sequence and fixed rapidly — and a job where the marks are inconsistent between the drawing and the schedule loses all of that benefit and reverts to cutting and bending on site by measurement, which is slower and far more error-prone.**",
       "difficulty": "medium",
       "tags": [
         "reinforcement notation",
@@ -2683,9 +2683,9 @@
         "checkedOn": "2026-09-11"
       },
       "examTip": {
-        "trick": "**Number, Type, diameter, spacing** — 12 bars, T (high-yield deformed), 16 mm, at 200 mm centres.",
-        "trap": "**T or H = high-yield deformed; R = plain round mild steel** — the letter is the grade, not a dimension.",
-        "mnemonic": "**Cutting length ≠ sum of the drawn dimensions** — the bend deduction makes it shorter, which is why benders work from the schedule, not the drawing."
+        "trick": "12 bars, T16, at 200 mm centres → twelve 16 mm high-yield bars spaced at 200 mm.",
+        "trap": "The expanded notation states the bar count, type, diameter and centre-to-centre spacing.",
+        "mnemonic": "T identifies the bar type; 16 is diameter in millimetres and 200 is centre-to-centre spacing."
       }
     },
     {

@@ -186,7 +186,7 @@
   {
     "id": "QR-ACiE03-024",
     "chapter": "ACiE03",
-    "fact": "The pressure at a point in a fluid will not be same in all directions when the fluid is viscous and moving.",
+    "fact": "Pressure at a point is scalar; in moving viscous flow the total stress tensor may also contain viscous shear and normal-stress components.",
     "verification": {
       "status": "verified"
     }
@@ -258,7 +258,7 @@
   {
     "id": "QR-ACiE03-033",
     "chapter": "ACiE03",
-    "fact": "Momentum principle is not applicable to venturi meter.",
+    "fact": "Venturimeter discharge is conventionally derived using Bernoulli and continuity; momentum remains applicable to a control-volume analysis.",
     "verification": {
       "status": "verified"
     }
@@ -306,7 +306,7 @@
   {
     "id": "QR-ACiE03-039",
     "chapter": "ACiE03",
-    "fact": "Bernoulli equation is not to be used for viscous flow.",
+    "fact": "The ideal Bernoulli equation applies when viscous losses are negligible; for real viscous flow use the energy equation with head-loss terms.",
     "verification": {
       "status": "verified"
     }
@@ -314,7 +314,7 @@
   {
     "id": "QR-ACiE03-040",
     "chapter": "ACiE03",
-    "fact": "Coefficient of friction for laminar flow is f = 16/Re.",
+    "fact": "For fully developed laminar circular-pipe flow, Darcy friction factor `f_D=64/Re` (Fanning factor `f_F=16/Re`).",
     "verification": {
       "status": "verified"
     }
@@ -362,7 +362,7 @@
   {
     "id": "QR-ACiE03-046",
     "chapter": "ACiE03",
-    "fact": "The kinematic similarity between model and prototype is similarity of discharge and streamline pattern.",
+    "fact": "Kinematic similarity requires corresponding points to have similar motion: velocity/acceleration ratios are constant and streamlines geometrically similar.",
     "verification": {
       "status": "verified"
     }
@@ -506,15 +506,7 @@
   {
     "id": "QR-ACiE03-064",
     "chapter": "ACiE03",
-    "fact": "In case of open channel flow, at critical depth, the discharge is maximum for a given specific energy.",
-    "verification": {
-      "status": "verified"
-    }
-  },
-  {
-    "id": "QR-ACiE03-065",
-    "chapter": "ACiE03",
-    "fact": "At critical depth of flow of water in open channels, the specific energy is minimum.",
+    "fact": "For a given discharge, specific energy in an open channel is minimum at critical depth.",
     "verification": {
       "status": "verified"
     }
@@ -794,7 +786,7 @@
   {
     "id": "QR-ACiE03-100",
     "chapter": "ACiE03",
-    "fact": "The hydraulic grade line HGL in pipe flow is always above the centre line of pipe.",
+    "fact": "HGL is elevation head plus pressure head; it may lie below the pipe centreline under sub-atmospheric pressure (e.g. siphon conditions).",
     "verification": {
       "status": "verified"
     }
@@ -810,7 +802,7 @@
   {
     "id": "QR-ACiE03-102",
     "chapter": "ACiE03",
-    "fact": "The form factor of a channel section is given by multiplying the square root of hydraulic depth and basin Area",
+    "fact": "Hydraulic depth is `D=A/T` (area/top width); Froude number is `Fr=V/√(gD)`.",
     "verification": {
       "status": "verified"
     }
@@ -834,7 +826,7 @@
   {
     "id": "QR-ACiE03-105",
     "chapter": "ACiE03",
-    "fact": "The continuity equation is valid for a steady, 2D, incompressible flow.",
+    "fact": "Continuity expresses mass conservation; for incompressible flow `∇·u=0` (in 2-D, `∂u/∂x+∂v/∂y=0`).",
     "verification": {
       "status": "verified"
     }
@@ -850,7 +842,7 @@
   {
     "id": "QR-ACiE03-107",
     "chapter": "ACiE03",
-    "fact": "When a block of ice floating on water in a container melts, the level of water in the container is remains the same.",
+    "fact": "When floating ice melts in a water-filled vessel, the water level remains unchanged (neglecting density/temperature effects).",
     "verification": {
       "status": "verified"
     }
@@ -1074,7 +1066,7 @@
   {
     "id": "QR-ACiE03-135",
     "chapter": "ACiE03",
-    "fact": "In a fully rough turbulent pipe flow, the Darcy friction factor (f) depends on both Reynolds number and relative roughness.",
+    "fact": "In fully rough turbulent flow, Darcy friction factor depends on relative roughness `ε/D` and is independent of Reynolds number.",
     "verification": {
       "status": "verified"
     }
@@ -1112,14 +1104,6 @@
     }
   },
   {
-    "id": "QR-ACiE03-140",
-    "chapter": "ACiE03",
-    "fact": "A piece of ice is floating in a glass vessel filled with water. The level of water in the vessel remains the change when the ice melts.",
-    "verification": {
-      "status": "verified"
-    }
-  },
-  {
     "id": "QR-ACiE03-141",
     "chapter": "ACiE03",
     "fact": "Discharge loss at the end of an open channel spillway and butterfly valve is KV²/2g.",
@@ -1139,14 +1123,6 @@
     "id": "QR-ACiE03-143",
     "chapter": "ACiE03",
     "fact": "Water flows steadily down in a vertical pipe of constant cross-section. Neglecting friction according to Bernoulli's equation, pressure decreases with height.",
-    "verification": {
-      "status": "verified"
-    }
-  },
-  {
-    "id": "QR-ACiE03-144",
-    "chapter": "ACiE03",
-    "fact": "Coefficient of friction in laminar flow is f = 16/Re.",
     "verification": {
       "status": "verified"
     }

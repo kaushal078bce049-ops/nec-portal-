@@ -585,7 +585,7 @@
         "Bituminous macadam"
       ],
       "answerIndex": 0,
-      "solution": "**Crack filling** (and stopping leaks).\n\nPlastic bitumen is bitumen blended with a thinner and a **filler** such as slate dust or asbestos, which gives it a stiff, putty-like body that stays where it is placed. That makes it right for filling cracks in masonry and concrete, sealing joints and stopping leaks — and, in pavements, for **crack sealing**.\n\nContrast the other bituminous applications:\n\n| Product / use | What it is for |\n|---|---|\n| **Plastic bitumen** | **Filling cracks, sealing joints, stopping leaks** |\n| Tack coat | Thin bitumen sprayed to bond a new bituminous layer to an existing one |\n| Prime coat | Low-viscosity bitumen sprayed to seal and bind a granular base before surfacing |\n| Blown / oxidised bitumen | Roofing felt, pipe coating, joint filler |\n| Cutback / emulsion | Cold-weather and patch work |\n\nSo both the pavement question (\"primarily used for sealing cracks in asphalt pavement\") and the materials question (\"plastic bitumen is used for\") resolve to crack filling.",
+      "solution": "**Crack filling** (and stopping leaks).\n\nPlastic bitumen is bitumen blended with a thinner and an inert mineral filler such as slate dust or limestone powder, which gives it a stiff, putty-like body that stays where it is placed. That makes it right for filling cracks in masonry and concrete, sealing joints and stopping leaks — and, in pavements, for **crack sealing**.\n\nContrast the other bituminous applications:\n\n| Product / use | What it is for |\n|---|---|\n| **Plastic bitumen** | **Filling cracks, sealing joints, stopping leaks** |\n| Tack coat | Thin bitumen sprayed to bond a new bituminous layer to an existing one |\n| Prime coat | Low-viscosity bitumen sprayed to seal and bind a granular base before surfacing |\n| Blown / oxidised bitumen | Roofing felt, pipe coating, joint filler |\n| Cutback / emulsion | Cold-weather and patch work |\n\nSo both the pavement question (\"primarily used for sealing cracks in asphalt pavement\") and the materials question (\"plastic bitumen is used for\") resolve to crack filling.",
       "difficulty": "medium",
       "tags": [
         "bitumen",
@@ -2304,7 +2304,7 @@
       "marks": 1,
       "stem": "The Bowditch rule for balancing a closed traverse assumes that the errors in:",
       "options": [
-        "Linear measurement only are significant",
+        "Bowditch distributes angular misclosure only, in proportion to each line’s length",
         "Linear and angular measurements are of the same order of accuracy",
         "Angular measurement only are significant",
         "Neither linear nor angular measurement occur"
@@ -2739,7 +2739,7 @@
       "marks": 1,
       "stem": "A bar bending schedule gives:",
       "options": [
-        "The sequence in which concreting is to be carried out",
+        "The bar marks, bar quantities and concrete pour sequence for each structural element",
         "The rate per quintal of reinforcement steel",
         "The total cost of the reinforcement in a structure",
         "The shape, size, number, length and bending details of every bar"
@@ -3091,7 +3091,7 @@
       "marks": 1,
       "stem": "In levelling, the HEIGHT OF INSTRUMENT (collimation) method and the RISE AND FALL method differ in that the rise and fall method:",
       "options": [
-        "Requires fewer staff readings to be taken in the field",
+        "It reduces the field observations needed while checking the final reduced level",
         "Provides a complete arithmetic check on every intermediate sight",
         "Can be used only where the ground is level",
         "Does not require a benchmark of known elevation"
@@ -3125,7 +3125,7 @@
       "stem": "In preparing a detailed estimate, the CENTRE LINE METHOD of measuring quantities for a building's foundation, walls and plinth is preferred over the long wall–short wall method chiefly because it:",
       "options": [
         "Gives a larger quantity, providing a margin for wastage",
-        "Can only be applied to buildings with a single room",
+        "It measures each wall independently and avoids corrections at wall junctions",
         "Does not require the wall thicknesses to be known",
         "Uses a single total centre-line length multiplied by the cross-sectional area at each level"
       ],

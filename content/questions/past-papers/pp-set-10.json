@@ -238,7 +238,7 @@
       "stem": "When is duty maximum?",
       "options": [
         "Highest in the field and lowest at the head of the main canal",
-        "Highest in the field and lowest at the head of the main capital",
+        "Highest in the field and highest at the head of the main canal",
         "Lowest in the field and Highest at the head of the main canal",
         "Both a and c"
       ],
@@ -366,7 +366,7 @@
       "stem": "Formula of flexure equation?",
       "options": [
         "M/I = σ/y",
-        "M/k = /y",
+        "M/I = σ/(2y)",
         "M/I = σ/2y",
         "All of the above"
       ],
@@ -464,7 +464,7 @@
         "220 mm",
         "320 mm",
         "420 mm",
-        "520 m"
+        "520 mm"
       ],
       "answerIndex": 1,
       "solution": "**320 mm.**\n\n**Working.**\n\n> **For a U-shaped hook (180° bend), the MAXIMUM anchorage length = 16 D**\n> **= 16 × 20 = 320 mm** ✓\n\n**The anchorage values for standard hooks and bends (IS 456):**\n\n| Detail | Anchorage value |\n|---|---|\n| **U-bend (180° hook)** | **16 D — the MAXIMUM** |\n| **90° bend** | **8 D** |\n| **45° bend** | **4 D** |\n| Each 45° of turn | **+4 D**, up to the 16 D ceiling |\n\n> **The rule is 4D per 45° of turn, capped at 16D** — which makes the whole table one relation rather than four separate facts.\n\n> **The word \"MAXIMUM\" in the question points to the 180° U-bend**, which is the largest value obtainable.\n\n**What anchorage is FOR:**\n\n> **A bar can only carry the force the calculation assumes if it is ANCHORED well enough to develop that force.**\n\n> **Development length L_d = φ σ_s/(4 τ_bd)** is the **straight** length needed to transfer the bar's full force into the concrete by bond.\n\n> **A hook provides an equivalent anchorage in a much shorter physical space**, which is why hooks exist at all: **at a support there is rarely room for a full straight development length.**\n\n**How a bend anchors:**\n\n| Mechanism | Note |\n|---|---|\n| **BEARING of the bend against the concrete inside it** | **The dominant mechanism** |\n| Additional bond along the bent length | Secondary |\n| Mechanical interlock | — |\n\n> **Because the resistance comes mainly from BEARING, the concrete inside the bend must be sound** — and that is why **minimum bend radii** are specified.\n\n> **Too tight a bend crushes the concrete inside it and splits the cover.**\n\n**Minimum internal bend diameters (IS 2502):**\n\n| Bar type | Minimum |\n|---|---|\n| **Mild steel** | **2 D** for hooks |\n| **Deformed (HYSD)** | **4 D** for bends, larger for hooks |\n\n> **HYSD bars need larger radii** because they are stronger and less ductile — bending them too tightly can **crack the bar itself.**\n\n**Where anchorage is critical:**\n\n| Location | Note |\n|---|---|\n| **At simple supports** | Bars must be anchored **beyond the face** — a common detailing failure |\n| **Curtailment points** | A bar must extend a development length beyond where it is no longer needed |\n| **Laps** | Lap length typically **L_d or greater** |\n| **Beam–column joints** | Especially critical under seismic loading |\n\n> **A bar that cannot develop its stress is not carrying the force the calculation assumed** — one of the commonest failures in reinforced concrete detailing, and **invisible once the concrete is poured.**\n\n**And the seismic dimension:**\n\n> **Anchorage into a joint must develop the bar's full YIELD strength**, because the design relies on the bar **yielding** rather than pulling out.\n\n> **A pull-out failure is brittle and sudden; a yielding bar is ductile and gives warning.** The whole capacity-design philosophy depends on the anchorage being **stronger than the bar.**\n\n> **The companion seismic rule: ties must have 135° hooks**, because a **90° hook opens out the moment the cover spalls** — which is precisely when the tie is needed.",
@@ -619,7 +619,7 @@
       "chapter": "ACiE04",
       "subchapter": "ACiE0405",
       "marks": 1,
-      "stem": "When a train moves on a simply supported beam, the BM is maximum:",
+      "stem": "A single point load moves across a simply supported beam. At which location is the absolute maximum bending moment?",
       "options": [
         "At end",
         "At center",
@@ -1037,13 +1037,13 @@
       "marks": 1,
       "stem": "Tensile strength of reinforcement in RCC is reduced by:",
       "options": [
-        "15% as FOS for limit state method for steel is 1.15, design strength is σ/1.15",
-        "25% as FOS for limit state method for steel is 1.15, design strength is σ/1.15",
-        "35% as FOS for limit state method for steel is 1.15, design strength is σ/1.15",
-        "15% as FOS for limit state method for steel is 1.15, design strength is σ/2.25"
+        "13.04% because 1 − 1/1.15 = 0.1304",
+        "15% because the design strength is approximately 0.85fy",
+        "25% because the design strength is 0.75fy",
+        "35% because the design strength is 0.65fy"
       ],
       "answerIndex": 0,
-      "solution": "**15%, because the partial safety factor for steel is 1.15 and the design strength is σ/1.15.**\n\n**Working:**\n\n> **Design strength = f_y/1.15 = 0.87 f_y**\n>\n> **So the strength is reduced to 87% of characteristic — a reduction of about 13%**, which the source rounds to **15%** in describing the factor of 1.15.\n\n> **The 0.87 f_y is the number that appears in every reinforced concrete calculation**, and it comes directly from **1/1.15.**\n\n**Reading the options carefully:**\n\n| Option | Percentage | Divisor | Verdict |\n|---|---|---|---|\n| **(a)** | **15%** | **1.15** | **✓ Consistent** |\n| (b) | 25% | 1.15 | **Inconsistent** — 1.15 does not give 25% |\n| (c) | 35% | 1.15 | Inconsistent |\n| (d) | 15% | **2.25** | **Percentage right, divisor WRONG** |\n\n> **Options (b) and (c) state a percentage that contradicts the divisor they themselves quote**, and **(d) keeps the right percentage but corrupts the divisor.**\n\n> **Only (a) is internally consistent** — which means the question can be answered by checking each option against itself, without recalling the code.\n\n**The two material partial safety factors:**\n\n| Material | γ_m | Design strength |\n|---|---|---|\n| **Concrete** | **1.5** | **0.67 f_ck/1.5 = 0.447 f_ck** |\n| **Steel** | **1.15** | **0.87 f_y** |\n\n> **Concrete carries the LARGER factor because its strength is far more VARIABLE** — it is made on site, cured by whoever is there, and its strength depends on workmanship.\n\n> **Steel is manufactured under factory control and arrives with a mill certificate**, so 1.15 suffices.\n\n> **Each quantity is factored according to how well it is KNOWN** — that is the whole principle of limit state design, and it is more rational than working stress design's single global factor.\n\n**Note the separate 0.67 applied to concrete:**\n\n> **It accounts for the difference between the CUBE strength and the strength of concrete in a real flexural member under SUSTAINED load** — a distinct effect from variability, and worth keeping separate from the 1.5.\n\n**Where 0.87 f_y appears:**\n\n| Calculation | Use |\n|---|---|\n| **Tensile force in a beam** | **T = 0.87 f_y A_st** |\n| **Moment capacity** | **M_u = 0.87 f_y A_st (d − 0.42 x_u)** |\n| **Shear reinforcement** | V_us = 0.87 f_y A_sv d/s_v |\n| **Development length** | **L_d = φ(0.87f_y)/(4τ_bd)** |\n\n> **Together with 0.36 and 0.42 — the stress block's compressive force coefficient and centroid — the number 0.87 carries the whole of singly reinforced beam design.**\n\n**And the load factors, for the other half of the picture:**\n\n> **1.5 DL + 1.5 LL**; **1.2(DL + LL + WL)** for three loads; and **0.9 DL + 1.5 WL** where dead load **STABILISES.**\n\n> **Loads are factored UP and strengths DOWN**, each by how well it is known — and **the 0.9 DL case is the one most often forgotten**, though it is what exposes overturning and uplift failures.",
+      "solution": "**13.04%.** Under IS 456, design strength of reinforcement is fy/1.15 = 0.8696fy. The reduction from characteristic yield strength is 1 − 1/1.15 = 0.1304, or approximately 13.04% (13%), not 15%.",
       "difficulty": "medium",
       "tags": [
         "partial safety factor",
@@ -1057,9 +1057,9 @@
         "checkedOn": "2026-08-29"
       },
       "examTip": {
-        "trick": "**Check each option against ITSELF.** Options (b) and (c) quote a percentage that contradicts the divisor 1.15 they themselves state; (d) has the right percentage with a corrupted divisor. Only (a) is consistent.",
-        "trap": "**Concrete's factor is 1.5, steel's is 1.15** — concrete is **site-made and variable**, steel is **factory-controlled**. And the separate **0.67** on concrete is a different effect (cube vs sustained in-member strength).",
-        "mnemonic": "**0.87 f_y = f_y/1.15** appears in every RC calculation. With **0.36** (compressive force) and **0.42** (stress block centroid), those three numbers carry singly reinforced beam design."
+        "trick": "Compute the reduction as 1 - 1/1.15 = 0.1304, then convert to a percentage.",
+        "trap": "Do not confuse the steel partial safety factor 1.15 with the percentage reduction itself.",
+        "mnemonic": "fy/1.15 is approximately 0.87fy, so the reduction is about 13%."
       }
     },
     {
@@ -1166,12 +1166,12 @@
       "stem": "Minimum width of toilet door is:",
       "options": [
         "750 mm Residential",
-        "450 mm Residential",
-        "350 mm Residential",
-        "100 mm Residential"
+        "700 mm Residential",
+        "800 mm Residential",
+        "900 mm Residential"
       ],
       "answerIndex": 0,
-      "solution": "**750 mm** for a residential toilet.\n\n> **The other three options can be discarded on physical grounds alone**: **450 mm, 350 mm and especially 100 mm are too narrow for a person to pass through.**\n\n> **A 100 mm door is absurd** — narrower than a hand span — and its presence signals that the question rewards a sanity check rather than recall.\n\n**Typical minimum door widths:**\n\n| Door | Minimum width |\n|---|---|\n| **Main entrance** | **900 – 1200 mm** |\n| Internal room | 750 – 900 mm |\n| **Toilet / bathroom** | **750 mm** |\n| **Wheelchair accessible** | **900 mm** |\n\n> **And minimum heights: 2000–2100 mm** for all of them.\n\n**Why the toilet door is the narrowest:**\n\n> **It carries the least traffic and needs to admit only one person** — so it is the sensible place to economise on space in a constrained plan.\n\n> **But it cannot go below about 750 mm**, because that is roughly the width required for a person to pass comfortably, and because **emergency access matters**: a person taken ill in a bathroom must be reachable.\n\n> **That accessibility argument is why the dimension is a code minimum rather than a matter of preference**, and why **wheelchair access requires 900 mm.**\n\n**The related room requirements** (NBC / typical building bye-laws):\n\n| Space | Minimum |\n|---|---|\n| **Habitable room area** | **9.5 m²** (one room), 7.5 m² (others) |\n| **Habitable room width** | **2.4 m** |\n| **Ceiling height** | **2.4 m** |\n| **Kitchen area** | **3.3 – 5.0 m²** |\n| **Bathroom / WC area** | **1.1 – 2.8 m²** |\n| **Staircase width** | **0.75 – 1.0 m** residential |\n| **Riser / tread** | **≤ 190 mm / ≥ 250 mm** |\n\n> **The riser-and-tread rule of thumb is worth carrying: 2R + T ≈ 600 mm**, which produces a comfortable stair — and a stair that violates it feels wrong to climb however correct each dimension is individually.\n\n**Why these minima exist at all:**\n\n| Purpose | Note |\n|---|---|\n| **Health** | Light, ventilation, space per person |\n| **SAFETY** | **Escape in an emergency** — the width of an exit determines how fast a building can be cleared |\n| **Accessibility** | Wheelchair and mobility access |\n| Amenity | Basic usability |\n\n> **The escape argument is why door and stair widths are regulated more strictly than room sizes** — a narrow room is uncomfortable, but a narrow exit is dangerous.\n\n**And the ventilation and lighting requirements** that accompany them: **openings of at least 10% of the floor area for light and 5% for ventilation** in a habitable room, with a **toilet requiring either a window or mechanical extraction.**",
+      "solution": "**750 mm** for a residential toilet door. The alternative widths are plausible comparators, so the required standard dimension—not elimination by basic physical plausibility—is decisive.",
       "difficulty": "easy",
       "tags": [
         "door width",
@@ -1185,9 +1185,9 @@
         "checkedOn": "2026-08-29"
       },
       "examTip": {
-        "trick": "**Sanity-check the physical dimension.** 450, 350 and especially **100 mm** are too narrow for a person to pass — the last is narrower than a hand span. Only 750 mm is plausible.",
-        "trap": "The toilet door is the **narrowest** door in a house because it carries least traffic — but it cannot go below ~750 mm, because **emergency access** to someone taken ill inside must be possible.",
-        "mnemonic": "**Stair rule of thumb: 2R + T ≈ 600 mm** gives a comfortable flight. And **escape width is regulated more strictly than room size** — a narrow room is uncomfortable, a narrow exit is dangerous."
+        "trick": "Memorize the stated minimum residential toilet-door width rather than relying on implausible alternatives.",
+        "trap": "All options are physically plausible; use the relevant building standard.",
+        "mnemonic": "Residential toilet door: 750 mm."
       }
     },
     {
@@ -1679,7 +1679,7 @@
       "options": [
         "Conducting impact assessment and contingency planning",
         "Setting criteria for the project",
-        "Raising funds",
+        "Defining the study area, likely impacts, and alternatives to be assessed",
         "All of the above"
       ],
       "answerIndex": 0,
@@ -1698,9 +1698,9 @@
         "checkedOn": "2026-08-29"
       },
       "examTip": {
-        "trick": "**Scoping DEFINES the study; it does not carry it out.** Its output is a **Terms of Reference**. Conducting the impact assessment is what that ToR then commissions.",
-        "trap": "**Option (c) is also outside scoping** — the item is imperfectly framed. (a) is keyed because it names a specific *later stage* of the EIA process, which is the intended discrimination.",
-        "mnemonic": "**SCREENING asks WHETHER a study is needed; SCOPING asks WHAT it should contain.** And **MONITORING** is the stage most neglected — an EIA never checked against outcomes is a document, not a safeguard."
+        "trick": "Scoping defines the study area, likely impacts and alternatives; conducting the impact assessment comes later.",
+        "trap": "Do not confuse setting the scope with carrying out the assessment or raising project funds.",
+        "mnemonic": "Scoping defines what to assess; the assessment does it."
       }
     },
     {
@@ -2386,12 +2386,12 @@
       "stem": "If the radius of a horizontal curve is 120 m, calculate the safe allowable speed.",
       "options": [
         "50 kmph",
-        "60 kmph",
+        "57.9 km/h",
         "70 kmph",
         "80 kmph"
       ],
       "answerIndex": 1,
-      "solution": "**60 km/h.**\n\n**The governing relation:**\n\n> **R = V²/(127(e + f))**, so **V = √(127 R (e + f))**\n\n| Term | Value used |\n|---|---|\n| **e** | **0.07** — maximum superelevation in plain terrain |\n| **f** | **0.15** — the standard lateral friction coefficient |\n| **e + f** | **0.22** |\n\n**Working:**\n\n> **V² = 127 × 120 × 0.22 = 3352.8**\n>\n> **V = √3352.8 = 57.9 km/h**\n>\n> **Rounded to the nearest standard design speed: 60 km/h** ✓\n\n**Where the 127 comes from** — worth knowing, because it is the only awkward number in the formula:\n\n> **The mechanics give R = v²/(g(e + f))** with **v in m/s.**\n>\n> **Converting to km/h: v = V/3.6, so v² = V²/12.96.**\n>\n> **R = V²/(12.96 × 9.81 × (e+f)) = V²/(127.1(e+f))** ✓\n\n> **127 = 3.6² × 9.81.** It is a unit conversion, not a physical constant — which is why it disappears if the calculation is done in m/s.\n\n**The two design values, and why they are what they are:**\n\n| Parameter | Value | Reason |\n|---|---|---|\n| **e_max (plain and rolling)** | **7%** | Higher would be unsafe for **slow or stationary** vehicles, which could slide inward or overturn |\n| **e_max (hilly, not snow-bound)** | **10%** | Speeds are lower, so the risk to slow vehicles is smaller |\n| **e_max (snow-bound)** | **7%** | **Ice destroys the friction that a steep cross-fall relies on** |\n| **f** | **0.15** | A **conservative** value — actual tyre–road friction is far higher, but it must hold on a **wet, worn, poorly maintained** surface |\n\n> **The limit on superelevation is set by the SLOW vehicle, not the fast one** — which is counter-intuitive and worth holding on to. **A vehicle stopped on a steeply banked curve in the wet has nothing but friction holding it from sliding down the slope.**\n\n> **And f = 0.15 is deliberately low.** Design must be safe for the worst tyre on the worst surface in the rain, not for a new car on dry asphalt.\n\n**The three-step design procedure** in practice (IRC):\n\n> **Step 1 — assume the full speed is taken by superelevation alone at 75% of design speed: e = V²/(225R).**\n>\n> **Step 2 — if e exceeds 7%, cap it at 7% and check that friction can take the rest.**\n>\n> **Step 3 — if friction is inadequate, RESTRICT THE SPEED.**\n\n> **Note the 225 in step 1: it is 127 ÷ 0.75²**, the same constant adjusted for designing at three-quarters of the full speed — an allowance for slow-moving vehicles that the simple formula ignores.\n\n**The other provisions that go with the curve** — all needed together:\n\n| Provision | Formula |\n|---|---|\n| **Superelevation** | **e = V²/(225R)**, capped at e_max |\n| **Extra widening** | **nl²/(2R) + V/(9.5√R)** |\n| **Transition length** | **GREATEST of three criteria** |\n| **Grade compensation** | **(30 + R)/R %**, max **75/R** |\n| **Set-back for sight distance** | Clearance on the inside of the curve |\n\n> **A transition curve (a spiral or clothoid) is needed so the radius changes GRADUALLY**, allowing the superelevation to be introduced and the centrifugal force to build up progressively. **An abrupt change from straight to circular arc would require an instantaneous steering input, which no driver can supply.**",
+      "solution": "**57.9 km/h (approximately).** Using V = √[127R(e + f)] with R = 120 m, e = 0.07, and f = 0.15: V = √[127 × 120 × 0.22] = √3352.8 ≈ 57.9 km/h. Option B gives the calculated safe allowable speed.",
       "difficulty": "medium",
       "tags": [
         "safe speed",
@@ -2405,9 +2405,9 @@
         "checkedOn": "2026-08-29"
       },
       "examTip": {
-        "trick": "**V = √(127 R (e + f))** with e = 0.07 and f = 0.15. Here √(127 × 120 × 0.22) = √3352.8 = 57.9, rounded to the standard design speed **60 km/h**.",
-        "trap": "**127 = 3.6² × 9.81 — a UNIT CONVERSION, not a physical constant.** It vanishes entirely if the calculation is done in m/s rather than km/h.",
-        "mnemonic": "**e_max is limited by the SLOW vehicle, not the fast one** — a car stopped on a steep banked curve in the wet has only friction holding it. And f = 0.15 is deliberately low: worst tyre, worst surface, rain."
+        "trick": "Substitute the stated radius, superelevation, and lateral-friction factor into V = √[127R(e + f)].",
+        "trap": "Do not round a calculated speed up to a higher listed value that exceeds the safe limit.",
+        "mnemonic": "For these inputs, V ≈ 57.9 km/h."
       }
     },
     {
@@ -2735,7 +2735,7 @@
       "chapter": "ACiE03",
       "subchapter": "ACiE0304",
       "marks": 1,
-      "stem": "In the Darcy–Weisbach equation h_f = fLV²/(2gD), if the diameter of a pipe is halved while the discharge remains the same, the head loss will become:",
+      "stem": "In the Darcy–Weisbach equation h_f = fLV²/(2gD), if the diameter of a pipe is halved while the discharge remains the same and the Darcy friction factor remains constant, the head loss will become:",
       "options": [
         "4 times",
         "32 times",

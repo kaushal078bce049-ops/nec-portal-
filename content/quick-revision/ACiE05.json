@@ -18,7 +18,7 @@
   {
     "id": "QR-ACiE05-003",
     "chapter": "ACiE05",
-    "fact": "In roof truss, the value of snow load is taken as 2.5 N/m².",
+    "fact": "If the adopted design value is 2.5 kN/m², state `2.5 kN/m²` (not N/m²); actual design must use the applicable NBC/site snow load.",
     "verification": {
       "status": "verified"
     }
@@ -290,7 +290,7 @@
   {
     "id": "QR-ACiE05-037",
     "chapter": "ACiE05",
-    "fact": "In slab the minimum thickness is designed to resist shear.",
+    "fact": "Select slab thickness to satisfy flexure, shear, deflection/serviceability, durability and applicable code minimums.",
     "verification": {
       "status": "verified"
     }
@@ -298,7 +298,7 @@
   {
     "id": "QR-ACiE05-038",
     "chapter": "ACiE05",
-    "fact": "The cracking of cement occurs first in over reinforced.",
+    "fact": "In an over-reinforced section concrete reaches its limiting compressive strain before tension steel yields; failure is brittle and compression-controlled.",
     "verification": {
       "status": "verified"
     }
@@ -306,7 +306,7 @@
   {
     "id": "QR-ACiE05-039",
     "chapter": "ACiE05",
-    "fact": "After reaching yield point, strain in a test sample increases slowly than stress.",
+    "fact": "After yield, steel undergoes large plastic strain with little stress increase, followed by strain hardening.",
     "verification": {
       "status": "verified"
     }
@@ -330,7 +330,7 @@
   {
     "id": "QR-ACiE05-042",
     "chapter": "ACiE05",
-    "fact": "The maximum area of tension reinforcement in beams shall not exceed 0.04",
+    "fact": "As per IS 456, maximum beam tension reinforcement is `0.04bD` (4% of gross section area); state the code/context.",
     "verification": {
       "status": "verified"
     }
@@ -458,7 +458,7 @@
   {
     "id": "QR-ACiE05-058",
     "chapter": "ACiE05",
-    "fact": "The minimum cube strength of concrete used for a pre-stressed member, is 350 kg/cm².",
+    "fact": "Under IS 1343, minimum grade is generally M30 for post-tensioned and M40 for pre-tensioned members; verify the applicable edition.",
     "verification": {
       "status": "verified"
     }
@@ -786,7 +786,7 @@
   {
     "id": "QR-ACiE05-099",
     "chapter": "ACiE05",
-    "fact": "The minimum area of tensile reinforcement provided in beam is 0.85bD f y.",
+    "fact": "`A_s,min=0.85bd/f_y` (IS 456; use effective depth `d`).",
     "verification": {
       "status": "verified"
     }
@@ -850,7 +850,7 @@
   {
     "id": "QR-ACiE05-107",
     "chapter": "ACiE05",
-    "fact": "When a moment (M) is applied at the center of a cantilever be am, the shear force and bending moment at the fixed end is 0M.",
+    "fact": "For a cantilever with a couple `M` at midspan, shear is zero throughout; bending moment is zero from the free end to the couple and constant with magnitude `M` from the couple to the fixed end (sign by convention).",
     "verification": {
       "status": "verified"
     }
@@ -866,7 +866,7 @@
   {
     "id": "QR-ACiE05-109",
     "chapter": "ACiE05",
-    "fact": "The maximum bending moment for design of purlins can be taken as WL 10.",
+    "fact": "For a simply supported purlin under uniform load `w`, `M_max=wL²/8`; use the relevant formula only after stating support/loading.",
     "verification": {
       "status": "verified"
     }
@@ -914,7 +914,7 @@
   {
     "id": "QR-ACiE05-115",
     "chapter": "ACiE05",
-    "fact": "Web buckling occurs in a beam due to excessive",
+    "fact": "Web buckling can occur under concentrated loads/support reactions when the web is slender and inadequately stiffened.",
     "verification": {
       "status": "verified"
     }
@@ -986,7 +986,7 @@
   {
     "id": "QR-ACiE05-124",
     "chapter": "ACiE05",
-    "fact": "For simply supported beams, what is the maximum permitted deflection is span/325.",
+    "fact": "State governing code/load case; IS 456 commonly limits final RCC deflection to `L/250` and post-finish deflection to `L/350` or 20 mm, whichever is less.",
     "verification": {
       "status": "verified"
     }
@@ -994,7 +994,7 @@
   {
     "id": "QR-ACiE05-125",
     "chapter": "ACiE05",
-    "fact": "The maximum load a beam can sustain before permanent deformation is called proof resilience.",
+    "fact": "Proof resilience is the maximum strain energy a body stores without permanent deformation, up to the elastic limit.",
     "verification": {
       "status": "verified"
     }
@@ -1002,7 +1002,7 @@
   {
     "id": "QR-ACiE05-126",
     "chapter": "ACiE05",
-    "fact": "The distribution factor is ratio of stiffness of member and member.",
+    "fact": "Member distribution factor = its stiffness divided by the sum of stiffnesses of all members meeting at the joint.",
     "verification": {
       "status": "verified"
     }
@@ -1042,7 +1042,7 @@
   {
     "id": "QR-ACiE05-131",
     "chapter": "ACiE05",
-    "fact": "Wind pressure is independent of structure factor and terrain.",
+    "fact": "Design wind pressure depends on basic wind speed, height/terrain/size, topography and applicable structural factors under the governing code.",
     "verification": {
       "status": "verified"
     }

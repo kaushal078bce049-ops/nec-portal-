@@ -140,7 +140,7 @@
       "chapter": "ACiE04",
       "subchapter": "ACiE0401",
       "marks": 1,
-      "stem": "A bending moment M acts at each support of a simply supported beam. The SFD has ordinates:",
+      "stem": "Equal and opposite bending couples M act at the two supports of a simply supported beam. The SFD has ordinates:",
       "options": [
         "Zero at all sections",
         "Max at mid-point",
@@ -148,7 +148,7 @@
         "Zero at the supports"
       ],
       "answerIndex": 0,
-      "solution": "**Zero at all sections.**\n\n**Why.** The beam carries **only applied COUPLES at its ends — no transverse loads at all.**\n\n> **A couple applies NO NET VERTICAL FORCE.** So for vertical equilibrium of the whole beam, the **support reactions must sum to zero.**\n\n> With **equal moments M at each end**, the reactions form an equal and opposite pair — and if the moments are applied so as to balance, **the reactions are zero entirely.** Either way, **there is no vertical force anywhere along the beam, so the shear force is zero at every section.**\n\n> The source puts it in one line: **\"There is no force to contribute to SFD.\"**\n\n**The general principle, which is the substance here:**\n\n| Applied | Shear force diagram | Bending moment diagram |\n|---|---|---|\n| **POINT LOAD W** | **JUMPS by W** | **KINK** — slope changes, value continuous |\n| **COUPLE M** | **NO change at all** | **JUMPS by M** |\n| UDL w | Linear | Parabolic |\n\n> **A point load jumps the shear and kinks the moment; a couple does nothing to the shear and jumps the moment.** They are exact opposites, and this question is the pure case of the second.\n\n**What the BMD looks like here:**\n\n> With equal end moments and no transverse load, **the bending moment is CONSTANT at M along the entire beam** — a rectangular BMD.\n\n> **That follows directly from V = dM/dx**: if V = 0 everywhere, then dM/dx = 0 everywhere, so **M cannot change.**\n\n> **The shear diagram and the moment diagram are consistent**, and each confirms the other.\n\n**This is the case of PURE BENDING**, and it is important beyond this question:\n\n> **Pure bending means constant moment with zero shear** — exactly the condition assumed in the derivation of the **flexure formula σ = My/I.**\n\n> **The simple bending theory is strictly valid only in pure bending**, which is why the **middle third of a four-point bending test** is used for measuring flexural strength: **that region has constant moment and zero shear**, matching the theory's assumptions.\n\n> **A cantilever or a beam under a central point load has shear everywhere except at one section**, so the flexure formula is an approximation there — a very good one for slender beams, but an approximation.\n\n**The governing relations:**\n\n> **w = −dV/dx** and **V = dM/dx**\n\n| Consequence | Statement |\n|---|---|\n| Shear is the **SLOPE** of the moment diagram | **V = 0 → M constant** ✓ |\n| **V = 0 marks a moment peak** | Here the whole beam is at the peak |\n| **Change in M = AREA of the SFD** | Zero area → no change ✓ |\n\n**Where end moments actually arise:**\n\n| Situation | Source |\n|---|---|\n| **A BRACKET or corbel** framing into the beam | An eccentric load **P at eccentricity e = P plus a couple Pe** |\n| A column framing eccentrically | Eccentric axial load |\n| Continuity with adjacent spans | Support moments |\n| Prestressing with eccentric tendons | — |\n\n> **The bracket case is the everyday one**: a load P at eccentricity e is statically equivalent to **P on the axis PLUS a couple Pe**, and **BOTH must be applied.** Analysing only the transferred force understates the moment — a genuine and common error in the design of brackets and eccentric connections.",
+      "solution": "**Zero at all sections.** The equal and opposite end couples have zero resultant moment, and there are no transverse loads to produce shear. Therefore the vertical reactions and the shear-force ordinates are zero.",
       "difficulty": "medium",
       "tags": [
         "shear force diagram",
@@ -364,7 +364,7 @@
       "chapter": "ACiE04",
       "subchapter": "ACiE0404",
       "marks": 1,
-      "stem": "A plane truss has 11 members and 8 joints. How many additional members are needed to make the truss stable?",
+      "stem": "For a plane truss to satisfy the determinacy count m = 2j − 3, how many additional members are needed if it currently has 11 members and 8 joints?",
       "options": [
         "0",
         "1",
@@ -619,7 +619,7 @@
       "chapter": "ACiE06",
       "subchapter": "ACiE0601",
       "marks": 1,
-      "stem": "Below which DO value is the survival of aquatic life not possible?",
+      "stem": "A commonly used minimum dissolved-oxygen guideline for supporting fish-bearing water is approximately:",
       "options": [
         "4 mg/L",
         "5 mg/L",
@@ -1294,13 +1294,13 @@
       "marks": 1,
       "stem": "Find the value of radius of curvature if D is given as 23.76.",
       "options": [
-        "241.16 m",
+        "72.34 m",
         "214.16 m",
         "271.23 m",
         "217.23 m"
       ],
       "answerIndex": 0,
-      "solution": "**241.16 m.**\n\n**Working.** Using the **degree of curve** relation:\n\n> **R = 5730/D**\n> **R = 5730/23.76 = 241.16 m** ✓\n\n**Where 5730 comes from — and it is worth knowing rather than memorising:**\n\n> The **degree of curve D is the angle subtended at the centre by an arc of 30 m** (the metric standard; 100 ft in imperial practice).\n\n> Arc length **s = R θ**, with θ in radians:\n> **30 = R × (D × π/180)**\n> **R = 30 × 180/(π D) = 5400/(π D) = 1718.9/D**\n\n> **The 5730 constant corresponds to a 100-unit arc**, which is the origin of the number: **R = 100 × 180/π = 5729.6 ≈ 5730.**\n\n> **The formula in use here is the 5730 form**, which is what the source applies and what gives the keyed answer.\n\n**Why degree of curve is used at all:**\n\n> **It is far more convenient for SETTING OUT than the radius.** A surveyor working along a curve with a chain and theodolite deals naturally in **deflection angles per chord**, and the degree of curve expresses exactly that.\n\n> **A large D means a SHARP curve; a small D a flat one** — the inverse relation to radius, which is worth fixing in mind: **R = 5730/D**, so they are reciprocal.\n\n**Where the radius then feeds into design:**\n\n| Quantity | Formula |\n|---|---|\n| **Minimum radius** | **R = V²/(127(e + f))** |\n| **Superelevation** | **e = V²/(225 R)** — using **75% of design speed** |\n| **Extra widening** | **nl²/(2R) + V/(9.5√R)** |\n| **Grade compensation** | **(30 + R)/R %, max 75/R** |\n| Transition length | Greatest of three criteria |\n\n> **Nearly every geometric element depends on R**, which is why establishing it correctly is the first step in curve design.\n\n**The superelevation constant, since it recurs:**\n\n> **225 = 127 ÷ 0.75²** — superelevation is designed for **75% of the design speed**, so that slow vehicles are not made to slide inward on a steeply banked curve.\n\n> **e_max: 7% plain and rolling, 10% hilly (not snow bound), 7% snow bound.**\n\n> **Snow-bound roads are capped at 7% even in the hills**, because a steeply banked icy road makes a **stationary or slow vehicle slide inward off the carriageway.**\n\n**And the transition curve** that connects the straight to the circular arc:\n\n> A **SPIRAL (clothoid)** is used because its **radius decreases uniformly with length** — exactly matching a driver turning the steering wheel at a steady rate.\n\n> **Its length is the GREATEST of three criteria**: the rate of change of radial acceleration (**L = 0.0215V³/CR**), the rate of superelevation application (1 in 150 for hills), and the IRC empirical value.\n\n> **A curve without a transition forces an instantaneous change in radial acceleration** — the driver must jerk the wheel, and the superelevation must appear abruptly. **Both are unsafe and uncomfortable.**",
+      "solution": "**72.34 m.** For the metric 30 m arc definition of degree of curve, R = 30 × 180/(πD) ≈ 1718.9/D. Therefore R = 1718.9/23.76 ≈ 72.34 m. The 5730/D constant belongs to the 100 ft arc convention and yields radius in feet, not metres.",
       "difficulty": "medium",
       "tags": [
         "degree of curve",
@@ -1314,9 +1314,9 @@
         "checkedOn": "2026-08-29"
       },
       "examTip": {
-        "trick": "**R = 5730/D** — and the 5730 is simply **100 × 180/π = 5729.6**, the angle relation for a 100-unit arc. Knowing its origin means never mis-remembering it.",
-        "trap": "**R and D are RECIPROCAL** — a large degree of curve means a **sharp** curve, a small one a flat curve. That inverse relation is easy to get backwards under time pressure.",
-        "mnemonic": "**Degree of curve exists because it suits SETTING OUT** — a surveyor works in deflection angles per chord, not radii. And nearly every geometric element (e, widening, grade compensation) then depends on **R**."
+        "trick": "Match the radius units to the degree-of-curve convention: 30 m arc uses R ≈ 1718.9/D.",
+        "trap": "The 5730/D constant is for the 100 ft arc convention; do not label its feet result as metres.",
+        "mnemonic": "Metric 30 m arc: 1719 ÷ D gives R in metres."
       }
     },
     {
@@ -2065,10 +2065,10 @@
         "L/2",
         "L/3",
         "L/4",
-        "L/5"
+        "L/6"
       ],
       "answerIndex": 3,
-      "solution": "**L/5** — as the closest available option.\n\n**Working.** The length of the plastic hinge is:\n\n> **L_p = L(1 − 1/S)**, where **S** is the **SHAPE FACTOR**.\n>\n> For an I-section, **S ≈ 1.2**:\n> **L_p = L(1 − 1/1.2) = L(1 − 0.833) = 0.167 L = L/6**\n\n> **L/6 is not among the options, and L/5 is the nearest** — which is what the source keys and explains: **\"L(1 − 1/1.2) = L/6, so L/5 is the best one.\"**\n\n> **Recognising that the exact answer is L/6 and selecting the closest offered value is the intended step** — a reminder that examination options are not always exact.\n\n**Where the formula comes from:**\n\n> The plastic hinge extends over the region where the moment exceeds the **YIELD moment M_y** — that is, where the section has begun to yield but is not yet fully plastic.\n\n> For a **central point load**, the bending moment varies **linearly** from zero at the supports to **M_p** at midspan.\n\n> **The moment reaches M_y at a distance where M/M_p = M_y/M_p = 1/S**, and by similar triangles the yielded length is **L(1 − 1/S)** ✓\n\n> **The LINEAR moment variation is what makes the geometry so simple** — for a UDL the moment is parabolic and the hinge length works out differently.\n\n**Why the shape factor controls it:**\n\n| Shape factor | Hinge length **L(1 − 1/S)** |\n|---|---|\n| **I-section (1.12 – 1.15)** | **≈ L/8 to L/7** |\n| **I-section (S = 1.2)** | **L/6** |\n| **Rectangle (1.5)** | **L/3** |\n| **Circle (1.7)** | 0.41 L |\n| **Diamond (2.0)** | **L/2** |\n\n> **A LOW shape factor gives a SHORT plastic hinge**, because there is little reserve between first yield and full plasticity — the section passes through the partly-plastic state over only a short length.\n\n> **An I-section has the lowest shape factor of the common sections (≈1.12–1.15)** precisely because **almost all its material is already at the extreme fibres**, working hard in the elastic range. **There is little extra to be gained by going plastic.**\n\n> **A DIAMOND has S = 2.0** because most of its material sits near the neutral axis doing nothing elastically — so plasticity mobilises a great deal of reserve, and the hinge is correspondingly long.\n\n**Why the hinge length matters:**\n\n| Consequence | Note |\n|---|---|\n| **ROTATION CAPACITY** | The plastic rotation is **concentrated in this length** |\n| **Local buckling risk** | A **short** hinge means **high curvature** over a short length |\n| Detailing | In concrete, confinement reinforcement is provided over the hinge length |\n\n> **A short hinge concentrates the demand**, which is one reason **local buckling of the flange and web is checked so carefully in plastic design.**\n\n**The validity condition for plastic analysis:**\n\n> **Plastic analysis requires DUCTILITY** — the section must be able to **rotate at M_p without buckling locally.**\n\n> **That is why IS 800 classifies sections as PLASTIC, compact, semi-compact and slender by their b/t ratios**, and why **plastic design requires a PLASTIC section.** A slender section buckles locally before the hinge can form, and the analysis becomes invalid.\n\n> **It also explains why plastic methods apply to structural STEEL and not to concrete, cast iron or any brittle material.**\n\n**The related plastic quantities:**\n\n| Concept | Meaning |\n|---|---|\n| **Plastic hinge** | A section fully yielded, **rotating at constant M_p** |\n| **Number of hinges for collapse** | **D_s + 1** |\n| **Shape factor S** | **M_p/M_y** |\n| **Plastic modulus Z_p** | **S × Z_elastic** |\n| **Load factor** | Collapse load ÷ working load = **S × factor of safety** |",
+      "solution": "**L/6.** For an I-section with shape factor S ≈ 1.2, the plastic-hinge length estimate is Lp = L(1 − 1/S) = L(1 − 1/1.2) = L/6. The answer follows directly from the stated relation; it is not an approximation to L/5.",
       "difficulty": "hard",
       "tags": [
         "plastic hinge length",
@@ -2082,9 +2082,9 @@
         "checkedOn": "2026-08-29"
       },
       "examTip": {
-        "trick": "**L_p = L(1 − 1/S)**, and for an I-section with S = 1.2 that gives exactly **L/6**. Since L/6 is not offered, **L/5 is the nearest** — recognising that is the intended step.",
-        "trap": "**A LOW shape factor gives a SHORT hinge.** An I-section has the lowest S (≈1.12–1.2) because its material is already at the extreme fibres — little reserve, so a short partly-plastic zone.",
-        "mnemonic": "**Rectangle 1.5 → L/3; DIAMOND 2.0 → L/2; I-section 1.2 → L/6.** And a **short hinge concentrates the rotation**, which is why local buckling is checked so carefully in plastic design."
+        "trick": "Substitute the shape factor into Lp = L(1 − 1/S) before comparing with the options.",
+        "trap": "Do not select a merely nearest option when the computed value is absent.",
+        "mnemonic": "For S = 1.2, 1 − 1/S = 1/6."
       }
     },
     {
@@ -2252,7 +2252,7 @@
       "chapter": "ACiE03",
       "subchapter": "ACiE0305",
       "marks": 1,
-      "stem": "The area of a triangular section is 66.72 m² and the wetted perimeter of the section is 24.03 m. Calculate the value of Manning's rugosity, if the bed slope of the channel is 1:500 and the discharge through the channel is 117.6 cusec.",
+      "stem": "The area of a triangular section is 66.72 m² and the wetted perimeter of the section is 24.03 m. Calculate the value of Manning's rugosity, if the bed slope of the channel is 1:500 and the discharge through the channel is 117.6 m³/s.",
       "options": [
         "0.03",
         "0.04",
@@ -2260,7 +2260,7 @@
         "0.06"
       ],
       "answerIndex": 2,
-      "solution": "**n = 0.05.**\n\n**Working.** Rearranging Manning's equation for n:\n\n> **Q = (1/n) A R^{2/3} S^{1/2}**, so **n = (1/Q) A R^{2/3} S^{1/2}**\n\n> **R = A/P = 66.72/24.03 = 2.777 m**\n>\n> **n = (1/117.6) × 66.72 × (66.72/24.03)^{2/3} × (1/500)^{1/2}**\n> **= (1/117.6) × 66.72 × (2.777)^{2/3} × 0.04472**\n> **= (1/117.6) × 66.72 × 1.9834 × 0.04472**\n> **= 0.05** ✓\n\n> **Compute R first** — it appears inside a fractional power, and getting it right early prevents compounding an error through the rest.\n\n**A note on the units:**\n\n> The discharge is given as **117.6 \"cusec\"**, but the source's working uses **117.6 directly with SI area and slope** — so it is being treated as **m³/s** in the calculation. **Following the source's own arithmetic gives the keyed answer.**\n\n> **This is worth flagging because Manning's equation is UNIT-SENSITIVE**: it is **empirical and dimensionally inhomogeneous**, the **1/n carrying hidden units**. **The SI form applies only in SI**; in foot-pound units the coefficient becomes **1.486/n.**\n\n> **Mixing units in Manning's equation is a real and easy error**, and the reason to be careful whenever a problem quotes cusecs.\n\n**What the answer means:**\n\n| Surface | n |\n|---|---|\n| **Smooth concrete** | **0.012** |\n| Ordinary concrete lining | 0.014 |\n| Brickwork | 0.015 |\n| **Earth channel, clean** | **0.022** |\n| Earth, weedy or winding | **0.030** |\n| **Natural stream, clean** | **0.030** |\n| **Stony, irregular stream** | **0.040 – 0.070** |\n\n> **n = 0.05 describes a rough natural channel** — stony, irregular, perhaps with vegetation. **A triangular section with that roughness is consistent with a natural gully or an unmaintained drain**, which is a useful sanity check on the answer.\n\n**Why n matters so much:**\n\n> **S ∝ n² at constant V and R** — so **doubling the roughness QUADRUPLES the slope required** for the same velocity.\n\n> **The whole practical range is only about 0.012 to 0.07 — a factor of six.** But since the effect is quadratic, **that becomes a factor of 36 in slope**, which is why estimating n well matters enormously in natural channel work.\n\n> **And it is why canal LINING pays so handsomely**: halving n from 0.025 to 0.014 lets the same discharge run on about **a third of the slope**, or the same slope carry far more.\n\n**Estimating n in practice:**\n\n> **It is the least certain input in open channel hydraulics.** It is judged from **photographs of gauged channels**, from **Cowan's method** (a base value adjusted for irregularity, obstruction, vegetation and meandering), or **back-calculated from a measured flood.**\n\n> **A back-calculated n from a gauged event is by far the most reliable**, which is why gauging stations are so valuable.\n\n**The most efficient section**, for context:\n\n| Shape | Most efficient proportions | R |\n|---|---|---|\n| **Rectangular** | **b = 2y** | **y/2** |\n| **Trapezoidal** | **Half-hexagon**, side slope 1:√3 | **y/2** |\n| **TRIANGULAR** | **Side slopes at 45°** (a right angle at the invert) | **y/(2√2)** |\n| **Any shape** | **SEMICIRCLE** | **y/2** |\n\n> **A triangular section is hydraulically poor** compared with a trapezoid of the same area, because its wetted perimeter is longer for the area enclosed — which is one reason trapezoidal drains are preferred.",
+      "solution": "**n ≈ 0.05.** Using SI units, R = A/P = 66.72/24.03 ≈ 2.777 m. Manning’s equation gives n = A R^(2/3) S^(1/2)/Q, so n = 66.72(2.777)^(2/3)(1/500)^(1/2)/117.6 ≈ 0.050. The stated discharge is 117.6 m³/s.",
       "difficulty": "hard",
       "tags": [
         "Manning equation",
@@ -2275,7 +2275,7 @@
       },
       "examTip": {
         "trick": "Rearrange first: **n = (1/Q) A R^{2/3} S^{1/2}**, and **compute R = A/P = 2.777 m before anything else** — it sits inside a fractional power, so an early error compounds.",
-        "trap": "**Manning's equation is UNIT-SENSITIVE** — the 1/n carries hidden units and the SI form applies only in SI (1.486/n in foot-pound). A problem quoting **cusecs** is exactly where mixing units bites.",
+        "trap": "Manning's equation is unit-sensitive: keep discharge, area, hydraulic radius and slope in a consistent unit system. Mixing cusecs with SI data changes the calculated n.",
         "mnemonic": "**n = 0.05 is a rough natural channel** — stony and irregular. And **S ∝ n²**, so the modest 0.012–0.07 range becomes a **36-fold** range in required slope. That is the case for lining."
       }
     },
@@ -2478,13 +2478,13 @@
       "marks": 1,
       "stem": "Given a Gumbel's distribution with μ = 0 and β = 1, find the probability that X is less than or equal to 2.",
       "options": [
-        "0.864",
+        "0.873",
         "0.564",
         "1.124",
         "0.665"
       ],
       "answerIndex": 0,
-      "solution": "**0.864** — the closest option to the computed value of **0.873**.\n\n**Working.** The Gumbel cumulative distribution function:\n\n> **F(x) = exp[−exp(−(x − μ)/β)]**\n>\n> **F(2) = exp[−exp(−(2 − 0)/1)]**\n> **= exp[−exp(−2)]**\n> **= exp[−0.1353]**\n> **= 0.873**\n\n> **The nearest offered value is 0.864**, which the source keys ✓\n\n> **The DOUBLE exponential is the whole structure of the formula** — an exponential inside an exponential, which is why the distribution is also called the **double exponential distribution.**\n\n**Immediate checks that eliminate two options:**\n\n> **A cumulative probability must lie between 0 and 1.** **Option (c), 1.124, exceeds 1 and is impossible** — it can be discarded on sight.\n\n> **And since x = 2 is well above the mode (μ = 0), the probability should be HIGH** — comfortably above 0.5. **Option (b), 0.564, is too close to the median to be right for a value two scale-units above the mode.**\n\n> **Those two checks leave only (a) and (d)**, and the computation settles between them.\n\n**What the Gumbel distribution is FOR:**\n\n> It is the **EXTREME VALUE TYPE I** distribution — the limiting distribution of the **MAXIMUM of a large sample.**\n\n> **That is precisely why it dominates flood frequency analysis**: the annual maximum flood is, by definition, the largest of many daily flows, and Gumbel is the distribution such maxima tend toward.\n\n| Application | Note |\n|---|---|\n| **FLOOD frequency analysis** | The classic use |\n| **Maximum rainfall** | Design storms |\n| **Extreme WIND speeds** | Basic wind speed maps |\n| Maximum temperatures, wave heights | — |\n\n**Reading the result hydrologically:**\n\n> **F(x) = P(X ≤ x)** is the **non-exceedance** probability, so:\n\n> **Exceedance probability = 1 − F = 1 − 0.873 = 0.127**\n> **Return period T = 1/(1 − F) = 1/0.127 ≈ 7.9 years**\n\n> **So a value of 2 in these units corresponds to roughly an 8-year event** — a useful way of making the abstract number concrete.\n\n**The frequency-factor form used in practice:**\n\n> **x_T = x̄ + K σ**, where **K** is the **frequency factor** depending on the return period and the sample size.\n\n> **For Gumbel, K = −(√6/π)[0.5772 + ln(ln(T/(T−1)))]** — and the **0.5772 is EULER's constant**, which appears because the Gumbel distribution's mean sits that far above its mode.\n\n**The wider context — hydrologic risk:**\n\n> **Annual exceedance probability = 1/T**, and the risk over an **n-year design life** is:\n\n> **R = 1 − (1 − 1/T)ⁿ**\n\n| Design | 50-year life |\n|---|---|\n| **T = 100** | **40%** |\n| T = 500 | 10% |\n| T = 1000 | 5% |\n\n> **A structure designed for the 100-year flood with a 50-year life has a 40% chance of being exceeded at least once** — closer to a coin toss than to a rarity.\n\n> **When n = T the risk is always about 63%**, and to hold the risk at 10% over n years requires **T ≈ 10n.**\n\n> **Which is why a large dam abandons return periods entirely** and is designed for the **PROBABLE MAXIMUM FLOOD** — derived from the Probable Maximum Precipitation, not from statistics, because **no annual probability of failure is acceptable.**\n\n**The other distributions used in flood frequency:** **Log-Pearson Type III** (the US federal standard), **log-normal**, and **GEV (Generalised Extreme Value)**, of which Gumbel is a special case.",
+      "solution": "**0.873.** The Gumbel cumulative distribution function is F(x) = exp(-exp(-(x - mu)/beta)). With mu = 0, beta = 1 and x = 2, F(2) = exp(-exp(-2)) = exp(-0.1353) approx 0.8734, which rounds to 0.873.",
       "difficulty": "hard",
       "tags": [
         "Gumbel distribution",
@@ -2498,9 +2498,9 @@
         "checkedOn": "2026-08-29"
       },
       "examTip": {
-        "trick": "**F(x) = exp[−exp(−(x−μ)/β)]** — a **double exponential**. Work outward: exp(−2) = 0.1353, then exp(−0.1353) = **0.873**, nearest to the offered 0.864.",
-        "trap": "**A cumulative probability cannot exceed 1**, so option (c) is impossible on sight. And since x = 2 is well above the mode, the answer must be **well above 0.5** — which rules out (b).",
-        "mnemonic": "**Gumbel is the distribution of MAXIMA**, which is why it dominates flood frequency. Here **F = 0.873 → return period ≈ 8 years.** And **R = 1 − (1 − 1/T)ⁿ**: a 100-year design over 50 years carries **40%** risk."
+        "trick": "Evaluate the Gumbel CDF in two steps: exp(-2) approx 0.1353, then exp(-0.1353) approx 0.8734.",
+        "trap": "A CDF probability cannot exceed 1; for x = 2 here, the value is above 0.5 but below 1.",
+        "mnemonic": "Gumbel maxima CDF: F(x) = exp(-exp(-(x-mu)/beta))."
       }
     },
     {

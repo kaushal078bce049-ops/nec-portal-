@@ -42,7 +42,7 @@
   {
     "id": "QR-ACiE04-006",
     "chapter": "ACiE04",
-    "fact": "The relation between SF and Mis S = dM dx.",
+    "fact": "With the usual sign convention, shear force `V=dM/dx`.",
     "verification": {
       "status": "verified"
     }
@@ -610,7 +610,7 @@
   {
     "id": "QR-ACiE04-077",
     "chapter": "ACiE04",
-    "fact": "If ki is the stiffness of i th member at a joint, the distribution factor for the member is ki Σk.",
+    "fact": "At a joint, member distribution factor `DF_i=k_i/Σk`, where the sum is over all members meeting at that joint.",
     "verification": {
       "status": "verified"
     }
@@ -818,7 +818,7 @@
   {
     "id": "QR-ACiE04-103",
     "chapter": "ACiE04",
-    "fact": "The degree of kinematic indeterminacy of a pin-jointed plane frame is 2j − 3.",
+    "fact": "For a plane pin-jointed truss, kinematic indeterminacy is `2j−r` (j joints, r independent support restraints); it is `2j−3` only when r=3.",
     "verification": {
       "status": "verified"
     }
@@ -947,14 +947,6 @@
     "id": "QR-ACiE04-119",
     "chapter": "ACiE04",
     "fact": "Euler's buckling load for both ends hinged is π²EI/L².",
-    "verification": {
-      "status": "verified"
-    }
-  },
-  {
-    "id": "QR-ACiE04-120",
-    "chapter": "ACiE04",
-    "fact": "A simply supported beam of span a carries a load varying from zero at one end to w at the other. The shear force vanishes at x = a/√3 measured from the lightly loaded end.",
     "verification": {
       "status": "verified"
     }

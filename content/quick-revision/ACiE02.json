@@ -66,7 +66,7 @@
   {
     "id": "QR-ACiE02-009",
     "chapter": "ACiE02",
-    "fact": "The sieve size in mm for a soil grain to be a fine-grained soil if it retains on it 75 microns.",
+    "fact": "In the IS classification convention, soil passing the 75-µm sieve is fine-grained; soil retained is coarse-grained.",
     "verification": {
       "status": "verified"
     }
@@ -642,7 +642,7 @@
   {
     "id": "QR-ACiE02-081",
     "chapter": "ACiE02",
-    "fact": "The depth of exploration is independent of type of boring.",
+    "fact": "Set exploration depth from the foundation’s influence zone and subsurface conditions; choose a method suitable for the required depth and strata.",
     "verification": {
       "status": "verified"
     }
@@ -778,7 +778,7 @@
   {
     "id": "QR-ACiE02-098",
     "chapter": "ACiE02",
-    "fact": "If there are 2 or more columns in a foundation, then this types of foundation are combined footing.",
+    "fact": "A combined footing is a single footing supporting two or more columns, commonly used when separate footings overlap or a boundary constrains placement.",
     "verification": {
       "status": "verified"
     }
@@ -970,7 +970,7 @@
   {
     "id": "QR-ACiE02-122",
     "chapter": "ACiE02",
-    "fact": "The bulk density of aggregates does not depend upon size and shape of the container.",
+    "fact": "Aggregate bulk density depends on grading, particle shape, moisture, container size/shape and filling/compaction method.",
     "verification": {
       "status": "verified"
     }
@@ -1050,7 +1050,7 @@
   {
     "id": "QR-ACiE02-132",
     "chapter": "ACiE02",
-    "fact": "The direct shear test directly measure shear strength for a soil sample. 132. Void ratio is equal to product of water content and specific gravity at fully saturated condition.",
+    "fact": "A direct-shear test measures soil shear resistance on a prescribed plane.",
     "verification": {
       "status": "verified"
     }
@@ -1136,14 +1136,6 @@
     }
   },
   {
-    "id": "QR-ACiE02-143",
-    "chapter": "ACiE02",
-    "fact": "Direct shear failure is not generally used for trees.",
-    "verification": {
-      "status": "verified"
-    }
-  },
-  {
     "id": "QR-ACiE02-144",
     "chapter": "ACiE02",
     "fact": "Immediate settlement of a cohesive soil is given by qB(1 − μ²)/Es.",
@@ -1203,6 +1195,14 @@
     "id": "QR-ACiE02-151",
     "chapter": "ACiE02",
     "fact": "The minimum recommended depth for a shallow foundation in normal soil conditions to ensure stability is 500 mm.",
+    "verification": {
+      "status": "verified"
+    }
+  },
+  {
+    "id": "QR-ACiE02-152",
+    "chapter": "ACiE02",
+    "fact": "For saturated soil, `e = wG_s`.",
     "verification": {
       "status": "verified"
     }
