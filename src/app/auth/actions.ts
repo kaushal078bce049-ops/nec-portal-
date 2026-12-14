@@ -3,6 +3,7 @@
 import { redirect } from 'next/navigation';
 import { z } from 'zod';
 
+import { authFailureMessage, isAuthUnavailable, newAccountCredentials, signInCredentials } from '@/lib/auth-feedback';
 import { publicEnv } from '@/lib/env';
 import { sendConfirmationEmail, sendPasswordResetEmail } from '@/lib/email';
 import { HttpError, audit, clientIp, rateLimit } from '@/lib/security';
@@ -47,15 +48,7 @@ function confirmLink(
   return url.toString();
 }
 
-const credentials = z.object({
-  email: z.string().trim().toLowerCase().email('Enter a valid email address.'),
-  password: z
-    .string()
-    .min(10, 'Use at least 10 characters.')
-    .max(200, 'That password is too long.'),
-});
-
-const signupSchema = credentials.extend({
+const signupSchema = newAccountCredentials.extend({
   fullName: z
     .string()
     .trim()
@@ -80,7 +73,7 @@ function safeNext(raw: FormDataEntryValue | null): string {
 }
 
 export async function signIn(_prev: AuthFormState, formData: FormData): Promise<AuthFormState> {
-  const parsed = credentials.safeParse({
+  const parsed = signInCredentials.safeParse({
     email: formData.get('email'),
     password: formData.get('password'),
   });
@@ -107,9 +100,9 @@ export async function signIn(_prev: AuthFormState, formData: FormData): Promise<
   });
 
   if (error) {
+    console.error('[auth.signin] failed', { code: error.code, status: error.status });
     await audit({ action: 'auth.signin.failed', target: parsed.data.email });
-    // Deliberately vague so this cannot be used to enumerate accounts.
-    return { error: 'That email and password do not match.' };
+    return { error: authFailureMessage(error) };
   }
 
   redirect(safeNext(formData.get('next')));
@@ -175,6 +168,7 @@ export async function signUp(_prev: AuthFormState, formData: FormData): Promise<
   });
 
   if (error) {
+    console.error('[auth.signup] failed', { code: error.code, status: error.status });
     // "already been registered" is the one case worth naming: the person almost
     // certainly wants to sign in, not to hear a generic failure.
     if (/profiles_username_key|duplicate key/i.test(error.message)) {
@@ -183,7 +177,7 @@ export async function signUp(_prev: AuthFormState, formData: FormData): Promise<
     if (/already/i.test(error.message)) {
       return { error: 'An account with that email already exists. Try signing in instead.' };
     }
-    return { error: error.message };
+    return { error: authFailureMessage(error) };
   }
 
   const link = confirmLink(data?.properties?.hashed_token, 'signup');
@@ -251,14 +245,21 @@ export async function requestPasswordReset(
       options: { redirectTo: `${publicEnv().NEXT_PUBLIC_SITE_URL}/auth/confirm` },
     });
 
+    if (error && isAuthUnavailable(error)) {
+      console.error('[auth.reset] backend unavailable', { code: error.code, status: error.status });
+      return { error: authFailureMessage(error) };
+    }
     const link = confirmLink(data?.properties?.hashed_token, 'recovery', '/reset-password');
     if (!error && link) {
-      await sendPasswordResetEmail(parsed.data.email, link);
+      const sent = await sendPasswordResetEmail(parsed.data.email, link);
+      if (!sent) {
+        return { error: 'Password reset email delivery is temporarily unavailable. Please try again later or contact the administrator.' };
+      }
       await audit({ action: 'auth.reset.requested', target: parsed.data.email });
     }
-  } catch {
-    // Swallowed on purpose: an unknown address throws here, and letting that
-    // difference reach the page is exactly the disclosure this avoids.
+  } catch (error) {
+    console.error('[auth.reset] request failed', error instanceof Error ? error.name : 'Unknown error');
+    return { error: 'Password reset is temporarily unavailable. Please try again later or contact the administrator.' };
   }
 
   return sameAnswer;

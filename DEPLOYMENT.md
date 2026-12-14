@@ -322,6 +322,17 @@ Put `https://nec-portal.vercel.app` in for now; part E4 corrects it.
 
 ### E3. Deploy
 
+Before treating a deployment as healthy, verify that the Supabase project is
+active and its project hostname resolves. A successful Vercel build does not
+test database connectivity. A paused or unavailable project prevents login,
+signup, saved progress and administrative tools from working.
+
+Verify SMTP delivery and the confirmation/reset links on the production domain.
+Existing passwords shorter than the current signup minimum remain valid for
+sign-in. Enable Google in Supabase Authentication providers with your Google
+OAuth credentials and allowed callback URLs before offering it as a working
+login method; otherwise the button explains that email/password must be used.
+
 Click **Deploy** and wait 3–5 minutes. The build runs `npm run validate`
 first, so a content error stops the deployment rather than publishing a broken
 site.

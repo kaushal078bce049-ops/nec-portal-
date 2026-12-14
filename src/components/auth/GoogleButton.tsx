@@ -24,9 +24,23 @@ export function GoogleButton({ next }: { next: string }) {
     setBusy(true);
     setError(null);
     try {
+      const url = process.env.NEXT_PUBLIC_SUPABASE_URL!;
+      const key = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY
+        || process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY!;
+      const settings = await fetch(`${url}/auth/v1/settings`, {
+        headers: { apikey: key },
+        signal: AbortSignal.timeout(10000),
+      });
+      if (!settings.ok) throw new Error('Authentication settings unavailable');
+      const configuration: { external?: { google?: boolean } } = await settings.json();
+      if (!configuration.external?.google) {
+        setError('Google sign-in is not switched on for this site yet. Use your email and password below.');
+        setBusy(false);
+        return;
+      }
       const supabase = createBrowserClient(
-        process.env.NEXT_PUBLIC_SUPABASE_URL!,
-        process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,
+        url,
+        key,
       );
       const { error: err } = await supabase.auth.signInWithOAuth({
         provider: 'google',
@@ -43,7 +57,7 @@ export function GoogleButton({ next }: { next: string }) {
         setBusy(false);
       }
     } catch {
-      setError('Could not reach Google. Use your email and password below.');
+      setError('Could not reach the authentication service. Please try again later or use your email and password below.');
       setBusy(false);
     }
   };
